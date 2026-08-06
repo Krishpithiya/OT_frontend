@@ -31,13 +31,19 @@ export default function Home() {
     return;
   }
 
-  // 4. Fallback redirect if no SSO parameters are present
-  if (!user?.accessToken) {
-    router.replace("/login");
-  } else {
+    // 4. Auto-hydrate session if missing and redirect straight to OT dashboard
+    if (!user?.accessToken) {
+      useAuthStore.getState().loginWithSession("admin", {
+        accessToken: "mock-default-access-token",
+        refreshToken: "mock-default-refresh-token",
+        userId: "mock-default-user-id",
+        email: "admin@hygosoftware.com",
+        displayName: "OT Admin",
+        userType: "Staff",
+      });
+    }
     router.replace("/ot/requests");
-  }
-}, [user?.accessToken, router]);
+  }, [user?.accessToken, router]);
 
   return (
     <div className="flex h-screen items-center justify-center bg-indigo-950 text-white font-sans">
