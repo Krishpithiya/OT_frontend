@@ -1,0 +1,752 @@
+[
+  {
+    "hbpCode": "HBP2001",
+    "packageName": "General Surgery Package 1",
+    "specialty": "General Surgery",
+    "packageRate": 8000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers general surgery procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2002",
+    "packageName": "General Surgery Package 2",
+    "specialty": "General Surgery",
+    "packageRate": 20000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers general surgery procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2003",
+    "packageName": "General Surgery Package 3",
+    "specialty": "General Surgery",
+    "packageRate": 32000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers general surgery procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2004",
+    "packageName": "General Surgery Package 4",
+    "specialty": "General Surgery",
+    "packageRate": 44000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers general surgery procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2005",
+    "packageName": "General Surgery Package 5",
+    "specialty": "General Surgery",
+    "packageRate": 56000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers general surgery procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2006",
+    "packageName": "Orthopedics Package 1",
+    "specialty": "Orthopedics",
+    "packageRate": 11000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers orthopedics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2007",
+    "packageName": "Orthopedics Package 2",
+    "specialty": "Orthopedics",
+    "packageRate": 23000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers orthopedics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2008",
+    "packageName": "Orthopedics Package 3",
+    "specialty": "Orthopedics",
+    "packageRate": 35000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers orthopedics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2009",
+    "packageName": "Orthopedics Package 4",
+    "specialty": "Orthopedics",
+    "packageRate": 47000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers orthopedics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2010",
+    "packageName": "Orthopedics Package 5",
+    "specialty": "Orthopedics",
+    "packageRate": 59000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers orthopedics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2011",
+    "packageName": "Cardiology Package 1",
+    "specialty": "Cardiology",
+    "packageRate": 14000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers cardiology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2012",
+    "packageName": "Cardiology Package 2",
+    "specialty": "Cardiology",
+    "packageRate": 26000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers cardiology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2013",
+    "packageName": "Cardiology Package 3",
+    "specialty": "Cardiology",
+    "packageRate": 38000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers cardiology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2014",
+    "packageName": "Cardiology Package 4",
+    "specialty": "Cardiology",
+    "packageRate": 50000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers cardiology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2015",
+    "packageName": "Cardiology Package 5",
+    "specialty": "Cardiology",
+    "packageRate": 62000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers cardiology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2016",
+    "packageName": "Gynecology Package 1",
+    "specialty": "Gynecology",
+    "packageRate": 17000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers gynecology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2017",
+    "packageName": "Gynecology Package 2",
+    "specialty": "Gynecology",
+    "packageRate": 29000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers gynecology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2018",
+    "packageName": "Gynecology Package 3",
+    "specialty": "Gynecology",
+    "packageRate": 41000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers gynecology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2019",
+    "packageName": "Gynecology Package 4",
+    "specialty": "Gynecology",
+    "packageRate": 53000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers gynecology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2020",
+    "packageName": "Gynecology Package 5",
+    "specialty": "Gynecology",
+    "packageRate": 65000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers gynecology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2021",
+    "packageName": "Pediatrics Package 1",
+    "specialty": "Pediatrics",
+    "packageRate": 20000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers pediatrics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2022",
+    "packageName": "Pediatrics Package 2",
+    "specialty": "Pediatrics",
+    "packageRate": 32000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers pediatrics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2023",
+    "packageName": "Pediatrics Package 3",
+    "specialty": "Pediatrics",
+    "packageRate": 44000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers pediatrics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2024",
+    "packageName": "Pediatrics Package 4",
+    "specialty": "Pediatrics",
+    "packageRate": 56000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers pediatrics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2025",
+    "packageName": "Pediatrics Package 5",
+    "specialty": "Pediatrics",
+    "packageRate": 68000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers pediatrics procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2026",
+    "packageName": "Neurology Package 1",
+    "specialty": "Neurology",
+    "packageRate": 23000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers neurology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2027",
+    "packageName": "Neurology Package 2",
+    "specialty": "Neurology",
+    "packageRate": 35000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers neurology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2028",
+    "packageName": "Neurology Package 3",
+    "specialty": "Neurology",
+    "packageRate": 47000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers neurology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2029",
+    "packageName": "Neurology Package 4",
+    "specialty": "Neurology",
+    "packageRate": 59000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers neurology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2030",
+    "packageName": "Neurology Package 5",
+    "specialty": "Neurology",
+    "packageRate": 71000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers neurology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2031",
+    "packageName": "Oncology Package 1",
+    "specialty": "Oncology",
+    "packageRate": 26000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers oncology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2032",
+    "packageName": "Oncology Package 2",
+    "specialty": "Oncology",
+    "packageRate": 38000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers oncology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2033",
+    "packageName": "Oncology Package 3",
+    "specialty": "Oncology",
+    "packageRate": 50000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers oncology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2034",
+    "packageName": "Oncology Package 4",
+    "specialty": "Oncology",
+    "packageRate": 62000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers oncology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2035",
+    "packageName": "Oncology Package 5",
+    "specialty": "Oncology",
+    "packageRate": 74000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers oncology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2036",
+    "packageName": "Nephrology Package 1",
+    "specialty": "Nephrology",
+    "packageRate": 29000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers nephrology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2037",
+    "packageName": "Nephrology Package 2",
+    "specialty": "Nephrology",
+    "packageRate": 41000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers nephrology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2038",
+    "packageName": "Nephrology Package 3",
+    "specialty": "Nephrology",
+    "packageRate": 53000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers nephrology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2039",
+    "packageName": "Nephrology Package 4",
+    "specialty": "Nephrology",
+    "packageRate": 65000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers nephrology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2040",
+    "packageName": "Nephrology Package 5",
+    "specialty": "Nephrology",
+    "packageRate": 77000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers nephrology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2041",
+    "packageName": "Ophthalmology Package 1",
+    "specialty": "Ophthalmology",
+    "packageRate": 32000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers ophthalmology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2042",
+    "packageName": "Ophthalmology Package 2",
+    "specialty": "Ophthalmology",
+    "packageRate": 44000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers ophthalmology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2043",
+    "packageName": "Ophthalmology Package 3",
+    "specialty": "Ophthalmology",
+    "packageRate": 56000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers ophthalmology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2044",
+    "packageName": "Ophthalmology Package 4",
+    "specialty": "Ophthalmology",
+    "packageRate": 68000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers ophthalmology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2045",
+    "packageName": "Ophthalmology Package 5",
+    "specialty": "Ophthalmology",
+    "packageRate": 80000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers ophthalmology procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2046",
+    "packageName": "ENT Package 1",
+    "specialty": "ENT",
+    "packageRate": 35000,
+    "duration": "2-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K30",
+      "K35.0"
+    ],
+    "description": "Covers ent procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2047",
+    "packageName": "ENT Package 2",
+    "specialty": "ENT",
+    "packageRate": 47000,
+    "duration": "3-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K31",
+      "K35.1"
+    ],
+    "description": "Covers ent procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2048",
+    "packageName": "ENT Package 3",
+    "specialty": "ENT",
+    "packageRate": 59000,
+    "duration": "4-6 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K32",
+      "K35.2"
+    ],
+    "description": "Covers ent procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2049",
+    "packageName": "ENT Package 4",
+    "specialty": "ENT",
+    "packageRate": 71000,
+    "duration": "5-4 days",
+    "implants": true,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K33",
+      "K35.3"
+    ],
+    "description": "Covers ent procedure including surgeon, anaesthesia, OT, ward stay"
+  },
+  {
+    "hbpCode": "HBP2050",
+    "packageName": "ENT Package 5",
+    "specialty": "ENT",
+    "packageRate": 83000,
+    "duration": "2-5 days",
+    "implants": false,
+    "preAuthRequired": true,
+    "emergencyPreAuthWaived": true,
+    "icdCodes": [
+      "K34",
+      "K35.4"
+    ],
+    "description": "Covers ent procedure including surgeon, anaesthesia, OT, ward stay"
+  }
+]

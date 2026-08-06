@@ -1,0 +1,212 @@
+[
+  {
+    "nurseId": "NRS-IPD-001",
+    "name": "Anita Patel",
+    "designation": "Charge Nurse",
+    "wardAssignment": [
+      "W-GEN-M"
+    ],
+    "currentShift": "Morning",
+    "currentPatientLoad": 4,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000000",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse0"
+  },
+  {
+    "nurseId": "NRS-IPD-002",
+    "name": "Sunita Desai",
+    "designation": "Charge Nurse",
+    "wardAssignment": [
+      "W-GEN-F"
+    ],
+    "currentShift": "Afternoon",
+    "currentPatientLoad": 5,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000001",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse1"
+  },
+  {
+    "nurseId": "NRS-IPD-003",
+    "name": "Kavita Shah",
+    "designation": "Charge Nurse",
+    "wardAssignment": [
+      "W-SEMI"
+    ],
+    "currentShift": "Night",
+    "currentPatientLoad": 6,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000002",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse2"
+  },
+  {
+    "nurseId": "NRS-IPD-004",
+    "name": "Meena Joshi",
+    "designation": "Senior Nurse",
+    "wardAssignment": [
+      "W-PRIV"
+    ],
+    "currentShift": "Off",
+    "currentPatientLoad": 7,
+    "maxPatientCapacity": 8,
+    "isOnDuty": false,
+    "contactNumber": "9870000003",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse3"
+  },
+  {
+    "nurseId": "NRS-IPD-005",
+    "name": "Pooja Mehta",
+    "designation": "Senior Nurse",
+    "wardAssignment": [
+      "W-ICU"
+    ],
+    "currentShift": "Morning",
+    "currentPatientLoad": 8,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000004",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse4"
+  },
+  {
+    "nurseId": "NRS-IPD-006",
+    "name": "Ritu Agarwal",
+    "designation": "Senior Nurse",
+    "wardAssignment": [
+      "W-HDU"
+    ],
+    "currentShift": "Afternoon",
+    "currentPatientLoad": 9,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000005",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse5"
+  },
+  {
+    "nurseId": "NRS-IPD-007",
+    "name": "Neha Gupta",
+    "designation": "Senior Nurse",
+    "wardAssignment": [
+      "W-PAED"
+    ],
+    "currentShift": "Night",
+    "currentPatientLoad": 4,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000006",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse6"
+  },
+  {
+    "nurseId": "NRS-IPD-008",
+    "name": "Divya Reddy",
+    "designation": "Senior Nurse",
+    "wardAssignment": [
+      "W-MAT"
+    ],
+    "currentShift": "Off",
+    "currentPatientLoad": 5,
+    "maxPatientCapacity": 8,
+    "isOnDuty": false,
+    "contactNumber": "9870000007",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse7"
+  },
+  {
+    "nurseId": "NRS-IPD-009",
+    "name": "Lakshmi Iyer",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-GEN-M"
+    ],
+    "currentShift": "Morning",
+    "currentPatientLoad": 6,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000008",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse8"
+  },
+  {
+    "nurseId": "NRS-IPD-010",
+    "name": "Sneha Nair",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-GEN-F"
+    ],
+    "currentShift": "Afternoon",
+    "currentPatientLoad": 7,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000009",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse9"
+  },
+  {
+    "nurseId": "NRS-IPD-011",
+    "name": "Rekha Singh",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-SEMI"
+    ],
+    "currentShift": "Night",
+    "currentPatientLoad": 8,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000010",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse10"
+  },
+  {
+    "nurseId": "NRS-IPD-012",
+    "name": "Geeta Verma",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-PRIV"
+    ],
+    "currentShift": "Off",
+    "currentPatientLoad": 9,
+    "maxPatientCapacity": 8,
+    "isOnDuty": false,
+    "contactNumber": "9870000011",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse11"
+  },
+  {
+    "nurseId": "NRS-IPD-013",
+    "name": "Manisha Rao",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-ICU"
+    ],
+    "currentShift": "Morning",
+    "currentPatientLoad": 4,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000012",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse12"
+  },
+  {
+    "nurseId": "NRS-IPD-014",
+    "name": "Swati Kulkarni",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-HDU"
+    ],
+    "currentShift": "Afternoon",
+    "currentPatientLoad": 5,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000013",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse13"
+  },
+  {
+    "nurseId": "NRS-IPD-015",
+    "name": "Deepa Menon",
+    "designation": "Staff Nurse",
+    "wardAssignment": [
+      "W-PAED"
+    ],
+    "currentShift": "Night",
+    "currentPatientLoad": 6,
+    "maxPatientCapacity": 8,
+    "isOnDuty": true,
+    "contactNumber": "9870000014",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Nurse14"
+  }
+]

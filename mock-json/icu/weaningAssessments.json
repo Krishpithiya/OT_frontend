@@ -1,0 +1,17 @@
+[
+  {
+    "weaningId": "WEAN-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "assessedAt": "2026-06-23T10:00:00.000Z",
+    "assessedBy": "Dr. Nair",
+    "fio2Ok": true,
+    "peepOk": true,
+    "hemodynamicallyStable": true,
+    "adequateOxygenation": false,
+    "adequateVentilation": true,
+    "rsbi": 95,
+    "outcome": "Fail",
+    "notes": "P/F ratio still low — defer SBT 24h"
+  }
+]

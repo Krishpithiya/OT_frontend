@@ -1,0 +1,56 @@
+[
+  {
+    "campaignId": "CMP-001",
+    "name": "Diabetes Awareness SMS",
+    "segment": "OPD diabetics 40+",
+    "message": "Free HbA1c screening this week. Book now.",
+    "channel": "SMS",
+    "scheduledAt": "2026-06-20T09:00:00",
+    "status": "Completed",
+    "metrics": {
+      "sent": 2500,
+      "delivered": 2380,
+      "opened": 0,
+      "clicked": 420,
+      "converted": 85,
+      "costPerConversion": 12.5,
+      "spend": 10625
+    }
+  },
+  {
+    "campaignId": "CMP-002",
+    "name": "Maternity Package Email",
+    "segment": "Expectant mothers",
+    "message": "Exclusive maternity care package — 20% off.",
+    "channel": "Email",
+    "scheduledAt": "2026-06-25T10:00:00",
+    "status": "Scheduled",
+    "metrics": {
+      "sent": 0,
+      "delivered": 0,
+      "opened": 0,
+      "clicked": 0,
+      "converted": 0,
+      "costPerConversion": 0,
+      "spend": 5000
+    }
+  },
+  {
+    "campaignId": "CMP-003",
+    "name": "Health Check WhatsApp",
+    "segment": "Annual check-up due",
+    "message": "Your annual health check is due. Reply YES to book.",
+    "channel": "WhatsApp",
+    "scheduledAt": "2026-06-15T08:00:00",
+    "status": "Sent",
+    "metrics": {
+      "sent": 1200,
+      "delivered": 1180,
+      "opened": 890,
+      "clicked": 310,
+      "converted": 62,
+      "costPerConversion": 18.2,
+      "spend": 11284
+    }
+  }
+]

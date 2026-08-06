@@ -1,0 +1,41 @@
+[
+  {
+    "requestId": "LV-001",
+    "employeeId": "EMP-004",
+    "employeeName": "Nurse Anita Verma",
+    "leaveType": "SL",
+    "fromDate": "2026-06-23",
+    "toDate": "2026-06-27",
+    "halfDay": false,
+    "reason": "Viral fever",
+    "status": "Approved",
+    "approverName": "Nurse Sunita Desai",
+    "appliedAt": "2026-06-20"
+  },
+  {
+    "requestId": "LV-002",
+    "employeeId": "EMP-008",
+    "employeeName": "Ms. Rekha Nair",
+    "leaveType": "CL",
+    "fromDate": "2026-06-30",
+    "toDate": "2026-06-30",
+    "halfDay": true,
+    "reason": "Personal work",
+    "status": "Pending",
+    "approverName": null,
+    "appliedAt": "2026-06-25"
+  },
+  {
+    "requestId": "LV-003",
+    "employeeId": "EMP-002",
+    "employeeName": "Dr. Priya Nair",
+    "leaveType": "PL",
+    "fromDate": "2026-07-09",
+    "toDate": "2026-07-13",
+    "halfDay": false,
+    "reason": "Family function",
+    "status": "Pending",
+    "approverName": null,
+    "appliedAt": "2026-06-25"
+  }
+]

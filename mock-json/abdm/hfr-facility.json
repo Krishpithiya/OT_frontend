@@ -1,0 +1,78 @@
+{
+  "facilityId": "HFR-GJ-H-2024-0551",
+  "facilityName": "Lifeline Multispeciality Hospital",
+  "facilityType": "Hospital",
+  "facilitySubType": "Multispeciality",
+  "ownership": "Private",
+  "ownershipSubType": "For-Profit",
+  "registrationNumber": "GJ-HOS-2019-004821",
+  "registrationAuthority": "Gujarat Medical Services Corporation",
+  "hfrRegisteredOn": "2022-08-15",
+  "hfrLastUpdated": "2024-03-10",
+  "abdmStatus": "ACTIVE",
+  "systemsIntegrated": [
+    "HIS",
+    "LIS",
+    "RIS",
+    "PACS"
+  ],
+  "address": {
+    "line": "Survey No. 24, University Road",
+    "landmark": "Near Atal Sarovar Lake",
+    "city": "Rajkot",
+    "district": "Rajkot",
+    "districtLGDCode": "GJ-RJK",
+    "state": "Gujarat",
+    "stateLGDCode": "GJ-24",
+    "pincode": "360005"
+  },
+  "contact": {
+    "phone": "0281-2234567",
+    "mobile": "9016234567",
+    "email": "abdm@lifelinehospital.com",
+    "website": "www.lifelinehospital.com",
+    "abdmPOCName": "Mr. Rajesh Trivedi",
+    "abdmPOCEmail": "abdm.poc@lifelinehospital.com"
+  },
+  "infrastructure": {
+    "beds": 200,
+    "icuBeds": 20,
+    "nicuBeds": 10,
+    "operationTheatres": 6,
+    "emergency24x7": true,
+    "bloodBank": true,
+    "pharmacy": true,
+    "diagnosticLab": true,
+    "imagingRadiology": true
+  },
+  "specialties": [
+    "General Medicine",
+    "General Surgery",
+    "Cardiology",
+    "Orthopedics",
+    "Gynecology & Obstetrics",
+    "Pediatrics",
+    "Neurology",
+    "Oncology"
+  ],
+  "pmjayEmpanelled": true,
+  "pmjayEmpanelmentId": "EMP-GJ-PMJAY-2022-00341",
+  "pmjayEmpanelledOn": "2022-10-01",
+  "abdmCompliance": {
+    "hipEnabled": true,
+    "hiuEnabled": true,
+    "consentManagerLinked": true,
+    "digitalSignatureActive": true,
+    "fhirCompliant": true,
+    "lastComplianceAudit": "2024-04-15",
+    "complianceScore": 94,
+    "nextAuditDue": "2024-10-15",
+    "abdmCertificateId": "ABDM-CERT-GJ-2022-0551"
+  },
+  "gatewayConfig": {
+    "subscriberId": "HFR-GJ-H-2024-0551",
+    "clientId": "lifeline-rajkot",
+    "environment": "SANDBOX",
+    "gatewayBaseUrl": "https://dev.abdm.gov.in/gateway"
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "licenceId": "AERB-001",
+    "equipmentId": "AST-0001",
+    "equipmentName": "MRI Scanner 1.5T",
+    "licenceNo": "AERB/MH/2024/100",
+    "expiryDate": "2026-07-15",
+    "status": "Expiring Soon",
+    "location": "Radiology Block"
+  },
+  {
+    "licenceId": "AERB-002",
+    "equipmentId": "AST-0002",
+    "equipmentName": "CT Scanner 128-slice",
+    "licenceNo": "AERB/MH/2024/101",
+    "expiryDate": "2026-06-15",
+    "status": "Expired",
+    "location": "Radiology Block"
+  },
+  {
+    "licenceId": "AERB-003",
+    "equipmentId": "AST-0006",
+    "equipmentName": "X-Ray Machine",
+    "licenceNo": "AERB/MH/2024/102",
+    "expiryDate": "2026-12-22",
+    "status": "Valid",
+    "location": "Radiology"
+  },
+  {
+    "licenceId": "AERB-004",
+    "equipmentId": "AST-0007",
+    "equipmentName": "C-Arm OT-1",
+    "licenceNo": "AERB/MH/2024/103",
+    "expiryDate": "2026-12-22",
+    "status": "Valid",
+    "location": "OT Complex"
+  },
+  {
+    "licenceId": "AERB-005",
+    "equipmentId": "AST-0014",
+    "equipmentName": "Linac Simulator",
+    "licenceNo": "AERB/MH/2024/104",
+    "expiryDate": "2026-12-22",
+    "status": "Valid",
+    "location": "Radiation Oncology"
+  }
+]

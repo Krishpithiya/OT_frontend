@@ -1,0 +1,23 @@
+[
+  {
+    "templateId": "WA-001",
+    "name": "Lab Report Delivery",
+    "type": "Lab Report",
+    "enabled": true,
+    "lastSentAt": "2026-06-24T08:00:00"
+  },
+  {
+    "templateId": "WA-002",
+    "name": "Bill Payment Link",
+    "type": "Bill Link",
+    "enabled": true,
+    "lastSentAt": "2026-06-24T11:30:00"
+  },
+  {
+    "templateId": "WA-003",
+    "name": "Appointment Reminder",
+    "type": "Appointment Reminder",
+    "enabled": true,
+    "lastSentAt": "2026-06-24T07:00:00"
+  }
+]

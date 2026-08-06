@@ -1,0 +1,15 @@
+[
+  {
+    "logId": "MOB-001",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "sessionDate": "2026-06-24T09:00:00.000Z",
+    "mobilityLevel": "Sitting edge of bed",
+    "durationMins": 15,
+    "vitalsBefore": { "hr": 78, "bp": "118/72", "spo2": 96 },
+    "vitalsAfter": { "hr": 82, "bp": "120/74", "spo2": 95 },
+    "barriers": ["Sedation"],
+    "physiotherapist": "PT Mehta",
+    "notes": "Tolerated well"
+  }
+]

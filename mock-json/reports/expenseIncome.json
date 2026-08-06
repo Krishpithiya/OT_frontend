@@ -1,0 +1,182 @@
+[
+  {
+    "month": "2025-07",
+    "monthLabel": "Jul 2025",
+    "totalIncome": 28242592,
+    "operatingExpenses": {
+      "salaries": 11297037,
+      "medicalConsumables": 4518815,
+      "utilities": 698596,
+      "maintenance": 601264,
+      "other": 505685
+    },
+    "totalExpenses": 17621397,
+    "netSurplus": 10621195,
+    "expenseToIncomeRatio": 0.62
+  },
+  {
+    "month": "2025-08",
+    "monthLabel": "Aug 2025",
+    "totalIncome": 35329683,
+    "operatingExpenses": {
+      "salaries": 13778576,
+      "medicalConsumables": 4592859,
+      "utilities": 537886,
+      "maintenance": 376308,
+      "other": 508089
+    },
+    "totalExpenses": 19793718,
+    "netSurplus": 15535965,
+    "expenseToIncomeRatio": 0.56
+  },
+  {
+    "month": "2025-09",
+    "monthLabel": "Sep 2025",
+    "totalIncome": 31779869,
+    "operatingExpenses": {
+      "salaries": 12394149,
+      "medicalConsumables": 5402578,
+      "utilities": 789991,
+      "maintenance": 497132,
+      "other": 469968
+    },
+    "totalExpenses": 19553818,
+    "netSurplus": 12226051,
+    "expenseToIncomeRatio": 0.62
+  },
+  {
+    "month": "2025-10",
+    "monthLabel": "Oct 2025",
+    "totalIncome": 35266937,
+    "operatingExpenses": {
+      "salaries": 13754105,
+      "medicalConsumables": 5995379,
+      "utilities": 657285,
+      "maintenance": 573053,
+      "other": 311960
+    },
+    "totalExpenses": 21291782,
+    "netSurplus": 13975155,
+    "expenseToIncomeRatio": 0.6
+  },
+  {
+    "month": "2025-11",
+    "monthLabel": "Nov 2025",
+    "totalIncome": 32202302,
+    "operatingExpenses": {
+      "salaries": 14491036,
+      "medicalConsumables": 4186299,
+      "utilities": 701308,
+      "maintenance": 518134,
+      "other": 358819
+    },
+    "totalExpenses": 20255596,
+    "netSurplus": 11946706,
+    "expenseToIncomeRatio": 0.63
+  },
+  {
+    "month": "2025-12",
+    "monthLabel": "Dec 2025",
+    "totalIncome": 33303156,
+    "operatingExpenses": {
+      "salaries": 15319452,
+      "medicalConsumables": 4995473,
+      "utilities": 486877,
+      "maintenance": 584058,
+      "other": 454242
+    },
+    "totalExpenses": 21840102,
+    "netSurplus": 11463054,
+    "expenseToIncomeRatio": 0.66
+  },
+  {
+    "month": "2026-01",
+    "monthLabel": "Jan 2026",
+    "totalIncome": 31512948,
+    "operatingExpenses": {
+      "salaries": 13235438,
+      "medicalConsumables": 5357201,
+      "utilities": 675452,
+      "maintenance": 531729,
+      "other": 501790
+    },
+    "totalExpenses": 20301610,
+    "netSurplus": 11211338,
+    "expenseToIncomeRatio": 0.64
+  },
+  {
+    "month": "2026-02",
+    "monthLabel": "Feb 2026",
+    "totalIncome": 35246875,
+    "operatingExpenses": {
+      "salaries": 14451219,
+      "medicalConsumables": 4934563,
+      "utilities": 723724,
+      "maintenance": 343272,
+      "other": 482564
+    },
+    "totalExpenses": 20935342,
+    "netSurplus": 14311533,
+    "expenseToIncomeRatio": 0.59
+  },
+  {
+    "month": "2026-03",
+    "monthLabel": "Mar 2026",
+    "totalIncome": 30416330,
+    "operatingExpenses": {
+      "salaries": 12774859,
+      "medicalConsumables": 5474939,
+      "utilities": 650478,
+      "maintenance": 561156,
+      "other": 494656
+    },
+    "totalExpenses": 19956088,
+    "netSurplus": 10460242,
+    "expenseToIncomeRatio": 0.66
+  },
+  {
+    "month": "2026-04",
+    "monthLabel": "Apr 2026",
+    "totalIncome": 33413998,
+    "operatingExpenses": {
+      "salaries": 15704579,
+      "medicalConsumables": 5346240,
+      "utilities": 765010,
+      "maintenance": 352251,
+      "other": 435000
+    },
+    "totalExpenses": 22603080,
+    "netSurplus": 10810918,
+    "expenseToIncomeRatio": 0.68
+  },
+  {
+    "month": "2026-05",
+    "monthLabel": "May 2026",
+    "totalIncome": 28974612,
+    "operatingExpenses": {
+      "salaries": 12169337,
+      "medicalConsumables": 4635938,
+      "utilities": 516069,
+      "maintenance": 327487,
+      "other": 444379
+    },
+    "totalExpenses": 18093210,
+    "netSurplus": 10881402,
+    "expenseToIncomeRatio": 0.62
+  },
+  {
+    "month": "2026-06",
+    "monthLabel": "Jun 2026",
+    "totalIncome": 29825698,
+    "operatingExpenses": {
+      "salaries": 12228536,
+      "medicalConsumables": 3877341,
+      "utilities": 699229,
+      "maintenance": 476370,
+      "other": 524247
+    },
+    "totalExpenses": 17805723,
+    "netSurplus": 12019975,
+    "expenseToIncomeRatio": 0.6
+  }
+]

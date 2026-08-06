@@ -1,0 +1,9032 @@
+[
+  {
+    "archiveId": "ARC-00001",
+    "date": "2026-06-08",
+    "modality": "CT",
+    "totalStudies": 9,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 91,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00002",
+    "date": "2026-06-08",
+    "modality": "MRI",
+    "totalStudies": 20,
+    "reportedStudies": 11,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00003",
+    "date": "2026-06-08",
+    "modality": "X-Ray",
+    "totalStudies": 18,
+    "reportedStudies": 10,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 87,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00004",
+    "date": "2026-06-08",
+    "modality": "USG",
+    "totalStudies": 13,
+    "reportedStudies": 8,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 89,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00005",
+    "date": "2026-06-08",
+    "modality": "Mammography",
+    "totalStudies": 22,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 70,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00006",
+    "date": "2026-06-08",
+    "modality": "Fluoroscopy",
+    "totalStudies": 16,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 90,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00007",
+    "date": "2026-06-08",
+    "modality": "DEXA",
+    "totalStudies": 10,
+    "reportedStudies": 16,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00008",
+    "date": "2026-06-07",
+    "modality": "CT",
+    "totalStudies": 8,
+    "reportedStudies": 13,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00009",
+    "date": "2026-06-07",
+    "modality": "MRI",
+    "totalStudies": 10,
+    "reportedStudies": 19,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 44,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00010",
+    "date": "2026-06-07",
+    "modality": "X-Ray",
+    "totalStudies": 8,
+    "reportedStudies": 13,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00011",
+    "date": "2026-06-07",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00012",
+    "date": "2026-06-07",
+    "modality": "Mammography",
+    "totalStudies": 13,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00013",
+    "date": "2026-06-07",
+    "modality": "Fluoroscopy",
+    "totalStudies": 13,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 64,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00014",
+    "date": "2026-06-07",
+    "modality": "DEXA",
+    "totalStudies": 10,
+    "reportedStudies": 8,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 60,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00015",
+    "date": "2026-06-06",
+    "modality": "CT",
+    "totalStudies": 14,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 73,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00016",
+    "date": "2026-06-06",
+    "modality": "MRI",
+    "totalStudies": 8,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 49,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00017",
+    "date": "2026-06-06",
+    "modality": "X-Ray",
+    "totalStudies": 9,
+    "reportedStudies": 18,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 73,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00018",
+    "date": "2026-06-06",
+    "modality": "USG",
+    "totalStudies": 18,
+    "reportedStudies": 20,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 42,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00019",
+    "date": "2026-06-06",
+    "modality": "Mammography",
+    "totalStudies": 10,
+    "reportedStudies": 7,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00020",
+    "date": "2026-06-06",
+    "modality": "Fluoroscopy",
+    "totalStudies": 15,
+    "reportedStudies": 10,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00021",
+    "date": "2026-06-06",
+    "modality": "DEXA",
+    "totalStudies": 8,
+    "reportedStudies": 16,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 80,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00022",
+    "date": "2026-06-05",
+    "modality": "CT",
+    "totalStudies": 22,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 46,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00023",
+    "date": "2026-06-05",
+    "modality": "MRI",
+    "totalStudies": 10,
+    "reportedStudies": 8,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00024",
+    "date": "2026-06-05",
+    "modality": "X-Ray",
+    "totalStudies": 17,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00025",
+    "date": "2026-06-05",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 66,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00026",
+    "date": "2026-06-05",
+    "modality": "Mammography",
+    "totalStudies": 10,
+    "reportedStudies": 20,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 68,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00027",
+    "date": "2026-06-05",
+    "modality": "Fluoroscopy",
+    "totalStudies": 13,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 56,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00028",
+    "date": "2026-06-05",
+    "modality": "DEXA",
+    "totalStudies": 16,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 41,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00029",
+    "date": "2026-06-04",
+    "modality": "CT",
+    "totalStudies": 16,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 94,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00030",
+    "date": "2026-06-04",
+    "modality": "MRI",
+    "totalStudies": 20,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 64,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00031",
+    "date": "2026-06-04",
+    "modality": "X-Ray",
+    "totalStudies": 21,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00032",
+    "date": "2026-06-04",
+    "modality": "USG",
+    "totalStudies": 20,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 55,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00033",
+    "date": "2026-06-04",
+    "modality": "Mammography",
+    "totalStudies": 8,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 72,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00034",
+    "date": "2026-06-04",
+    "modality": "Fluoroscopy",
+    "totalStudies": 15,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00035",
+    "date": "2026-06-04",
+    "modality": "DEXA",
+    "totalStudies": 14,
+    "reportedStudies": 18,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00036",
+    "date": "2026-06-03",
+    "modality": "CT",
+    "totalStudies": 17,
+    "reportedStudies": 8,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 45,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00037",
+    "date": "2026-06-03",
+    "modality": "MRI",
+    "totalStudies": 22,
+    "reportedStudies": 18,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 53,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00038",
+    "date": "2026-06-03",
+    "modality": "X-Ray",
+    "totalStudies": 18,
+    "reportedStudies": 19,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 88,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00039",
+    "date": "2026-06-03",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00040",
+    "date": "2026-06-03",
+    "modality": "Mammography",
+    "totalStudies": 11,
+    "reportedStudies": 10,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 53,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00041",
+    "date": "2026-06-03",
+    "modality": "Fluoroscopy",
+    "totalStudies": 9,
+    "reportedStudies": 9,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 48,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00042",
+    "date": "2026-06-03",
+    "modality": "DEXA",
+    "totalStudies": 15,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00043",
+    "date": "2026-06-02",
+    "modality": "CT",
+    "totalStudies": 14,
+    "reportedStudies": 16,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 65,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00044",
+    "date": "2026-06-02",
+    "modality": "MRI",
+    "totalStudies": 11,
+    "reportedStudies": 10,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 95,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00045",
+    "date": "2026-06-02",
+    "modality": "X-Ray",
+    "totalStudies": 12,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 87,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00046",
+    "date": "2026-06-02",
+    "modality": "USG",
+    "totalStudies": 20,
+    "reportedStudies": 18,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00047",
+    "date": "2026-06-02",
+    "modality": "Mammography",
+    "totalStudies": 11,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 35,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00048",
+    "date": "2026-06-02",
+    "modality": "Fluoroscopy",
+    "totalStudies": 11,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00049",
+    "date": "2026-06-02",
+    "modality": "DEXA",
+    "totalStudies": 12,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 39,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00050",
+    "date": "2026-06-01",
+    "modality": "CT",
+    "totalStudies": 18,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00051",
+    "date": "2026-06-01",
+    "modality": "MRI",
+    "totalStudies": 16,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00052",
+    "date": "2026-06-01",
+    "modality": "X-Ray",
+    "totalStudies": 17,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 70,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00053",
+    "date": "2026-06-01",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 76,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00054",
+    "date": "2026-06-01",
+    "modality": "Mammography",
+    "totalStudies": 18,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00055",
+    "date": "2026-06-01",
+    "modality": "Fluoroscopy",
+    "totalStudies": 17,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00056",
+    "date": "2026-06-01",
+    "modality": "DEXA",
+    "totalStudies": 22,
+    "reportedStudies": 9,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 44,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00057",
+    "date": "2026-05-31",
+    "modality": "CT",
+    "totalStudies": 21,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00058",
+    "date": "2026-05-31",
+    "modality": "MRI",
+    "totalStudies": 8,
+    "reportedStudies": 18,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 47,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00059",
+    "date": "2026-05-31",
+    "modality": "X-Ray",
+    "totalStudies": 20,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 48,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00060",
+    "date": "2026-05-31",
+    "modality": "USG",
+    "totalStudies": 19,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 79,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00061",
+    "date": "2026-05-31",
+    "modality": "Mammography",
+    "totalStudies": 11,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 62,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00062",
+    "date": "2026-05-31",
+    "modality": "Fluoroscopy",
+    "totalStudies": 12,
+    "reportedStudies": 11,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 42,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00063",
+    "date": "2026-05-31",
+    "modality": "DEXA",
+    "totalStudies": 16,
+    "reportedStudies": 11,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 72,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00064",
+    "date": "2026-05-30",
+    "modality": "CT",
+    "totalStudies": 16,
+    "reportedStudies": 13,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00065",
+    "date": "2026-05-30",
+    "modality": "MRI",
+    "totalStudies": 12,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 56,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00066",
+    "date": "2026-05-30",
+    "modality": "X-Ray",
+    "totalStudies": 12,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 89,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00067",
+    "date": "2026-05-30",
+    "modality": "USG",
+    "totalStudies": 13,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 73,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00068",
+    "date": "2026-05-30",
+    "modality": "Mammography",
+    "totalStudies": 12,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 81,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00069",
+    "date": "2026-05-30",
+    "modality": "Fluoroscopy",
+    "totalStudies": 21,
+    "reportedStudies": 11,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 58,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00070",
+    "date": "2026-05-30",
+    "modality": "DEXA",
+    "totalStudies": 10,
+    "reportedStudies": 16,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 71,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00071",
+    "date": "2026-05-29",
+    "modality": "CT",
+    "totalStudies": 22,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00072",
+    "date": "2026-05-29",
+    "modality": "MRI",
+    "totalStudies": 10,
+    "reportedStudies": 17,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 50,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00073",
+    "date": "2026-05-29",
+    "modality": "X-Ray",
+    "totalStudies": 21,
+    "reportedStudies": 11,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 63,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00074",
+    "date": "2026-05-29",
+    "modality": "USG",
+    "totalStudies": 11,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 59,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00075",
+    "date": "2026-05-29",
+    "modality": "Mammography",
+    "totalStudies": 13,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 63,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00076",
+    "date": "2026-05-29",
+    "modality": "Fluoroscopy",
+    "totalStudies": 16,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 76,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00077",
+    "date": "2026-05-29",
+    "modality": "DEXA",
+    "totalStudies": 20,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 86,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00078",
+    "date": "2026-05-28",
+    "modality": "CT",
+    "totalStudies": 17,
+    "reportedStudies": 17,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 84,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00079",
+    "date": "2026-05-28",
+    "modality": "MRI",
+    "totalStudies": 10,
+    "reportedStudies": 16,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 60,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00080",
+    "date": "2026-05-28",
+    "modality": "X-Ray",
+    "totalStudies": 9,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 89,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00081",
+    "date": "2026-05-28",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 19,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 79,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00082",
+    "date": "2026-05-28",
+    "modality": "Mammography",
+    "totalStudies": 9,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00083",
+    "date": "2026-05-28",
+    "modality": "Fluoroscopy",
+    "totalStudies": 22,
+    "reportedStudies": 19,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 44,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00084",
+    "date": "2026-05-28",
+    "modality": "DEXA",
+    "totalStudies": 22,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00085",
+    "date": "2026-05-27",
+    "modality": "CT",
+    "totalStudies": 13,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00086",
+    "date": "2026-05-27",
+    "modality": "MRI",
+    "totalStudies": 15,
+    "reportedStudies": 17,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00087",
+    "date": "2026-05-27",
+    "modality": "X-Ray",
+    "totalStudies": 15,
+    "reportedStudies": 16,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 70,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00088",
+    "date": "2026-05-27",
+    "modality": "USG",
+    "totalStudies": 17,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 38,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00089",
+    "date": "2026-05-27",
+    "modality": "Mammography",
+    "totalStudies": 10,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 89,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00090",
+    "date": "2026-05-27",
+    "modality": "Fluoroscopy",
+    "totalStudies": 9,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00091",
+    "date": "2026-05-27",
+    "modality": "DEXA",
+    "totalStudies": 20,
+    "reportedStudies": 11,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 53,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00092",
+    "date": "2026-05-26",
+    "modality": "CT",
+    "totalStudies": 10,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 92,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00093",
+    "date": "2026-05-26",
+    "modality": "MRI",
+    "totalStudies": 15,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 95,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00094",
+    "date": "2026-05-26",
+    "modality": "X-Ray",
+    "totalStudies": 9,
+    "reportedStudies": 16,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00095",
+    "date": "2026-05-26",
+    "modality": "USG",
+    "totalStudies": 20,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 42,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00096",
+    "date": "2026-05-26",
+    "modality": "Mammography",
+    "totalStudies": 8,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 80,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00097",
+    "date": "2026-05-26",
+    "modality": "Fluoroscopy",
+    "totalStudies": 17,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00098",
+    "date": "2026-05-26",
+    "modality": "DEXA",
+    "totalStudies": 15,
+    "reportedStudies": 16,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 84,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00099",
+    "date": "2026-05-25",
+    "modality": "CT",
+    "totalStudies": 17,
+    "reportedStudies": 18,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 86,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00100",
+    "date": "2026-05-25",
+    "modality": "MRI",
+    "totalStudies": 14,
+    "reportedStudies": 11,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 52,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00101",
+    "date": "2026-05-25",
+    "modality": "X-Ray",
+    "totalStudies": 11,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 69,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00102",
+    "date": "2026-05-25",
+    "modality": "USG",
+    "totalStudies": 13,
+    "reportedStudies": 10,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 68,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00103",
+    "date": "2026-05-25",
+    "modality": "Mammography",
+    "totalStudies": 15,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00104",
+    "date": "2026-05-25",
+    "modality": "Fluoroscopy",
+    "totalStudies": 9,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00105",
+    "date": "2026-05-25",
+    "modality": "DEXA",
+    "totalStudies": 15,
+    "reportedStudies": 9,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00106",
+    "date": "2026-05-24",
+    "modality": "CT",
+    "totalStudies": 14,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 77,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00107",
+    "date": "2026-05-24",
+    "modality": "MRI",
+    "totalStudies": 14,
+    "reportedStudies": 8,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00108",
+    "date": "2026-05-24",
+    "modality": "X-Ray",
+    "totalStudies": 20,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 86,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00109",
+    "date": "2026-05-24",
+    "modality": "USG",
+    "totalStudies": 17,
+    "reportedStudies": 10,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 90,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00110",
+    "date": "2026-05-24",
+    "modality": "Mammography",
+    "totalStudies": 20,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 69,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00111",
+    "date": "2026-05-24",
+    "modality": "Fluoroscopy",
+    "totalStudies": 22,
+    "reportedStudies": 18,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 61,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00112",
+    "date": "2026-05-24",
+    "modality": "DEXA",
+    "totalStudies": 13,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 38,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00113",
+    "date": "2026-05-23",
+    "modality": "CT",
+    "totalStudies": 16,
+    "reportedStudies": 17,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00114",
+    "date": "2026-05-23",
+    "modality": "MRI",
+    "totalStudies": 8,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 77,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00115",
+    "date": "2026-05-23",
+    "modality": "X-Ray",
+    "totalStudies": 18,
+    "reportedStudies": 15,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 45,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00116",
+    "date": "2026-05-23",
+    "modality": "USG",
+    "totalStudies": 18,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 47,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00117",
+    "date": "2026-05-23",
+    "modality": "Mammography",
+    "totalStudies": 8,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 41,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00118",
+    "date": "2026-05-23",
+    "modality": "Fluoroscopy",
+    "totalStudies": 15,
+    "reportedStudies": 13,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 89,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00119",
+    "date": "2026-05-23",
+    "modality": "DEXA",
+    "totalStudies": 20,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 70,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00120",
+    "date": "2026-05-22",
+    "modality": "CT",
+    "totalStudies": 8,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00121",
+    "date": "2026-05-22",
+    "modality": "MRI",
+    "totalStudies": 13,
+    "reportedStudies": 19,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 81,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00122",
+    "date": "2026-05-22",
+    "modality": "X-Ray",
+    "totalStudies": 19,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 93,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00123",
+    "date": "2026-05-22",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 16,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 48,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00124",
+    "date": "2026-05-22",
+    "modality": "Mammography",
+    "totalStudies": 20,
+    "reportedStudies": 14,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00125",
+    "date": "2026-05-22",
+    "modality": "Fluoroscopy",
+    "totalStudies": 12,
+    "reportedStudies": 12,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 58,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00126",
+    "date": "2026-05-22",
+    "modality": "DEXA",
+    "totalStudies": 15,
+    "reportedStudies": 16,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 43,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00127",
+    "date": "2026-05-21",
+    "modality": "CT",
+    "totalStudies": 8,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 87,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00128",
+    "date": "2026-05-21",
+    "modality": "MRI",
+    "totalStudies": 22,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00129",
+    "date": "2026-05-21",
+    "modality": "X-Ray",
+    "totalStudies": 9,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 59,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00130",
+    "date": "2026-05-21",
+    "modality": "USG",
+    "totalStudies": 14,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 86,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00131",
+    "date": "2026-05-21",
+    "modality": "Mammography",
+    "totalStudies": 13,
+    "reportedStudies": 12,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 77,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00132",
+    "date": "2026-05-21",
+    "modality": "Fluoroscopy",
+    "totalStudies": 12,
+    "reportedStudies": 14,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 79,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00133",
+    "date": "2026-05-21",
+    "modality": "DEXA",
+    "totalStudies": 18,
+    "reportedStudies": 14,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 60,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00134",
+    "date": "2026-05-20",
+    "modality": "CT",
+    "totalStudies": 11,
+    "reportedStudies": 19,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 47,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00135",
+    "date": "2026-05-20",
+    "modality": "MRI",
+    "totalStudies": 11,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00136",
+    "date": "2026-05-20",
+    "modality": "X-Ray",
+    "totalStudies": 21,
+    "reportedStudies": 17,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00137",
+    "date": "2026-05-20",
+    "modality": "USG",
+    "totalStudies": 8,
+    "reportedStudies": 11,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00138",
+    "date": "2026-05-20",
+    "modality": "Mammography",
+    "totalStudies": 21,
+    "reportedStudies": 10,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 81,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00139",
+    "date": "2026-05-20",
+    "modality": "Fluoroscopy",
+    "totalStudies": 14,
+    "reportedStudies": 17,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00140",
+    "date": "2026-05-20",
+    "modality": "DEXA",
+    "totalStudies": 8,
+    "reportedStudies": 6,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 55,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00141",
+    "date": "2026-05-19",
+    "modality": "CT",
+    "totalStudies": 12,
+    "reportedStudies": 13,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00142",
+    "date": "2026-05-19",
+    "modality": "MRI",
+    "totalStudies": 14,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00143",
+    "date": "2026-05-19",
+    "modality": "X-Ray",
+    "totalStudies": 20,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 72,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00144",
+    "date": "2026-05-19",
+    "modality": "USG",
+    "totalStudies": 20,
+    "reportedStudies": 14,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 53,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00145",
+    "date": "2026-05-19",
+    "modality": "Mammography",
+    "totalStudies": 8,
+    "reportedStudies": 13,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 73,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00146",
+    "date": "2026-05-19",
+    "modality": "Fluoroscopy",
+    "totalStudies": 17,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 95,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00147",
+    "date": "2026-05-19",
+    "modality": "DEXA",
+    "totalStudies": 13,
+    "reportedStudies": 17,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 71,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00148",
+    "date": "2026-05-18",
+    "modality": "CT",
+    "totalStudies": 15,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 47,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00149",
+    "date": "2026-05-18",
+    "modality": "MRI",
+    "totalStudies": 20,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 73,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00150",
+    "date": "2026-05-18",
+    "modality": "X-Ray",
+    "totalStudies": 17,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 82,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00151",
+    "date": "2026-05-18",
+    "modality": "USG",
+    "totalStudies": 10,
+    "reportedStudies": 7,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 37,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00152",
+    "date": "2026-05-18",
+    "modality": "Mammography",
+    "totalStudies": 21,
+    "reportedStudies": 14,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 58,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00153",
+    "date": "2026-05-18",
+    "modality": "Fluoroscopy",
+    "totalStudies": 9,
+    "reportedStudies": 11,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00154",
+    "date": "2026-05-18",
+    "modality": "DEXA",
+    "totalStudies": 19,
+    "reportedStudies": 20,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 35,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00155",
+    "date": "2026-05-17",
+    "modality": "CT",
+    "totalStudies": 20,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 60,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00156",
+    "date": "2026-05-17",
+    "modality": "MRI",
+    "totalStudies": 19,
+    "reportedStudies": 20,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 64,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00157",
+    "date": "2026-05-17",
+    "modality": "X-Ray",
+    "totalStudies": 17,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00158",
+    "date": "2026-05-17",
+    "modality": "USG",
+    "totalStudies": 13,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 94,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00159",
+    "date": "2026-05-17",
+    "modality": "Mammography",
+    "totalStudies": 22,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 93,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00160",
+    "date": "2026-05-17",
+    "modality": "Fluoroscopy",
+    "totalStudies": 19,
+    "reportedStudies": 14,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 90,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00161",
+    "date": "2026-05-17",
+    "modality": "DEXA",
+    "totalStudies": 21,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00162",
+    "date": "2026-05-16",
+    "modality": "CT",
+    "totalStudies": 9,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 86,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00163",
+    "date": "2026-05-16",
+    "modality": "MRI",
+    "totalStudies": 11,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 46,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00164",
+    "date": "2026-05-16",
+    "modality": "X-Ray",
+    "totalStudies": 12,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00165",
+    "date": "2026-05-16",
+    "modality": "USG",
+    "totalStudies": 9,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00166",
+    "date": "2026-05-16",
+    "modality": "Mammography",
+    "totalStudies": 15,
+    "reportedStudies": 15,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 69,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00167",
+    "date": "2026-05-16",
+    "modality": "Fluoroscopy",
+    "totalStudies": 22,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 77,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00168",
+    "date": "2026-05-16",
+    "modality": "DEXA",
+    "totalStudies": 22,
+    "reportedStudies": 10,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 68,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00169",
+    "date": "2026-05-15",
+    "modality": "CT",
+    "totalStudies": 10,
+    "reportedStudies": 14,
+    "criticalStudies": 1,
+    "pendingReports": 1,
+    "avgTatMins": 46,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00170",
+    "date": "2026-05-15",
+    "modality": "MRI",
+    "totalStudies": 8,
+    "reportedStudies": 10,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 53,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00171",
+    "date": "2026-05-15",
+    "modality": "X-Ray",
+    "totalStudies": 18,
+    "reportedStudies": 7,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00172",
+    "date": "2026-05-15",
+    "modality": "USG",
+    "totalStudies": 9,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 91,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00173",
+    "date": "2026-05-15",
+    "modality": "Mammography",
+    "totalStudies": 12,
+    "reportedStudies": 11,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 65,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00174",
+    "date": "2026-05-15",
+    "modality": "Fluoroscopy",
+    "totalStudies": 10,
+    "reportedStudies": 19,
+    "criticalStudies": 0,
+    "pendingReports": 2,
+    "avgTatMins": 77,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00175",
+    "date": "2026-05-15",
+    "modality": "DEXA",
+    "totalStudies": 15,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 85,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00176",
+    "date": "2026-05-14",
+    "modality": "CT",
+    "totalStudies": 21,
+    "reportedStudies": 13,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00177",
+    "date": "2026-05-14",
+    "modality": "MRI",
+    "totalStudies": 20,
+    "reportedStudies": 18,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 39,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00178",
+    "date": "2026-05-14",
+    "modality": "X-Ray",
+    "totalStudies": 18,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 69,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00179",
+    "date": "2026-05-14",
+    "modality": "USG",
+    "totalStudies": 18,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 68,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00180",
+    "date": "2026-05-14",
+    "modality": "Mammography",
+    "totalStudies": 9,
+    "reportedStudies": 15,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 82,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00181",
+    "date": "2026-05-14",
+    "modality": "Fluoroscopy",
+    "totalStudies": 9,
+    "reportedStudies": 11,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 61,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00182",
+    "date": "2026-05-14",
+    "modality": "DEXA",
+    "totalStudies": 22,
+    "reportedStudies": 17,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 87,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00183",
+    "date": "2026-05-13",
+    "modality": "CT",
+    "totalStudies": 20,
+    "reportedStudies": 16,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 61,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00184",
+    "date": "2026-05-13",
+    "modality": "MRI",
+    "totalStudies": 15,
+    "reportedStudies": 6,
+    "criticalStudies": 1,
+    "pendingReports": 3,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00185",
+    "date": "2026-05-13",
+    "modality": "X-Ray",
+    "totalStudies": 19,
+    "reportedStudies": 13,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 47,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00186",
+    "date": "2026-05-13",
+    "modality": "USG",
+    "totalStudies": 8,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 57,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00187",
+    "date": "2026-05-13",
+    "modality": "Mammography",
+    "totalStudies": 19,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00188",
+    "date": "2026-05-13",
+    "modality": "Fluoroscopy",
+    "totalStudies": 18,
+    "reportedStudies": 6,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 64,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00189",
+    "date": "2026-05-13",
+    "modality": "DEXA",
+    "totalStudies": 10,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 37,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00190",
+    "date": "2026-05-12",
+    "modality": "CT",
+    "totalStudies": 11,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 88,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00191",
+    "date": "2026-05-12",
+    "modality": "MRI",
+    "totalStudies": 16,
+    "reportedStudies": 10,
+    "criticalStudies": 1,
+    "pendingReports": 2,
+    "avgTatMins": 81,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 4
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00192",
+    "date": "2026-05-12",
+    "modality": "X-Ray",
+    "totalStudies": 22,
+    "reportedStudies": 9,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 81,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00193",
+    "date": "2026-05-12",
+    "modality": "USG",
+    "totalStudies": 8,
+    "reportedStudies": 19,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00194",
+    "date": "2026-05-12",
+    "modality": "Mammography",
+    "totalStudies": 22,
+    "reportedStudies": 7,
+    "criticalStudies": 2,
+    "pendingReports": 3,
+    "avgTatMins": 61,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00195",
+    "date": "2026-05-12",
+    "modality": "Fluoroscopy",
+    "totalStudies": 22,
+    "reportedStudies": 14,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 95,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00196",
+    "date": "2026-05-12",
+    "modality": "DEXA",
+    "totalStudies": 18,
+    "reportedStudies": 14,
+    "criticalStudies": 2,
+    "pendingReports": 2,
+    "avgTatMins": 75,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00197",
+    "date": "2026-05-11",
+    "modality": "CT",
+    "totalStudies": 18,
+    "reportedStudies": 12,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 36,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 6
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00198",
+    "date": "2026-05-11",
+    "modality": "MRI",
+    "totalStudies": 20,
+    "reportedStudies": 13,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00199",
+    "date": "2026-05-11",
+    "modality": "X-Ray",
+    "totalStudies": 15,
+    "reportedStudies": 20,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 3
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 2
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00200",
+    "date": "2026-05-11",
+    "modality": "USG",
+    "totalStudies": 19,
+    "reportedStudies": 14,
+    "criticalStudies": 1,
+    "pendingReports": 0,
+    "avgTatMins": 84,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00201",
+    "date": "2026-05-11",
+    "modality": "Mammography",
+    "totalStudies": 17,
+    "reportedStudies": 20,
+    "criticalStudies": 0,
+    "pendingReports": 1,
+    "avgTatMins": 94,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00202",
+    "date": "2026-05-11",
+    "modality": "Fluoroscopy",
+    "totalStudies": 21,
+    "reportedStudies": 19,
+    "criticalStudies": 0,
+    "pendingReports": 0,
+    "avgTatMins": 78,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 2
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00203",
+    "date": "2026-05-11",
+    "modality": "DEXA",
+    "totalStudies": 13,
+    "reportedStudies": 8,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 51,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 3
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 6
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 4
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 7
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00204",
+    "date": "2026-05-10",
+    "modality": "CT",
+    "totalStudies": 8,
+    "reportedStudies": 9,
+    "criticalStudies": 2,
+    "pendingReports": 1,
+    "avgTatMins": 50,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 6
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 4
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 8
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00205",
+    "date": "2026-05-10",
+    "modality": "MRI",
+    "totalStudies": 22,
+    "reportedStudies": 20,
+    "criticalStudies": 2,
+    "pendingReports": 0,
+    "avgTatMins": 67,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 1
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 1
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 1
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 8
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00206",
+    "date": "2026-05-10",
+    "modality": "X-Ray",
+    "totalStudies": 16,
+    "reportedStudies": 17,
+    "criticalStudies": 0,
+    "pendingReports": 3,
+    "avgTatMins": 70,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 2
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 5
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 4
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00207",
+    "date": "2026-05-10",
+    "modality": "USG",
+    "totalStudies": 19,
+    "reportedStudies": 13,
+    "criticalStudies": 1,
+    "pendingReports": 4,
+    "avgTatMins": 74,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 5
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 4
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 6
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 6
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00208",
+    "date": "2026-05-10",
+    "modality": "Mammography",
+    "totalStudies": 21,
+    "reportedStudies": 13,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 40,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 5
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 5
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 3
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 2
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00209",
+    "date": "2026-05-10",
+    "modality": "Fluoroscopy",
+    "totalStudies": 11,
+    "reportedStudies": 7,
+    "criticalStudies": 0,
+    "pendingReports": 4,
+    "avgTatMins": 83,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 2
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 7
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 5
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 5
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "archiveId": "ARC-00210",
+    "date": "2026-05-10",
+    "modality": "DEXA",
+    "totalStudies": 17,
+    "reportedStudies": 19,
+    "criticalStudies": 2,
+    "pendingReports": 4,
+    "avgTatMins": 57,
+    "byBodyPart": [
+      {
+        "bodyPart": "Chest",
+        "count": 4
+      },
+      {
+        "bodyPart": "Abdomen",
+        "count": 1
+      },
+      {
+        "bodyPart": "Brain",
+        "count": 3
+      },
+      {
+        "bodyPart": "Spine",
+        "count": 3
+      }
+    ],
+    "byRadiologist": [
+      {
+        "radiologistName": "Dr. Priya Mehta",
+        "count": 2
+      },
+      {
+        "radiologistName": "Dr. Anil Sharma",
+        "count": 6
+      },
+      {
+        "radiologistName": "Dr. Kavita Desai",
+        "count": 3
+      }
+    ],
+    "notes": ""
+  }
+]

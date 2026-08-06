@@ -1,0 +1,102 @@
+[
+  {
+    "assessmentId": "ANA-A-001",
+    "caseId": "CASE-001",
+    "asaGrade": "I",
+    "airwayAssessment": "Mallampati I",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-002",
+    "caseId": "CASE-002",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-003",
+    "caseId": "CASE-003",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-004",
+    "caseId": "CASE-004",
+    "asaGrade": "III",
+    "airwayAssessment": "Mallampati III",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-005",
+    "caseId": "CASE-005",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati I",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-006",
+    "caseId": "CASE-006",
+    "asaGrade": "III",
+    "airwayAssessment": "Mallampati II",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-007",
+    "caseId": "CASE-007",
+    "asaGrade": "I",
+    "airwayAssessment": "Mallampati I",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-008",
+    "caseId": "CASE-008",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-009",
+    "caseId": "CASE-009",
+    "asaGrade": "IV",
+    "airwayAssessment": "Difficult airway anticipated",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "Full stomach — emergency; RSI planned",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  },
+  {
+    "assessmentId": "ANA-A-010",
+    "caseId": "CASE-010",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II",
+    "fastingStatus": "NPO since midnight",
+    "comorbidityNotes": "No concerns",
+    "assessedBy": "Dr. Anaesthetist",
+    "assessedAt": "2026-06-27T05:30:00.000Z"
+  }
+]

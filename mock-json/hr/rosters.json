@@ -1,0 +1,66 @@
+[
+  {
+    "rosterId": "RST-001",
+    "weekStart": "2026-06-22",
+    "department": "General Medicine",
+    "shift": "Morning",
+    "employeeId": "EMP-001",
+    "employeeName": "Dr. Rajesh Mehta"
+  },
+  {
+    "rosterId": "RST-002",
+    "weekStart": "2026-06-22",
+    "department": "Orthopedics",
+    "shift": "Afternoon",
+    "employeeId": "EMP-002",
+    "employeeName": "Dr. Priya Nair"
+  },
+  {
+    "rosterId": "RST-003",
+    "weekStart": "2026-06-22",
+    "department": "Inpatient / Nursing",
+    "shift": "Night",
+    "employeeId": "EMP-003",
+    "employeeName": "Nurse Sunita Desai"
+  },
+  {
+    "rosterId": "RST-004",
+    "weekStart": "2026-06-22",
+    "department": "ICU / Critical Care",
+    "shift": "Morning",
+    "employeeId": "EMP-004",
+    "employeeName": "Nurse Anita Verma"
+  },
+  {
+    "rosterId": "RST-005",
+    "weekStart": "2026-06-22",
+    "department": "Human Resources",
+    "shift": "Afternoon",
+    "employeeId": "EMP-005",
+    "employeeName": "Mr. Vikram Rao"
+  },
+  {
+    "rosterId": "RST-006",
+    "weekStart": "2026-06-22",
+    "department": "Billing & Finance",
+    "shift": "Night",
+    "employeeId": "EMP-006",
+    "employeeName": "Ms. Pooja Agarwal"
+  },
+  {
+    "rosterId": "RST-007",
+    "weekStart": "2026-06-22",
+    "department": "Anesthesiology",
+    "shift": "Morning",
+    "employeeId": "EMP-007",
+    "employeeName": "Dr. Sanjay Gupta"
+  },
+  {
+    "rosterId": "RST-008",
+    "weekStart": "2026-06-22",
+    "department": "Reception & Front Office",
+    "shift": "Afternoon",
+    "employeeId": "EMP-008",
+    "employeeName": "Ms. Rekha Nair"
+  }
+]

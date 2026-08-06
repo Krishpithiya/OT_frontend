@@ -1,0 +1,553 @@
+[
+  {
+    "orderId": "ORD-00001",
+    "consultationId": "CON-00001",
+    "uhid": "UH-2024-00001",
+    "doctorId": "DR-001",
+    "orderedAt": "2026-06-08T08:09:02.134Z",
+    "tests": [
+      {
+        "testCode": "CONS-GEN-001",
+        "testName": "General Consultation",
+        "orderType": "Lab",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Ordered",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00002",
+    "consultationId": "CON-00002",
+    "uhid": "UH-2024-00002",
+    "doctorId": "DR-002",
+    "orderedAt": "2026-06-08T08:10:02.134Z",
+    "tests": [
+      {
+        "testCode": "CONS-SPEC-002",
+        "testName": "Specialist Consultation",
+        "orderType": "Radiology",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "RIS",
+    "status": "Sample Collected",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00003",
+    "consultationId": "CON-00003",
+    "uhid": "UH-2024-00003",
+    "doctorId": "DR-003",
+    "orderedAt": "2026-06-08T08:11:02.134Z",
+    "tests": [
+      {
+        "testCode": "ECG-003",
+        "testName": "ECG",
+        "orderType": "ECG",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Processing",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00004",
+    "consultationId": "CON-00004",
+    "uhid": "UH-2024-00004",
+    "doctorId": "DR-004",
+    "orderedAt": "2026-06-08T08:12:02.134Z",
+    "tests": [
+      {
+        "testCode": "DRESS-S-004",
+        "testName": "Small Dressing",
+        "orderType": "USG",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Report Ready",
+    "reportAvailableAt": "2026-06-08T08:32:02.134Z",
+    "criticalValue": true,
+    "reportNotes": "Within normal limits",
+    "results": [
+      {
+        "parameter": "Hb",
+        "result": "13.5",
+        "reference": "12-16",
+        "flag": "N"
+      }
+    ],
+    "doctorNotified": false
+  },
+  {
+    "orderId": "ORD-00005",
+    "consultationId": "CON-00005",
+    "uhid": "UH-2024-00005",
+    "doctorId": "DR-005",
+    "orderedAt": "2026-06-08T08:13:02.134Z",
+    "tests": [
+      {
+        "testCode": "DRESS-L-005",
+        "testName": "Large Dressing",
+        "orderType": "Lab",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Cancelled",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00006",
+    "consultationId": "CON-00006",
+    "uhid": "UH-2024-00006",
+    "doctorId": "DR-006",
+    "orderedAt": "2026-06-08T08:14:02.134Z",
+    "tests": [
+      {
+        "testCode": "INJ-IM-006",
+        "testName": "IM Injection",
+        "orderType": "Radiology",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "RIS",
+    "status": "Ordered",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00007",
+    "consultationId": "CON-00007",
+    "uhid": "UH-2024-00007",
+    "doctorId": "DR-007",
+    "orderedAt": "2026-06-08T08:15:02.134Z",
+    "tests": [
+      {
+        "testCode": "CBC-007",
+        "testName": "Complete Blood Count",
+        "orderType": "ECG",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Sample Collected",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00008",
+    "consultationId": "CON-00008",
+    "uhid": "UH-2024-00008",
+    "doctorId": "DR-008",
+    "orderedAt": "2026-06-08T08:16:02.134Z",
+    "tests": [
+      {
+        "testCode": "LFT-008",
+        "testName": "Liver Function Test",
+        "orderType": "USG",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Processing",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00009",
+    "consultationId": "CON-00009",
+    "uhid": "UH-2024-00009",
+    "doctorId": "DR-009",
+    "orderedAt": "2026-06-08T08:17:02.134Z",
+    "tests": [
+      {
+        "testCode": "RFT-009",
+        "testName": "Renal Function Test",
+        "orderType": "Lab",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Report Ready",
+    "reportAvailableAt": "2026-06-08T08:37:02.134Z",
+    "criticalValue": false,
+    "reportNotes": "Within normal limits",
+    "results": [
+      {
+        "parameter": "Hb",
+        "result": "13.5",
+        "reference": "12-16",
+        "flag": "N"
+      }
+    ],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00010",
+    "consultationId": "CON-00010",
+    "uhid": "UH-2024-00010",
+    "doctorId": "DR-010",
+    "orderedAt": "2026-06-08T08:18:02.134Z",
+    "tests": [
+      {
+        "testCode": "XRAY-010",
+        "testName": "X-Ray Chest PA",
+        "orderType": "Radiology",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "RIS",
+    "status": "Cancelled",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00011",
+    "consultationId": "CON-00011",
+    "uhid": "UH-2024-00011",
+    "doctorId": "DR-011",
+    "orderedAt": "2026-06-08T08:19:02.134Z",
+    "tests": [
+      {
+        "testCode": "USG-ABD-011",
+        "testName": "USG Abdomen",
+        "orderType": "ECG",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Ordered",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00012",
+    "consultationId": "CON-00012",
+    "uhid": "UH-2024-00012",
+    "doctorId": "DR-012",
+    "orderedAt": "2026-06-08T08:20:02.134Z",
+    "tests": [
+      {
+        "testCode": "CONS-GEN-012",
+        "testName": "General Consultation",
+        "orderType": "USG",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Sample Collected",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00013",
+    "consultationId": "CON-00013",
+    "uhid": "UH-2024-00013",
+    "doctorId": "DR-013",
+    "orderedAt": "2026-06-08T08:21:02.134Z",
+    "tests": [
+      {
+        "testCode": "CONS-SPEC-013",
+        "testName": "Specialist Consultation",
+        "orderType": "Lab",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Processing",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00014",
+    "consultationId": "CON-00014",
+    "uhid": "UH-2024-00014",
+    "doctorId": "DR-014",
+    "orderedAt": "2026-06-08T08:22:02.134Z",
+    "tests": [
+      {
+        "testCode": "ECG-014",
+        "testName": "ECG",
+        "orderType": "Radiology",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "RIS",
+    "status": "Report Ready",
+    "reportAvailableAt": "2026-06-08T08:42:02.134Z",
+    "criticalValue": false,
+    "reportNotes": "Within normal limits",
+    "results": [
+      {
+        "parameter": "Hb",
+        "result": "13.5",
+        "reference": "12-16",
+        "flag": "N"
+      }
+    ],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00015",
+    "consultationId": "CON-00015",
+    "uhid": "UH-2024-00015",
+    "doctorId": "DR-015",
+    "orderedAt": "2026-06-08T08:23:02.134Z",
+    "tests": [
+      {
+        "testCode": "DRESS-S-015",
+        "testName": "Small Dressing",
+        "orderType": "ECG",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Cancelled",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00016",
+    "consultationId": "CON-00016",
+    "uhid": "UH-2025-00016",
+    "doctorId": "DR-001",
+    "orderedAt": "2026-06-08T08:24:02.134Z",
+    "tests": [
+      {
+        "testCode": "DRESS-L-016",
+        "testName": "Large Dressing",
+        "orderType": "USG",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Ordered",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00017",
+    "consultationId": "CON-00017",
+    "uhid": "UH-2025-00017",
+    "doctorId": "DR-002",
+    "orderedAt": "2026-06-08T08:25:02.134Z",
+    "tests": [
+      {
+        "testCode": "INJ-IM-017",
+        "testName": "IM Injection",
+        "orderType": "Lab",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Sample Collected",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00018",
+    "consultationId": "CON-00018",
+    "uhid": "UH-2025-00018",
+    "doctorId": "DR-003",
+    "orderedAt": "2026-06-08T08:26:02.134Z",
+    "tests": [
+      {
+        "testCode": "CBC-018",
+        "testName": "Complete Blood Count",
+        "orderType": "Radiology",
+        "urgency": "STAT",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "RIS",
+    "status": "Processing",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00019",
+    "consultationId": "CON-00019",
+    "uhid": "UH-2025-00019",
+    "doctorId": "DR-004",
+    "orderedAt": "2026-06-08T08:27:02.134Z",
+    "tests": [
+      {
+        "testCode": "LFT-019",
+        "testName": "Liver Function Test",
+        "orderType": "ECG",
+        "urgency": "Routine",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Report Ready",
+    "reportAvailableAt": "2026-06-08T08:47:02.134Z",
+    "criticalValue": false,
+    "reportNotes": "Within normal limits",
+    "results": [
+      {
+        "parameter": "Hb",
+        "result": "13.5",
+        "reference": "12-16",
+        "flag": "N"
+      }
+    ],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00020",
+    "consultationId": "CON-00020",
+    "uhid": "UH-2025-00020",
+    "doctorId": "DR-005",
+    "orderedAt": "2026-06-08T08:28:02.134Z",
+    "tests": [
+      {
+        "testCode": "RFT-020",
+        "testName": "Renal Function Test",
+        "orderType": "USG",
+        "urgency": "Urgent",
+        "clinicalIndication": "Clinical suspicion"
+      }
+    ],
+    "routedTo": "ECG Unit",
+    "status": "Cancelled",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00026",
+    "consultationId": "CON-00026",
+    "uhid": "UH-2025-00026",
+    "doctorId": "DR-001",
+    "orderedAt": "2026-06-07T08:52:02.134Z",
+    "tests": [
+      {
+        "testCode": "HBA1C-026",
+        "testName": "HbA1c",
+        "orderType": "Lab",
+        "urgency": "Routine",
+        "clinicalIndication": "Glycemic assessment"
+      },
+      {
+        "testCode": "RBS-026",
+        "testName": "Random Blood Sugar",
+        "orderType": "Lab",
+        "urgency": "STAT",
+        "clinicalIndication": "Hyperglycemia"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Report Ready",
+    "reportAvailableAt": "2026-06-07T14:00:02.134Z",
+    "criticalValue": true,
+    "reportNotes": null,
+    "results": [
+      { "parameter": "HbA1c", "result": "9.8%", "reference": "<6.5%", "flag": "H" },
+      { "parameter": "RBS", "result": "312 mg/dL", "reference": "70-140", "flag": "H" }
+    ],
+    "doctorNotified": true
+  },
+  {
+    "orderId": "ORD-00027",
+    "consultationId": "CON-00027",
+    "uhid": "UH-2025-00027",
+    "doctorId": "DR-001",
+    "orderedAt": "2026-06-06T15:30:02.134Z",
+    "tests": [
+      {
+        "testCode": "CBC-027",
+        "testName": "Complete Blood Count",
+        "orderType": "Lab",
+        "urgency": "Routine",
+        "clinicalIndication": "Fever workup"
+      },
+      {
+        "testCode": "MP-027",
+        "testName": "Malaria Parasite (Smear)",
+        "orderType": "Lab",
+        "urgency": "Urgent",
+        "clinicalIndication": "Fever in endemic area"
+      }
+    ],
+    "routedTo": "LIS",
+    "status": "Processing",
+    "reportAvailableAt": null,
+    "criticalValue": false,
+    "reportNotes": null,
+    "results": [],
+    "doctorNotified": true
+  }
+]

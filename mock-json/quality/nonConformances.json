@@ -1,0 +1,32 @@
+[
+  {
+    "ncrId": "NCR-001",
+    "source": "Internal Audit",
+    "description": "Visitor policy non-compliance at main gate",
+    "department": "Security",
+    "reportedOn": "2026-06-10",
+    "status": "Open",
+    "assignedTo": "Quality Officer",
+    "linkedCapaId": "CAPA-003"
+  },
+  {
+    "ncrId": "NCR-002",
+    "source": "NABH Audit",
+    "description": "Incomplete medication reconciliation on discharge",
+    "department": "Pharmacy",
+    "reportedOn": "2026-05-28",
+    "status": "Under Review",
+    "assignedTo": "Chief Pharmacist",
+    "linkedCapaId": null
+  },
+  {
+    "ncrId": "NCR-003",
+    "source": "IPSG Checklist",
+    "description": "Patient ID band missing on transfer",
+    "department": "General Ward A",
+    "reportedOn": "2026-06-18",
+    "status": "Closed",
+    "assignedTo": "Nurse Manager",
+    "linkedCapaId": null
+  }
+]

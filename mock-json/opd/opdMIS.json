@@ -1,0 +1,1154 @@
+[
+  {
+    "date": "2026-06-08",
+    "totalPatients": 80,
+    "newPatients": 30,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 22,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 10
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 12
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 8
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 12
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 8
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 12
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-07",
+    "totalPatients": 85,
+    "newPatients": 31,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 23,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 8
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 10
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 11
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 8
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 10
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 10
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-06",
+    "totalPatients": 90,
+    "newPatients": 32,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 24,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 10
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 12
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 10
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 11
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 10
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 12
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-05",
+    "totalPatients": 95,
+    "newPatients": 33,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 25,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 8
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 11
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 9
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 10
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 8
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 9
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-04",
+    "totalPatients": 100,
+    "newPatients": 34,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 26,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 9
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 9
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 10
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 10
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 8
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 8
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-03",
+    "totalPatients": 105,
+    "newPatients": 35,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 27,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 8
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 12
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 8
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 10
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 11
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 8
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-02",
+    "totalPatients": 110,
+    "newPatients": 36,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 28,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 12
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 11
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 10
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 8
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 12
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 8
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "date": "2026-06-01",
+    "totalPatients": 115,
+    "newPatients": 37,
+    "followUpPatients": 25,
+    "walkIns": 15,
+    "emergencies": 3,
+    "cancelled": 4,
+    "noShows": 5,
+    "avgWaitMins": 29,
+    "avgConsultMins": 14,
+    "revenue": {
+      "consultation": 45000,
+      "procedures": 12000,
+      "investigations": 28000,
+      "total": 85000
+    },
+    "byDoctor": [
+      {
+        "doctorId": "DR-001",
+        "doctorName": "Dr. Agarwal",
+        "count": 12,
+        "revenue": 8000
+      },
+      {
+        "doctorId": "DR-002",
+        "doctorName": "Dr. Banerjee",
+        "count": 11,
+        "revenue": 7500
+      },
+      {
+        "doctorId": "DR-003",
+        "doctorName": "Dr. Chopra",
+        "count": 10,
+        "revenue": 7000
+      },
+      {
+        "doctorId": "DR-004",
+        "doctorName": "Dr. Desai",
+        "count": 9,
+        "revenue": 6500
+      },
+      {
+        "doctorId": "DR-005",
+        "doctorName": "Dr. Fernandes",
+        "count": 8,
+        "revenue": 6000
+      }
+    ],
+    "bySpecialty": [
+      {
+        "specialty": "General Medicine",
+        "count": 10
+      },
+      {
+        "specialty": "Cardiology",
+        "count": 10
+      },
+      {
+        "specialty": "Orthopedics",
+        "count": 10
+      },
+      {
+        "specialty": "Pediatrics",
+        "count": 8
+      },
+      {
+        "specialty": "Gynecology",
+        "count": 9
+      },
+      {
+        "specialty": "Dermatology",
+        "count": 9
+      }
+    ],
+    "byHour": [
+      {
+        "hour": 9,
+        "count": 5
+      },
+      {
+        "hour": 10,
+        "count": 8
+      },
+      {
+        "hour": 11,
+        "count": 11
+      },
+      {
+        "hour": 12,
+        "count": 14
+      },
+      {
+        "hour": 13,
+        "count": 5
+      },
+      {
+        "hour": 14,
+        "count": 8
+      },
+      {
+        "hour": 15,
+        "count": 11
+      },
+      {
+        "hour": 16,
+        "count": 14
+      },
+      {
+        "hour": 17,
+        "count": 5
+      },
+      {
+        "hour": 18,
+        "count": 8
+      }
+    ],
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "count": 10
+      },
+      {
+        "department": "Cardiology",
+        "count": 10
+      },
+      {
+        "department": "Orthopedics",
+        "count": 10
+      },
+      {
+        "department": "Pediatrics",
+        "count": 10
+      },
+      {
+        "department": "Gynecology",
+        "count": 10
+      },
+      {
+        "department": "Dermatology",
+        "count": 10
+      }
+    ]
+  }
+]

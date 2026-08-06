@@ -1,0 +1,302 @@
+[
+  {
+    "scheduleId": "SCH-0001",
+    "reportId": "RPT-004",
+    "reportName": "Revenue by Doctor",
+    "frequency": "Weekly",
+    "recipients": [
+      "rajesh.gupta@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": false,
+    "createdBy": "Ritu Kulkarni",
+    "createdOn": "2026-03-12"
+  },
+  {
+    "scheduleId": "SCH-0002",
+    "reportId": "RPT-005",
+    "reportName": "Payer Mix Analysis",
+    "frequency": "Weekly",
+    "recipients": [
+      "pooja.kulkarni@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-08T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Pooja Shah",
+    "createdOn": "2026-03-28"
+  },
+  {
+    "scheduleId": "SCH-0003",
+    "reportId": "RPT-006",
+    "reportName": "Expense vs Income",
+    "frequency": "Monthly",
+    "recipients": [
+      "priya.reddy@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Gaurav Desai",
+    "createdOn": "2025-12-26"
+  },
+  {
+    "scheduleId": "SCH-0004",
+    "reportId": "RPT-007",
+    "reportName": "Billing Analysis",
+    "frequency": "Monthly",
+    "recipients": [
+      "manish.pillai@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-08T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Kavya Joshi",
+    "createdOn": "2025-12-21"
+  },
+  {
+    "scheduleId": "SCH-0005",
+    "reportId": "RPT-008",
+    "reportName": "GST Summary",
+    "frequency": "Weekly",
+    "recipients": [
+      "lakshmi.desai@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Amit Nair",
+    "createdOn": "2025-12-24"
+  },
+  {
+    "scheduleId": "SCH-0006",
+    "reportId": "RPT-009",
+    "reportName": "Doctor Performance",
+    "frequency": "Weekly",
+    "recipients": [
+      "aditya.nair@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": false,
+    "createdBy": "Rajesh Verma",
+    "createdOn": "2026-03-10"
+  },
+  {
+    "scheduleId": "SCH-0007",
+    "reportId": "RPT-010",
+    "reportName": "Clinical KPI Scorecard",
+    "frequency": "Monthly",
+    "recipients": [
+      "nikhil.reddy@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Nikhil Banerjee",
+    "createdOn": "2026-04-03"
+  },
+  {
+    "scheduleId": "SCH-0008",
+    "reportId": "RPT-011",
+    "reportName": "Readmission Analysis",
+    "frequency": "Daily",
+    "recipients": [
+      "lakshmi.desai@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-14T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Suresh Malhotra",
+    "createdOn": "2026-01-22"
+  },
+  {
+    "scheduleId": "SCH-0009",
+    "reportId": "RPT-012",
+    "reportName": "Specialty Performance",
+    "frequency": "Monthly",
+    "recipients": [
+      "ritu.menon@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-12T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Aarav Joshi",
+    "createdOn": "2026-04-10"
+  },
+  {
+    "scheduleId": "SCH-0010",
+    "reportId": "RPT-013",
+    "reportName": "Lab TAT Report",
+    "frequency": "Weekly",
+    "recipients": [
+      "deepak.agarwal@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-09T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Manish Iyer",
+    "createdOn": "2026-04-16"
+  },
+  {
+    "scheduleId": "SCH-0011",
+    "reportId": "RPT-014",
+    "reportName": "Pharmacy Sales",
+    "frequency": "Daily",
+    "recipients": [
+      "rahul.banerjee@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-09T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": false,
+    "createdBy": "Sanjay Kulkarni",
+    "createdOn": "2026-04-04"
+  },
+  {
+    "scheduleId": "SCH-0012",
+    "reportId": "RPT-015",
+    "reportName": "NABH Indicators",
+    "frequency": "Daily",
+    "recipients": [
+      "lakshmi.joshi@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-08T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Neha Joshi",
+    "createdOn": "2025-12-25"
+  },
+  {
+    "scheduleId": "SCH-0013",
+    "reportId": "RPT-016",
+    "reportName": "Patient Satisfaction",
+    "frequency": "Daily",
+    "recipients": [
+      "aarav.chatterjee@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-09T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Divya Verma",
+    "createdOn": "2026-02-14"
+  },
+  {
+    "scheduleId": "SCH-0014",
+    "reportId": "RPT-017",
+    "reportName": "Incidents & Complaints",
+    "frequency": "Daily",
+    "recipients": [
+      "arjun.rao@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-12T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Ananya Sharma",
+    "createdOn": "2025-11-20"
+  },
+  {
+    "scheduleId": "SCH-0015",
+    "reportId": "RPT-018",
+    "reportName": "Operational Drilldown",
+    "frequency": "Monthly",
+    "recipients": [
+      "sneha.desai@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-13T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Kavita Pillai",
+    "createdOn": "2025-11-21"
+  },
+  {
+    "scheduleId": "SCH-0016",
+    "reportId": "RPT-019",
+    "reportName": "AR Aging",
+    "frequency": "Weekly",
+    "recipients": [
+      "rahul.singh@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-08T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": false,
+    "createdBy": "Karan Joshi",
+    "createdOn": "2025-12-03"
+  },
+  {
+    "scheduleId": "SCH-0017",
+    "reportId": "RPT-020",
+    "reportName": "OT Utilization",
+    "frequency": "Monthly",
+    "recipients": [
+      "gaurav.mehta@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-14T06:30:00+05:30",
+    "format": "Excel",
+    "isActive": true,
+    "createdBy": "Sanjay Rao",
+    "createdOn": "2026-04-11"
+  },
+  {
+    "scheduleId": "SCH-0018",
+    "reportId": "RPT-021",
+    "reportName": "Blood Bank Utilization",
+    "frequency": "Daily",
+    "recipients": [
+      "aarav.singh@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-11T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Sneha Rao",
+    "createdOn": "2025-11-21"
+  },
+  {
+    "scheduleId": "SCH-0019",
+    "reportId": "RPT-022",
+    "reportName": "Radiology Volume",
+    "frequency": "Daily",
+    "recipients": [
+      "nikhil.banerjee@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-10T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Rajesh Menon",
+    "createdOn": "2025-12-14"
+  },
+  {
+    "scheduleId": "SCH-0020",
+    "reportId": "RPT-023",
+    "reportName": "Inventory Consumption",
+    "frequency": "Weekly",
+    "recipients": [
+      "pooja.chatterjee@medicore.in",
+      "reports@medicore.in"
+    ],
+    "nextRunAt": "2026-06-14T06:30:00+05:30",
+    "format": "PDF",
+    "isActive": true,
+    "createdBy": "Meera Kulkarni",
+    "createdOn": "2026-05-18"
+  }
+]

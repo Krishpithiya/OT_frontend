@@ -1,0 +1,24 @@
+[
+  {
+    "assessmentId": "NA-001",
+    "uhid": "UHID-10042",
+    "patientName": "Ramesh Kumar",
+    "ward": "General Ward A",
+    "nrsScore": 4,
+    "diagnosis": "Type 2 DM, CKD Stage 3",
+    "labValues": "Hb 10.2, Albumin 3.1, Creatinine 1.8",
+    "assessedAt": "2026-06-24T09:30:00",
+    "assessedBy": "Dr. Priya Dietitian"
+  },
+  {
+    "assessmentId": "NA-002",
+    "uhid": "UHID-10089",
+    "patientName": "Sunita Devi",
+    "ward": "ICU",
+    "nrsScore": 5,
+    "diagnosis": "Post-op laparotomy",
+    "labValues": "Hb 8.9, WBC 12.4",
+    "assessedAt": "2026-06-24T11:00:00",
+    "assessedBy": "Dr. Priya Dietitian"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "roomId": "OT-R1",
+    "name": "OT-1",
+    "status": "Occupied",
+    "currentCaseId": "CASE-001"
+  },
+  {
+    "roomId": "OT-R2",
+    "name": "OT-2",
+    "status": "Available",
+    "currentCaseId": null
+  },
+  {
+    "roomId": "OT-R3",
+    "name": "OT-3",
+    "status": "Turnover",
+    "currentCaseId": null
+  },
+  {
+    "roomId": "OT-R4",
+    "name": "OT-4",
+    "status": "Occupied",
+    "currentCaseId": "CASE-004"
+  },
+  {
+    "roomId": "OT-RE",
+    "name": "Emergency OT",
+    "status": "Available",
+    "currentCaseId": null
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "protocolId": "SED-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "targetRass": -2,
+    "analgesiaAgent": "Fentanyl",
+    "analgesiaRate": "50 mcg/hr",
+    "sedationAgent": "Propofol",
+    "sedationRate": "30 mg/hr",
+    "dailySedationInterruption": true,
+    "camScreenDue": "2026-06-25T08:00:00.000Z",
+    "updatedAt": "2026-06-24T08:00:00.000Z",
+    "updatedBy": "Dr. Nair"
+  }
+]

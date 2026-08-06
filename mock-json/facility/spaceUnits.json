@@ -1,0 +1,110 @@
+[
+  {
+    "unitId": "WARD-001",
+    "floor": 1,
+    "wing": "North Block",
+    "name": "HDU Ward 1",
+    "capacity": 17,
+    "occupied": 7,
+    "unitType": "PICU"
+  },
+  {
+    "unitId": "WARD-002",
+    "floor": 6,
+    "wing": "North Block",
+    "name": "Maternity Ward 2",
+    "capacity": 39,
+    "occupied": 35,
+    "unitType": "Semi-Private"
+  },
+  {
+    "unitId": "WARD-003",
+    "floor": 4,
+    "wing": "West Wing",
+    "name": "HDU Ward 3",
+    "capacity": 35,
+    "occupied": 9,
+    "unitType": "HDU"
+  },
+  {
+    "unitId": "WARD-004",
+    "floor": 1,
+    "wing": "Tower A",
+    "name": "Isolation Ward 4",
+    "capacity": 19,
+    "occupied": 13,
+    "unitType": "Semi-Private"
+  },
+  {
+    "unitId": "WARD-005",
+    "floor": 4,
+    "wing": "Tower A",
+    "name": "Maternity Ward 5",
+    "capacity": 37,
+    "occupied": 29,
+    "unitType": "ICU"
+  },
+  {
+    "unitId": "WARD-006",
+    "floor": 8,
+    "wing": "West Wing",
+    "name": "Private Ward 6",
+    "capacity": 14,
+    "occupied": 12,
+    "unitType": "Maternity"
+  },
+  {
+    "unitId": "WARD-007",
+    "floor": 4,
+    "wing": "Tower A",
+    "name": "Maternity Ward 7",
+    "capacity": 23,
+    "occupied": 10,
+    "unitType": "General"
+  },
+  {
+    "unitId": "WARD-008",
+    "floor": 1,
+    "wing": "Tower B",
+    "name": "Maternity Ward 8",
+    "capacity": 32,
+    "occupied": 22,
+    "unitType": "PICU"
+  },
+  {
+    "unitId": "WARD-009",
+    "floor": 2,
+    "wing": "South Block",
+    "name": "Semi-Private Ward 9",
+    "capacity": 25,
+    "occupied": 21,
+    "unitType": "Private"
+  },
+  {
+    "unitId": "WARD-010",
+    "floor": 8,
+    "wing": "North Block",
+    "name": "Private Ward 10",
+    "capacity": 36,
+    "occupied": 34,
+    "unitType": "General"
+  },
+  {
+    "unitId": "WARD-011",
+    "floor": 2,
+    "wing": "Tower A",
+    "name": "HDU Ward 11",
+    "capacity": 39,
+    "occupied": 9,
+    "unitType": "HDU"
+  },
+  {
+    "unitId": "WARD-012",
+    "floor": 4,
+    "wing": "North Block",
+    "name": "PICU Ward 12",
+    "capacity": 15,
+    "occupied": 9,
+    "unitType": "HDU"
+  }
+]

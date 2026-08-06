@@ -1,0 +1,82 @@
+[
+  {
+    "recordId": "CAL-001",
+    "assetId": "AST-0001",
+    "assetName": "MRI Scanner 1.5T",
+    "lastCalibration": "2026-03-27",
+    "nextCalibration": "2026-07-25",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-001",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-002",
+    "assetId": "AST-0002",
+    "assetName": "CT Scanner 128-slice",
+    "lastCalibration": "2026-03-17",
+    "nextCalibration": "2026-07-20",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-002",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-003",
+    "assetId": "AST-0003",
+    "assetName": "Ventilator ICU-01",
+    "lastCalibration": "2026-03-07",
+    "nextCalibration": "2026-07-15",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-003",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-004",
+    "assetId": "AST-0004",
+    "assetName": "Patient Monitor Ward-A",
+    "lastCalibration": "2026-02-25",
+    "nextCalibration": "2026-07-10",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-004",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-005",
+    "assetId": "AST-0005",
+    "assetName": "Defibrillator ER",
+    "lastCalibration": "2026-02-15",
+    "nextCalibration": "2026-07-05",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-005",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-006",
+    "assetId": "AST-0006",
+    "assetName": "X-Ray Machine",
+    "lastCalibration": "2026-02-05",
+    "nextCalibration": "2026-06-30",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-006",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-007",
+    "assetId": "AST-0007",
+    "assetName": "C-Arm OT-1",
+    "lastCalibration": "2026-01-26",
+    "nextCalibration": "2026-06-25",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-007",
+    "calibratedBy": "Biomedical Engineer"
+  },
+  {
+    "recordId": "CAL-008",
+    "assetId": "AST-0014",
+    "assetName": "Linac Simulator",
+    "lastCalibration": "2026-01-16",
+    "nextCalibration": "2026-06-20",
+    "standard": "NABL traceable",
+    "certificateRef": "CERT-CAL-2026-008",
+    "calibratedBy": "Biomedical Engineer"
+  }
+]

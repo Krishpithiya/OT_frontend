@@ -1,0 +1,90 @@
+[
+  {
+    "cmeId": "CME-1",
+    "employeeId": "EMP-001",
+    "employeeName": "Dr. Rajesh Mehta",
+    "event": "NABH Patient Safety Workshop",
+    "hours": 4,
+    "points": 4,
+    "date": "2025-03-15",
+    "certificateRef": "CERT-NABH-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-2",
+    "employeeId": "EMP-001",
+    "employeeName": "Dr. Rajesh Mehta",
+    "event": "ACLS Refresher",
+    "hours": 8,
+    "points": 8,
+    "date": "2025-01-20",
+    "certificateRef": "CERT-ACLS-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-3",
+    "employeeId": "EMP-002",
+    "employeeName": "Dr. Priya Nair",
+    "event": "NABH Patient Safety Workshop",
+    "hours": 4,
+    "points": 4,
+    "date": "2025-03-15",
+    "certificateRef": "CERT-NABH-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-4",
+    "employeeId": "EMP-002",
+    "employeeName": "Dr. Priya Nair",
+    "event": "ACLS Refresher",
+    "hours": 8,
+    "points": 8,
+    "date": "2025-01-20",
+    "certificateRef": "CERT-ACLS-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-5",
+    "employeeId": "EMP-007",
+    "employeeName": "Dr. Sanjay Gupta",
+    "event": "NABH Patient Safety Workshop",
+    "hours": 4,
+    "points": 4,
+    "date": "2025-03-15",
+    "certificateRef": "CERT-NABH-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-6",
+    "employeeId": "EMP-007",
+    "employeeName": "Dr. Sanjay Gupta",
+    "event": "ACLS Refresher",
+    "hours": 8,
+    "points": 8,
+    "date": "2025-01-20",
+    "certificateRef": "CERT-ACLS-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-7",
+    "employeeId": "EMP-009",
+    "employeeName": "Dr. Amit Shah",
+    "event": "NABH Patient Safety Workshop",
+    "hours": 4,
+    "points": 4,
+    "date": "2025-03-15",
+    "certificateRef": "CERT-NABH-2025",
+    "mandatory": true
+  },
+  {
+    "cmeId": "CME-8",
+    "employeeId": "EMP-009",
+    "employeeName": "Dr. Amit Shah",
+    "event": "ACLS Refresher",
+    "hours": 8,
+    "points": 8,
+    "date": "2025-01-20",
+    "certificateRef": "CERT-ACLS-2025",
+    "mandatory": true
+  }
+]

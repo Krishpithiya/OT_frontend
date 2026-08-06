@@ -1,0 +1,174 @@
+[
+  {
+    "educationId": "EDU-001",
+    "employeeId": "EMP-001",
+    "degree": "MBBS",
+    "institution": "Mumbai University",
+    "year": 2010,
+    "registrationNo": "MCI-10000"
+  },
+  {
+    "educationId": "EDU-002",
+    "employeeId": "EMP-001",
+    "degree": "MD / MS",
+    "institution": "TN Medical College",
+    "year": 2014
+  },
+  {
+    "educationId": "EDU-003",
+    "employeeId": "EMP-002",
+    "degree": "MBBS",
+    "institution": "Mumbai University",
+    "year": 2011,
+    "registrationNo": "MCI-10001"
+  },
+  {
+    "educationId": "EDU-004",
+    "employeeId": "EMP-002",
+    "degree": "MD / MS",
+    "institution": "TN Medical College",
+    "year": 2015
+  },
+  {
+    "educationId": "EDU-005",
+    "employeeId": "EMP-003",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2012
+  },
+  {
+    "educationId": "EDU-006",
+    "employeeId": "EMP-003",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2016
+  },
+  {
+    "educationId": "EDU-007",
+    "employeeId": "EMP-004",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2013
+  },
+  {
+    "educationId": "EDU-008",
+    "employeeId": "EMP-004",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2017
+  },
+  {
+    "educationId": "EDU-009",
+    "employeeId": "EMP-005",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2014
+  },
+  {
+    "educationId": "EDU-010",
+    "employeeId": "EMP-005",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2014
+  },
+  {
+    "educationId": "EDU-011",
+    "employeeId": "EMP-006",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2010
+  },
+  {
+    "educationId": "EDU-012",
+    "employeeId": "EMP-006",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2015
+  },
+  {
+    "educationId": "EDU-013",
+    "employeeId": "EMP-007",
+    "degree": "MBBS",
+    "institution": "Mumbai University",
+    "year": 2011,
+    "registrationNo": "MCI-10006"
+  },
+  {
+    "educationId": "EDU-014",
+    "employeeId": "EMP-007",
+    "degree": "MD / MS",
+    "institution": "TN Medical College",
+    "year": 2016
+  },
+  {
+    "educationId": "EDU-015",
+    "employeeId": "EMP-008",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2012
+  },
+  {
+    "educationId": "EDU-016",
+    "employeeId": "EMP-008",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2017
+  },
+  {
+    "educationId": "EDU-017",
+    "employeeId": "EMP-009",
+    "degree": "MBBS",
+    "institution": "Mumbai University",
+    "year": 2013,
+    "registrationNo": "MCI-10008"
+  },
+  {
+    "educationId": "EDU-018",
+    "employeeId": "EMP-009",
+    "degree": "MD / MS",
+    "institution": "TN Medical College",
+    "year": 2014
+  },
+  {
+    "educationId": "EDU-019",
+    "employeeId": "EMP-010",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2014
+  },
+  {
+    "educationId": "EDU-020",
+    "employeeId": "EMP-010",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2015
+  },
+  {
+    "educationId": "EDU-021",
+    "employeeId": "EMP-011",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2010
+  },
+  {
+    "educationId": "EDU-022",
+    "employeeId": "EMP-011",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2016
+  },
+  {
+    "educationId": "EDU-023",
+    "employeeId": "EMP-012",
+    "degree": "B.Sc Nursing",
+    "institution": "Mumbai University",
+    "year": 2011
+  },
+  {
+    "educationId": "EDU-024",
+    "employeeId": "EMP-012",
+    "degree": "Diploma",
+    "institution": "TN Medical College",
+    "year": 2017
+  }
+]

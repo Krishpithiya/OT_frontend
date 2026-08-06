@@ -1,0 +1,16 @@
+[
+  {
+    "inspectionId": "IN-001",
+    "trayId": "TR-001",
+    "trayName": "General Surgery Set A",
+    "items": [
+      { "itemName": "Scissors", "expected": true, "present": true, "damaged": false },
+      { "itemName": "Forceps", "expected": true, "present": true, "damaged": false },
+      { "itemName": "Retractors", "expected": true, "present": true, "damaged": true },
+      { "itemName": "Needle Holder", "expected": true, "present": true, "damaged": false },
+      { "itemName": "Scalpel Handle", "expected": true, "present": false, "damaged": false }
+    ],
+    "completedAt": "2026-06-24T09:30:00",
+    "inspectedBy": "CSSD Tech Priya"
+  }
+]

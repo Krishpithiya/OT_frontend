@@ -1,0 +1,62 @@
+[
+  {
+    "sessionId": "TRN-001",
+    "title": "Fire Safety Drill",
+    "type": "Fire",
+    "date": "2026-06-28",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "Hospital Auditorium",
+    "capacity": 80,
+    "mandatory": true,
+    "attendeeIds": [
+      "EMP-003",
+      "EMP-004",
+      "EMP-008",
+      "EMP-011"
+    ]
+  },
+  {
+    "sessionId": "TRN-002",
+    "title": "NABH Standards Refresher",
+    "type": "NABH",
+    "date": "2026-07-05",
+    "startTime": "14:00",
+    "endTime": "17:00",
+    "venue": "Conference Room A",
+    "capacity": 40,
+    "mandatory": true,
+    "attendeeIds": [
+      "EMP-001",
+      "EMP-002",
+      "EMP-005"
+    ]
+  },
+  {
+    "sessionId": "TRN-003",
+    "title": "POSH Awareness",
+    "type": "POSH",
+    "date": "2026-07-02",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "venue": "Training Hall",
+    "capacity": 60,
+    "mandatory": true,
+    "attendeeIds": []
+  },
+  {
+    "sessionId": "TRN-004",
+    "title": "BLS Certification",
+    "type": "BLS",
+    "date": "2026-07-09",
+    "startTime": "09:00",
+    "endTime": "16:00",
+    "venue": "Simulation Lab",
+    "capacity": 20,
+    "mandatory": false,
+    "attendeeIds": [
+      "EMP-004",
+      "EMP-011"
+    ]
+  }
+]

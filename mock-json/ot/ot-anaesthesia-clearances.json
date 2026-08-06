@@ -1,0 +1,92 @@
+[
+  {
+    "clearanceId": "CLR-001",
+    "caseId": "CASE-001",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-002",
+    "caseId": "CASE-002",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-003",
+    "caseId": "CASE-003",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-004",
+    "caseId": "CASE-004",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-005",
+    "caseId": "CASE-005",
+    "status": "Conditional",
+    "conditions": "ICU bed confirmed post-op",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": "Blood products available; senior anaesthetist assigned"
+  },
+  {
+    "clearanceId": "CLR-006",
+    "caseId": "CASE-006",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-007",
+    "caseId": "CASE-007",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-008",
+    "caseId": "CASE-008",
+    "status": "NotFit",
+    "conditions": "Uncontrolled hypertension",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": null,
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-009",
+    "caseId": "CASE-009",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  },
+  {
+    "clearanceId": "CLR-010",
+    "caseId": "CASE-010",
+    "status": "Cleared",
+    "conditions": "",
+    "clearedBy": "Dr. Anaesthetist",
+    "clearedAt": "2026-06-27T05:45:00.000Z",
+    "mitigationNotes": ""
+  }
+]

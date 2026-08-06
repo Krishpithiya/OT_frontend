@@ -1,0 +1,152 @@
+[
+  {
+    "ppmId": "PPM-001",
+    "assetId": "AST-0001",
+    "assetName": "MRI Scanner 1.5T",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-06-15",
+    "assignedTo": "Facility Engineer",
+    "status": "Overdue",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-002",
+    "assetId": "AST-0002",
+    "assetName": "CT Scanner 128-slice",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-06-18",
+    "assignedTo": "Facility Engineer",
+    "status": "Overdue",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-003",
+    "assetId": "AST-0003",
+    "assetName": "Ventilator ICU-01",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-06-21",
+    "assignedTo": "Facility Engineer",
+    "status": "Due",
+    "workOrderId": "WO-003"
+  },
+  {
+    "ppmId": "PPM-004",
+    "assetId": "AST-0004",
+    "assetName": "Patient Monitor Ward-A",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-06-24",
+    "assignedTo": "Facility Engineer",
+    "status": "Due",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-005",
+    "assetId": "AST-0005",
+    "assetName": "Defibrillator ER",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-06-27",
+    "assignedTo": "Facility Engineer",
+    "status": "Due",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-006",
+    "assetId": "AST-0006",
+    "assetName": "X-Ray Machine",
+    "assetType": "Radiation",
+    "scheduledDate": "2026-06-30",
+    "assignedTo": "Facility Engineer",
+    "status": "Scheduled",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-007",
+    "assetId": "AST-0007",
+    "assetName": "C-Arm OT-1",
+    "assetType": "Radiation",
+    "scheduledDate": "2026-07-03",
+    "assignedTo": "Facility Engineer",
+    "status": "Scheduled",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-008",
+    "assetId": "AST-0008",
+    "assetName": "Central AC Plant",
+    "assetType": "Equipment",
+    "scheduledDate": "2026-07-06",
+    "assignedTo": "Facility Engineer",
+    "status": "Scheduled",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-009",
+    "assetId": "AST-0009",
+    "assetName": "Diesel Generator 500kVA",
+    "assetType": "Equipment",
+    "scheduledDate": "2026-07-09",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-010",
+    "assetId": "AST-0010",
+    "assetName": "Oxygen Manifold",
+    "assetType": "Equipment",
+    "scheduledDate": "2026-07-12",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-011",
+    "assetId": "AST-0011",
+    "assetName": "Ambulance A-01",
+    "assetType": "Vehicle",
+    "scheduledDate": "2026-07-15",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-012",
+    "assetId": "AST-0012",
+    "assetName": "Housekeeping Trolley",
+    "assetType": "Furniture",
+    "scheduledDate": "2026-07-18",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-013",
+    "assetId": "AST-0013",
+    "assetName": "Nurse Station Desk",
+    "assetType": "Furniture",
+    "scheduledDate": "2026-07-21",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-014",
+    "assetId": "AST-0014",
+    "assetName": "Linac Simulator",
+    "assetType": "Radiation",
+    "scheduledDate": "2026-07-24",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  },
+  {
+    "ppmId": "PPM-015",
+    "assetId": "AST-0015",
+    "assetName": "Dialysis Machine",
+    "assetType": "Biomedical",
+    "scheduledDate": "2026-07-27",
+    "assignedTo": "Facility Engineer",
+    "status": "Completed",
+    "workOrderId": null
+  }
+]

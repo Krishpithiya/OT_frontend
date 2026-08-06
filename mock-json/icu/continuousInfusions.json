@@ -1,0 +1,13 @@
+[
+  {
+    "infusionId": "INF-001",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "agentName": "Noradrenaline",
+    "category": "Vasopressor",
+    "rate": "0.08",
+    "unit": "mcg/kg/min",
+    "startedAt": "2026-06-20T18:00:00.000Z",
+    "active": true
+  }
+]

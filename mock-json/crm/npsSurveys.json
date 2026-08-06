@@ -1,0 +1,52 @@
+[
+  {
+    "surveyId": "NPS-001",
+    "patientName": "Rajesh Kumar",
+    "uhid": "UHID-10042",
+    "department": "Cardiology",
+    "score": 9,
+    "triggeredAt": "2026-06-23T10:00:00",
+    "respondedAt": "2026-06-24T09:00:00",
+    "reviewPrompted": true
+  },
+  {
+    "surveyId": "NPS-002",
+    "patientName": "Meena Shah",
+    "uhid": "UHID-10089",
+    "department": "Orthopaedics",
+    "score": 7,
+    "triggeredAt": "2026-06-22T14:00:00",
+    "respondedAt": "2026-06-23T08:30:00",
+    "reviewPrompted": false
+  },
+  {
+    "surveyId": "NPS-003",
+    "patientName": "Arun Patel",
+    "uhid": "UHID-10112",
+    "department": "General Medicine",
+    "score": null,
+    "triggeredAt": "2026-06-24T06:00:00",
+    "respondedAt": null,
+    "reviewPrompted": false
+  },
+  {
+    "surveyId": "NPS-004",
+    "patientName": "Deepa Reddy",
+    "uhid": "UHID-10155",
+    "department": "Paediatrics",
+    "score": 10,
+    "triggeredAt": "2026-06-25T12:00:00",
+    "respondedAt": "2026-06-26T08:00:00",
+    "reviewPrompted": true
+  },
+  {
+    "surveyId": "NPS-005",
+    "patientName": "Vikram Singh",
+    "uhid": "UHID-10178",
+    "department": "Urology",
+    "score": 5,
+    "triggeredAt": "2026-06-26T09:00:00",
+    "respondedAt": "2026-06-27T07:30:00",
+    "reviewPrompted": false
+  }
+]

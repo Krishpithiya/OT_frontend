@@ -1,0 +1,22 @@
+[
+  {
+    "noteId": "NOTE-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "recordedAt": "2026-06-24T08:00:00.000Z",
+    "recordedBy": "Nurse Joshi",
+    "shiftPeriod": "Day",
+    "noteType": "Nursing",
+    "text": "Patient sedated on propofol. Turning q2h. Family visited at 10am."
+  },
+  {
+    "noteId": "NOTE-002",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "recordedAt": "2026-06-24T14:00:00.000Z",
+    "recordedBy": "Nurse Reddy",
+    "shiftPeriod": "Day",
+    "noteType": "Handover",
+    "text": "Noradrenaline tapering. MAP stable >65. Urine output adequate."
+  }
+]

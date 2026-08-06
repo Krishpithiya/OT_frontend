@@ -1,0 +1,482 @@
+[
+  {
+    "serviceCode": "SVC-0001",
+    "serviceName": "Bed Charges - Service 1",
+    "category": "Bed Charges",
+    "baseRate": 500,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0002",
+    "serviceName": "Nursing - Service 2",
+    "category": "Nursing",
+    "baseRate": 750,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0003",
+    "serviceName": "Consultation - Service 3",
+    "category": "Consultation",
+    "baseRate": 1000,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0004",
+    "serviceName": "Procedure - Service 4",
+    "category": "Procedure",
+    "baseRate": 1250,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0005",
+    "serviceName": "Investigation - Service 5",
+    "category": "Investigation",
+    "baseRate": 1500,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0006",
+    "serviceName": "Pharmacy - Service 6",
+    "category": "Pharmacy",
+    "baseRate": 1750,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0007",
+    "serviceName": "Diet - Service 7",
+    "category": "Diet",
+    "baseRate": 2000,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0008",
+    "serviceName": "Equipment - Service 8",
+    "category": "Equipment",
+    "baseRate": 2250,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0009",
+    "serviceName": "Consumable - Service 9",
+    "category": "Consumable",
+    "baseRate": 2500,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0010",
+    "serviceName": "OT Charges - Service 10",
+    "category": "OT Charges",
+    "baseRate": 2750,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0011",
+    "serviceName": "Bed Charges - Service 11",
+    "category": "Bed Charges",
+    "baseRate": 3000,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0012",
+    "serviceName": "Nursing - Service 12",
+    "category": "Nursing",
+    "baseRate": 3250,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0013",
+    "serviceName": "Consultation - Service 13",
+    "category": "Consultation",
+    "baseRate": 3500,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0014",
+    "serviceName": "Procedure - Service 14",
+    "category": "Procedure",
+    "baseRate": 3750,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0015",
+    "serviceName": "Investigation - Service 15",
+    "category": "Investigation",
+    "baseRate": 4000,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0016",
+    "serviceName": "Pharmacy - Service 16",
+    "category": "Pharmacy",
+    "baseRate": 4250,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0017",
+    "serviceName": "Diet - Service 17",
+    "category": "Diet",
+    "baseRate": 4500,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0018",
+    "serviceName": "Equipment - Service 18",
+    "category": "Equipment",
+    "baseRate": 4750,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0019",
+    "serviceName": "Consumable - Service 19",
+    "category": "Consumable",
+    "baseRate": 5000,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0020",
+    "serviceName": "OT Charges - Service 20",
+    "category": "OT Charges",
+    "baseRate": 5250,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0021",
+    "serviceName": "Bed Charges - Service 21",
+    "category": "Bed Charges",
+    "baseRate": 500,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0022",
+    "serviceName": "Nursing - Service 22",
+    "category": "Nursing",
+    "baseRate": 750,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0023",
+    "serviceName": "Consultation - Service 23",
+    "category": "Consultation",
+    "baseRate": 1000,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0024",
+    "serviceName": "Procedure - Service 24",
+    "category": "Procedure",
+    "baseRate": 1250,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0025",
+    "serviceName": "Investigation - Service 25",
+    "category": "Investigation",
+    "baseRate": 1500,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0026",
+    "serviceName": "Pharmacy - Service 26",
+    "category": "Pharmacy",
+    "baseRate": 1750,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0027",
+    "serviceName": "Diet - Service 27",
+    "category": "Diet",
+    "baseRate": 2000,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0028",
+    "serviceName": "Equipment - Service 28",
+    "category": "Equipment",
+    "baseRate": 2250,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0029",
+    "serviceName": "Consumable - Service 29",
+    "category": "Consumable",
+    "baseRate": 2500,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0030",
+    "serviceName": "OT Charges - Service 30",
+    "category": "OT Charges",
+    "baseRate": 2750,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0031",
+    "serviceName": "Bed Charges - Service 31",
+    "category": "Bed Charges",
+    "baseRate": 3000,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0032",
+    "serviceName": "Nursing - Service 32",
+    "category": "Nursing",
+    "baseRate": 3250,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0033",
+    "serviceName": "Consultation - Service 33",
+    "category": "Consultation",
+    "baseRate": 3500,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0034",
+    "serviceName": "Procedure - Service 34",
+    "category": "Procedure",
+    "baseRate": 3750,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0035",
+    "serviceName": "Investigation - Service 35",
+    "category": "Investigation",
+    "baseRate": 4000,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0036",
+    "serviceName": "Pharmacy - Service 36",
+    "category": "Pharmacy",
+    "baseRate": 4250,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0037",
+    "serviceName": "Diet - Service 37",
+    "category": "Diet",
+    "baseRate": 4500,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0038",
+    "serviceName": "Equipment - Service 38",
+    "category": "Equipment",
+    "baseRate": 4750,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0039",
+    "serviceName": "Consumable - Service 39",
+    "category": "Consumable",
+    "baseRate": 5000,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0040",
+    "serviceName": "OT Charges - Service 40",
+    "category": "OT Charges",
+    "baseRate": 5250,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0041",
+    "serviceName": "Bed Charges - Service 41",
+    "category": "Bed Charges",
+    "baseRate": 500,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0042",
+    "serviceName": "Nursing - Service 42",
+    "category": "Nursing",
+    "baseRate": 750,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0043",
+    "serviceName": "Consultation - Service 43",
+    "category": "Consultation",
+    "baseRate": 1000,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0044",
+    "serviceName": "Procedure - Service 44",
+    "category": "Procedure",
+    "baseRate": 1250,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0045",
+    "serviceName": "Investigation - Service 45",
+    "category": "Investigation",
+    "baseRate": 1500,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0046",
+    "serviceName": "Pharmacy - Service 46",
+    "category": "Pharmacy",
+    "baseRate": 1750,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0047",
+    "serviceName": "Diet - Service 47",
+    "category": "Diet",
+    "baseRate": 2000,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0048",
+    "serviceName": "Equipment - Service 48",
+    "category": "Equipment",
+    "baseRate": 2250,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0049",
+    "serviceName": "Consumable - Service 49",
+    "category": "Consumable",
+    "baseRate": 2500,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0050",
+    "serviceName": "OT Charges - Service 50",
+    "category": "OT Charges",
+    "baseRate": 2750,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0051",
+    "serviceName": "Bed Charges - Service 51",
+    "category": "Bed Charges",
+    "baseRate": 3000,
+    "hsnCode": "99930",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0052",
+    "serviceName": "Nursing - Service 52",
+    "category": "Nursing",
+    "baseRate": 3250,
+    "hsnCode": "99931",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0053",
+    "serviceName": "Consultation - Service 53",
+    "category": "Consultation",
+    "baseRate": 3500,
+    "hsnCode": "99932",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0054",
+    "serviceName": "Procedure - Service 54",
+    "category": "Procedure",
+    "baseRate": 3750,
+    "hsnCode": "99933",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0055",
+    "serviceName": "Investigation - Service 55",
+    "category": "Investigation",
+    "baseRate": 4000,
+    "hsnCode": "99934",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0056",
+    "serviceName": "Pharmacy - Service 56",
+    "category": "Pharmacy",
+    "baseRate": 4250,
+    "hsnCode": "99935",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0057",
+    "serviceName": "Diet - Service 57",
+    "category": "Diet",
+    "baseRate": 4500,
+    "hsnCode": "99936",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0058",
+    "serviceName": "Equipment - Service 58",
+    "category": "Equipment",
+    "baseRate": 4750,
+    "hsnCode": "99937",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0059",
+    "serviceName": "Consumable - Service 59",
+    "category": "Consumable",
+    "baseRate": 5000,
+    "hsnCode": "99938",
+    "taxPercent": 5
+  },
+  {
+    "serviceCode": "SVC-0060",
+    "serviceName": "OT Charges - Service 60",
+    "category": "OT Charges",
+    "baseRate": 5250,
+    "hsnCode": "99939",
+    "taxPercent": 5
+  }
+]

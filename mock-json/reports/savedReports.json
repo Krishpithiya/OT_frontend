@@ -1,0 +1,302 @@
+[
+  {
+    "savedReportId": "SAV-0001",
+    "reportId": "RPT-001",
+    "reportName": "Daily MIS Dashboard",
+    "savedBy": "Swati Gupta",
+    "savedOn": "2026-05-26T22:05:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "General Medicine",
+      "payerType": "Corporate"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-09T04:46:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0002",
+    "reportId": "RPT-002",
+    "reportName": "Monthly MIS Summary",
+    "savedBy": "Suresh Desai",
+    "savedOn": "2026-06-04T03:05:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Cardiology",
+      "payerType": "Cash"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-06T14:57:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0003",
+    "reportId": "RPT-003",
+    "reportName": "Revenue by Department",
+    "savedBy": "Arjun Chatterjee",
+    "savedOn": "2026-05-27T19:11:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Orthopedics",
+      "payerType": "Credit Card"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T15:53:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0004",
+    "reportId": "RPT-004",
+    "reportName": "Revenue by Doctor",
+    "savedBy": "Ananya Iyer",
+    "savedOn": "2026-05-30T06:33:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "General Medicine",
+      "payerType": "Credit Card"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-07T10:25:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0005",
+    "reportId": "RPT-005",
+    "reportName": "Payer Mix Analysis",
+    "savedBy": "Aditya Patel",
+    "savedOn": "2026-06-01T04:57:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Oncology",
+      "payerType": "Cash"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-06T22:41:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0006",
+    "reportId": "RPT-006",
+    "reportName": "Expense vs Income",
+    "savedBy": "Aditya Agarwal",
+    "savedOn": "2026-06-04T02:59:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Gastroenterology",
+      "payerType": "Cash"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T23:16:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0007",
+    "reportId": "RPT-007",
+    "reportName": "Billing Analysis",
+    "savedBy": "Suresh Agarwal",
+    "savedOn": "2026-06-06T18:14:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Nephrology",
+      "payerType": "TPA Cashless"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-08T04:19:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0008",
+    "reportId": "RPT-008",
+    "reportName": "GST Summary",
+    "savedBy": "Neha Malhotra",
+    "savedOn": "2026-06-04T23:22:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Cardiology",
+      "payerType": "Corporate"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-09T10:48:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0009",
+    "reportId": "RPT-009",
+    "reportName": "Doctor Performance",
+    "savedBy": "Aditya Banerjee",
+    "savedOn": "2026-05-29T08:28:33.120Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Oncology",
+      "payerType": "Corporate"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T03:19:33.120Z"
+  },
+  {
+    "savedReportId": "SAV-0010",
+    "reportId": "RPT-010",
+    "reportName": "Clinical KPI Scorecard",
+    "savedBy": "Rohan Kulkarni",
+    "savedOn": "2026-06-02T02:01:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Neurology",
+      "payerType": "Corporate"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-09T00:31:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0011",
+    "reportId": "RPT-011",
+    "reportName": "Readmission Analysis",
+    "savedBy": "Sneha Pillai",
+    "savedOn": "2026-06-06T17:16:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Pediatrics",
+      "payerType": "CGHS"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-07T21:03:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0012",
+    "reportId": "RPT-012",
+    "reportName": "Specialty Performance",
+    "savedBy": "Karan Joshi",
+    "savedOn": "2026-05-30T13:07:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Pediatrics",
+      "payerType": "Credit Card"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-06T22:29:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0013",
+    "reportId": "RPT-013",
+    "reportName": "Lab TAT Report",
+    "savedBy": "Ananya Chatterjee",
+    "savedOn": "2026-05-30T01:20:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "General Surgery",
+      "payerType": "Government Scheme"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-07T01:17:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0014",
+    "reportId": "RPT-014",
+    "reportName": "Pharmacy Sales",
+    "savedBy": "Rohan Gupta",
+    "savedOn": "2026-06-05T23:51:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "ENT",
+      "payerType": "CGHS"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T11:43:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0015",
+    "reportId": "RPT-015",
+    "reportName": "NABH Indicators",
+    "savedBy": "Meera Desai",
+    "savedOn": "2026-06-05T03:53:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Pulmonology",
+      "payerType": "Cash"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-07T05:22:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0016",
+    "reportId": "RPT-016",
+    "reportName": "Patient Satisfaction",
+    "savedBy": "Suresh Gupta",
+    "savedOn": "2026-05-29T16:07:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Gastroenterology",
+      "payerType": "UPI"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-06T09:57:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0017",
+    "reportId": "RPT-017",
+    "reportName": "Incidents & Complaints",
+    "savedBy": "Kavita Sharma",
+    "savedOn": "2026-06-07T21:36:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "General Medicine",
+      "payerType": "Government Scheme"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T17:37:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0018",
+    "reportId": "RPT-018",
+    "reportName": "Operational Drilldown",
+    "savedBy": "Swati Singh",
+    "savedOn": "2026-06-02T12:53:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Nephrology",
+      "payerType": "TPA Cashless"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-08T13:23:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0019",
+    "reportId": "RPT-019",
+    "reportName": "AR Aging",
+    "savedBy": "Nikhil Mehta",
+    "savedOn": "2026-05-29T03:28:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Nephrology",
+      "payerType": "ESIC"
+    },
+    "isFavorite": true,
+    "lastViewed": "2026-06-06T14:27:33.121Z"
+  },
+  {
+    "savedReportId": "SAV-0020",
+    "reportId": "RPT-020",
+    "reportName": "OT Utilization",
+    "savedBy": "Swati Agarwal",
+    "savedOn": "2026-06-09T05:48:33.121Z",
+    "filters": {
+      "dateFrom": "2026-05-08",
+      "dateTo": "2026-06-08",
+      "department": "Oncology",
+      "payerType": "UPI"
+    },
+    "isFavorite": false,
+    "lastViewed": "2026-06-07T15:26:33.121Z"
+  }
+]

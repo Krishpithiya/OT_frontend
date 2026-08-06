@@ -1,0 +1,74 @@
+[
+  {
+    "alertId": "ALT-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "patientName": "Rajesh Kumar",
+    "bedNumber": "ICU-01",
+    "priority": "P1",
+    "message": "TRANSFUSION REACTION — Febrile Non-Haemolytic — Rajesh Kumar — ICU-01",
+    "createdAt": "2026-06-24T11:41:51.182Z",
+    "resolved": false,
+    "resolvedAt": null
+  },
+  {
+    "alertId": "ALT-002",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "patientName": "Rajesh Kumar",
+    "bedNumber": "ICU-01",
+    "priority": "P2",
+    "message": "Delirium detected — Hyperactive — Review sedation, reorientation, and non-pharmacological interventions.",
+    "createdAt": "2026-06-24T09:41:51.182Z",
+    "resolved": false,
+    "resolvedAt": null
+  },
+  {
+    "alertId": "ALT-003",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "patientName": "Priya Sharma",
+    "bedNumber": "ICU-02",
+    "priority": "P1",
+    "message": "Critical Lactate: 4.5 mmol/L — evaluate for tissue hypoperfusion.",
+    "createdAt": "2026-06-24T12:41:51.182Z",
+    "resolved": false,
+    "resolvedAt": null
+  },
+  {
+    "alertId": "ALT-004",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "patientName": "Vikram Singh",
+    "bedNumber": "ICU-05",
+    "priority": "P3",
+    "message": "Family communication overdue — Vikram Singh — last contact 52 hours ago.",
+    "createdAt": "2026-06-24T13:11:51.182Z",
+    "resolved": false,
+    "resolvedAt": null
+  },
+  {
+    "alertId": "ALT-005",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "patientName": "Amit Patel",
+    "bedNumber": "ICU-03",
+    "priority": "P1",
+    "message": "Code Blue documented — ROSC achieved",
+    "createdAt": "2026-06-24T07:41:51.182Z",
+    "resolved": true,
+    "resolvedAt": "2026-06-24T08:41:51.182Z"
+  },
+  {
+    "alertId": "ALT-006",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "patientName": "Sunita Reddy",
+    "bedNumber": "ICU-04",
+    "priority": "P2",
+    "message": "High pressure injury risk — Braden Score 9 — review prevention plan.",
+    "createdAt": "2026-06-24T10:41:51.182Z",
+    "resolved": false,
+    "resolvedAt": null
+  }
+]

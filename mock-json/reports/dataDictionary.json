@@ -1,0 +1,389 @@
+[
+  {
+    "fieldId": "FLD-001",
+    "fieldName": "grossRevenue",
+    "description": "Total billed amount before discounts",
+    "dataType": "Currency INR",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-002",
+    "fieldName": "netRevenue",
+    "description": "Revenue after discounts and waivers",
+    "dataType": "Currency INR",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-003",
+    "fieldName": "opdCount",
+    "description": "Outpatient registrations for the day",
+    "dataType": "Count",
+    "module": "OPD",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-004",
+    "fieldName": "ipdAdmissions",
+    "description": "New inpatient admissions",
+    "dataType": "Count",
+    "module": "IPD",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-005",
+    "fieldName": "bedOccupancyPercent",
+    "description": "Occupied beds divided by operational beds",
+    "dataType": "Percent",
+    "module": "IPD",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-006",
+    "fieldName": "averageLengthOfStay",
+    "description": "Average inpatient days per discharge",
+    "dataType": "Days",
+    "module": "Clinical",
+    "isPii": false,
+    "exampleValue": "Cardiology"
+  },
+  {
+    "fieldId": "FLD-007",
+    "fieldName": "payerMixPercent",
+    "description": "Distribution of revenue by payer type",
+    "dataType": "Percent",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-008",
+    "fieldName": "tatMinutes",
+    "description": "Turnaround time from sample to report",
+    "dataType": "Minutes",
+    "module": "Lab",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-009",
+    "fieldName": "mortalityRate",
+    "description": "Deaths per 100 admissions",
+    "dataType": "Rate",
+    "module": "Clinical",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-010",
+    "fieldName": "readmissionRate",
+    "description": "Readmissions within 30 days",
+    "dataType": "Percent",
+    "module": "Clinical",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-011",
+    "fieldName": "ebitda",
+    "description": "Earnings before interest, tax, depreciation",
+    "dataType": "Currency INR",
+    "module": "Finance",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-012",
+    "fieldName": "hsnBreakdown",
+    "description": "GST split by HSN/SAC codes",
+    "dataType": "Array",
+    "module": "Compliance",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-013",
+    "fieldName": "specialtyBreakdown",
+    "description": "KPIs grouped by medical specialty",
+    "dataType": "Array",
+    "module": "Clinical",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-014",
+    "fieldName": "trendLast6Months",
+    "description": "Six month trailing values",
+    "dataType": "Array",
+    "module": "Quality",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-015",
+    "fieldName": "collectionEfficiencyPercent",
+    "description": "Collections vs net billings",
+    "dataType": "Percent",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-016",
+    "fieldName": "otUtilizationPercent",
+    "description": "Completed OT minutes vs available",
+    "dataType": "Percent",
+    "module": "Operations",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-017",
+    "fieldName": "patientSatisfactionScore",
+    "description": "Average feedback score 1-5",
+    "dataType": "Score",
+    "module": "Quality",
+    "isPii": false,
+    "exampleValue": "Cardiology"
+  },
+  {
+    "fieldId": "FLD-018",
+    "fieldName": "incidentSeverity",
+    "description": "Risk classification of reported event",
+    "dataType": "Enum",
+    "module": "Quality",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-019",
+    "fieldName": "doctorId",
+    "description": "Unique consultant identifier",
+    "dataType": "String",
+    "module": "Master",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-020",
+    "fieldName": "uhid",
+    "description": "Unique hospital patient identifier",
+    "dataType": "String",
+    "module": "Master",
+    "isPii": true,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-021",
+    "fieldName": "reportDate",
+    "description": "Business date for daily MIS",
+    "dataType": "Date ISO",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-022",
+    "fieldName": "month",
+    "description": "Calendar month yyyy-MM",
+    "dataType": "String",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "true"
+  },
+  {
+    "fieldId": "FLD-023",
+    "fieldName": "departmentId",
+    "description": "Internal department code",
+    "dataType": "String",
+    "module": "Master",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-024",
+    "fieldName": "gstin",
+    "description": "Hospital GST registration number",
+    "dataType": "String",
+    "module": "Compliance",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-025",
+    "fieldName": "exportFormat",
+    "description": "Output file type for report export",
+    "dataType": "Enum",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-026",
+    "fieldName": "hasDrillDown",
+    "description": "Whether detail navigation is enabled",
+    "dataType": "Boolean",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-027",
+    "fieldName": "chartTypeDefault",
+    "description": "Default visualization for report",
+    "dataType": "Enum",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "true"
+  },
+  {
+    "fieldId": "FLD-028",
+    "fieldName": "roleVisibleTo",
+    "description": "Roles permitted to view report",
+    "dataType": "Array",
+    "module": "Security",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-029",
+    "fieldName": "ownerRole",
+    "description": "Accountable role for data quality",
+    "dataType": "String",
+    "module": "Governance",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-030",
+    "fieldName": "sourceModules",
+    "description": "HMS modules feeding the report",
+    "dataType": "Array",
+    "module": "Integration",
+    "isPii": false,
+    "exampleValue": "Cardiology"
+  },
+  {
+    "fieldId": "FLD-031",
+    "fieldName": "refreshFrequency",
+    "description": "Expected data refresh cadence",
+    "dataType": "Enum",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "2026-06-08"
+  },
+  {
+    "fieldId": "FLD-032",
+    "fieldName": "preventable",
+    "description": "Whether readmission was avoidable",
+    "dataType": "Boolean",
+    "module": "Clinical",
+    "isPii": false,
+    "exampleValue": "TPA Cashless"
+  },
+  {
+    "fieldId": "FLD-033",
+    "fieldName": "withinTarget",
+    "description": "Whether lab TAT met SLA",
+    "dataType": "Boolean",
+    "module": "Lab",
+    "isPii": false,
+    "exampleValue": "Cardiology"
+  },
+  {
+    "fieldId": "FLD-034",
+    "fieldName": "genericSubstitutionPercent",
+    "description": "Share of generic drugs dispensed",
+    "dataType": "Percent",
+    "module": "Pharmacy",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-035",
+    "fieldName": "expenseToIncomeRatio",
+    "description": "Operating expenses divided by income",
+    "dataType": "Ratio",
+    "module": "Finance",
+    "isPii": false,
+    "exampleValue": "true"
+  },
+  {
+    "fieldId": "FLD-036",
+    "fieldName": "outstanding",
+    "description": "Unpaid balance on patient bill",
+    "dataType": "Currency INR",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-037",
+    "fieldName": "daysOutstanding",
+    "description": "Age of unpaid bill in days",
+    "dataType": "Days",
+    "module": "Billing",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-038",
+    "fieldName": "criticalPatients",
+    "description": "Patients in ICU or high dependency",
+    "dataType": "Count",
+    "module": "IPD",
+    "isPii": false,
+    "exampleValue": "4.2"
+  },
+  {
+    "fieldId": "FLD-039",
+    "fieldName": "wouldRecommend",
+    "description": "Patient willingness to recommend hospital",
+    "dataType": "Boolean",
+    "module": "Quality",
+    "isPii": false,
+    "exampleValue": "true"
+  },
+  {
+    "fieldId": "FLD-040",
+    "fieldName": "isActive",
+    "description": "Whether scheduled job is enabled",
+    "dataType": "Boolean",
+    "module": "Reports",
+    "isPii": false,
+    "exampleValue": "Cardiology"
+  },
+  {
+    "fieldId": "FLD-041",
+    "fieldName": "auditAction",
+    "description": "User action captured in audit log",
+    "dataType": "String",
+    "module": "Security",
+    "isPii": false,
+    "exampleValue": "1250000"
+  },
+  {
+    "fieldId": "FLD-042",
+    "fieldName": "performedBy",
+    "description": "User who executed the action",
+    "dataType": "String",
+    "module": "Security",
+    "isPii": false,
+    "exampleValue": "true"
+  },
+  {
+    "fieldId": "FLD-043",
+    "fieldName": "performedAt",
+    "description": "Timestamp of audited action",
+    "dataType": "DateTime ISO",
+    "module": "Security",
+    "isPii": false,
+    "exampleValue": "1250000"
+  }
+]

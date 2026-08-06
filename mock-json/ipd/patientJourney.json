@@ -1,0 +1,18 @@
+[
+  {
+    "eventId": "EVT-00001",
+    "admissionId": "ADM-2026-00001",
+    "eventType": "Admission",
+    "timestamp": "2026-06-08T10:30:00.000Z",
+    "actor": "Ward Clerk",
+    "metadata": { "bedNumber": "GEN-B-01" }
+  },
+  {
+    "eventId": "EVT-00002",
+    "admissionId": "ADM-2026-00001",
+    "eventType": "CheckIn",
+    "timestamp": "2026-06-08T10:35:00.000Z",
+    "actor": "Front Desk",
+    "metadata": { "journeyStatus": "Check-in" }
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "handoverId": "PH-001",
+    "caseId": "CASE-005",
+    "fromRole": "Anaesthetist",
+    "fromName": "Dr. Kiran Nambiar",
+    "toRole": "PACU Nurse",
+    "toName": "Nurse Recovery Team",
+    "handoverNotes": "Neuro obs q15min. GCS 15. Haemodynamically stable.",
+    "accepted": true,
+    "acceptedAt": "2026-06-27T11:00:00.000Z",
+    "rejectionReason": null,
+    "handedOverAt": "2026-06-27T10:55:00.000Z"
+  },
+  {
+    "handoverId": "PH-002",
+    "caseId": "CASE-006",
+    "fromRole": "Anaesthetist",
+    "fromName": "Dr. Pooja Agarwal",
+    "toRole": "PACU Nurse",
+    "toName": "Nurse PACU",
+    "handoverNotes": "Continuous bladder irrigation. Watch for TUR syndrome.",
+    "accepted": null,
+    "acceptedAt": null,
+    "rejectionReason": null,
+    "handedOverAt": "2026-06-27T13:00:00.000Z"
+  }
+]

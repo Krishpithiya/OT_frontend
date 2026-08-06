@@ -1,0 +1,72 @@
+[
+  {
+    "postingId": "POST-BILL-CASE-007",
+    "caseId": "CASE-007",
+    "module": "billing",
+    "status": "posted",
+    "reference": "BILL-OT-CASE-007-1719500000",
+    "payload": "{\"total\":42500}",
+    "postedAt": "2026-06-26T18:00:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-INV-CASE-001",
+    "caseId": "CASE-001",
+    "module": "inventory",
+    "status": "posted",
+    "reference": "INV-OT-CASE-001",
+    "payload": "[{\"itemCode\":\"CON-GLOVE-M\",\"qty\":4}]",
+    "postedAt": "2026-06-27T09:00:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-BLOOD-CASE-003",
+    "caseId": "CASE-003",
+    "module": "blood",
+    "status": "posted",
+    "reference": "BB-RES-CASE-003",
+    "payload": "{\"pcv\":2,\"ffp\":0}",
+    "postedAt": "2026-06-26T20:00:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-PATH-SPEC-001",
+    "caseId": "CASE-005",
+    "module": "pathology",
+    "status": "posted",
+    "reference": "LAB-SPEC-SPEC-001",
+    "payload": "{\"specimenId\":\"SPEC-001\"}",
+    "postedAt": "2026-06-27T10:45:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-MRD-CASE-007",
+    "caseId": "CASE-007",
+    "module": "mrd",
+    "status": "posted",
+    "reference": "MRD-OT-CASE-007",
+    "payload": "{\"length\":1240}",
+    "postedAt": "2026-06-26T17:00:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-PHARM-CASE-003",
+    "caseId": "CASE-003",
+    "module": "pharmacy",
+    "status": "posted",
+    "reference": "PH-OT-CASE-003",
+    "payload": "[\"Cefazolin\",\"Fentanyl\",\"Propofol\"]",
+    "postedAt": "2026-06-27T08:00:00.000Z",
+    "error": null
+  },
+  {
+    "postingId": "POST-BILL-CASE-005",
+    "caseId": "CASE-005",
+    "module": "billing",
+    "status": "pending",
+    "reference": null,
+    "payload": "{\"total\":185000}",
+    "postedAt": null,
+    "error": null
+  }
+]

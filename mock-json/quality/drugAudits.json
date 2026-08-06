@@ -1,0 +1,26 @@
+[
+  {
+    "auditId": "DRA-001",
+    "patientRef": "UH-2026-00142",
+    "ward": "General Ward A",
+    "auditType": "Admission",
+    "auditedOn": "2026-06-25",
+    "auditor": "Chief Pharmacist",
+    "medicationsReviewed": 8,
+    "discrepanciesFound": 1,
+    "ipsg3Compliant": false,
+    "notes": "Dose mismatch on antihypertensive"
+  },
+  {
+    "auditId": "DRA-002",
+    "patientRef": "UH-2026-00089",
+    "ward": "ICU",
+    "auditType": "Discharge",
+    "auditedOn": "2026-06-24",
+    "auditor": "Staff Pharmacist",
+    "medicationsReviewed": 12,
+    "discrepanciesFound": 0,
+    "ipsg3Compliant": true,
+    "notes": "Full reconciliation completed"
+  }
+]

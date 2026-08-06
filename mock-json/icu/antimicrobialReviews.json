@@ -1,0 +1,15 @@
+[
+  {
+    "reviewId": "ABX-001",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "reviewedAt": "2026-06-24T08:00:00.000Z",
+    "antibioticName": "Meropenem",
+    "indication": "Septic shock — source UTI",
+    "cultureSent": true,
+    "dayOfTherapy": 4,
+    "deescalationRecommended": true,
+    "stopDate": null,
+    "reviewedBy": "Dr. Sharma"
+  }
+]

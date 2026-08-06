@@ -1,0 +1,570 @@
+[
+  {
+    "summaryId": "DS-00001",
+    "admissionId": "ADM-2026-00001",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "age": 67,
+    "gender": "Male",
+    "bloodGroup": "B+",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rajesh%20Kumar",
+    "abhaId": "14-1234-5678-9000",
+    "admissionNumber": "ADM-2026-00001",
+    "admissionDate": "2026-06-08",
+    "dischargeDate": "2026-06-08",
+    "wardName": "General Male",
+    "bedNumber": "GEN-B-01",
+    "attendingDoctorId": "DR-001",
+    "attendingDoctorName": "Dr. Agarwal",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-001",
+        "name": "Dr. Agarwal",
+        "specialty": "General Medicine"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-08",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Agarwal",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Draft",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": null,
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00002",
+    "admissionId": "ADM-2026-00002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "age": 65,
+    "gender": "Female",
+    "bloodGroup": "O+",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya%20Sharma",
+    "abhaId": "",
+    "admissionNumber": "ADM-2026-00002",
+    "admissionDate": "2026-06-07",
+    "dischargeDate": "2026-06-08",
+    "wardName": "General Male",
+    "bedNumber": "GEN-C-02",
+    "attendingDoctorId": "DR-002",
+    "attendingDoctorName": "Dr. Banerjee",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-002",
+        "name": "Dr. Banerjee",
+        "specialty": "Cardiology"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-07",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Banerjee",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Final",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": "2026-06-08T08:54:19.334Z",
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00003",
+    "admissionId": "ADM-2026-00003",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "age": 64,
+    "gender": "Male",
+    "bloodGroup": "A+",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Amit%20Patel",
+    "abhaId": "",
+    "admissionNumber": "ADM-2026-00003",
+    "admissionDate": "2026-06-06",
+    "dischargeDate": "2026-06-08",
+    "wardName": "General Male",
+    "bedNumber": "GEN-D-03",
+    "attendingDoctorId": "DR-003",
+    "attendingDoctorName": "Dr. Chopra",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-003",
+        "name": "Dr. Chopra",
+        "specialty": "Orthopedics"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-06",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Chopra",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": true,
+    "mlcId": "MLC-20250608-001",
+    "status": "Final",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": "2026-06-08T08:54:19.334Z",
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00004",
+    "admissionId": "ADM-2026-00004",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "age": 63,
+    "gender": "Female",
+    "bloodGroup": "AB+",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sunita%20Reddy",
+    "abhaId": "14-1234-5678-9003",
+    "admissionNumber": "ADM-2026-00004",
+    "admissionDate": "2026-06-05",
+    "dischargeDate": "2026-06-08",
+    "wardName": "General Male",
+    "bedNumber": "GEN-E-04",
+    "attendingDoctorId": "DR-004",
+    "attendingDoctorName": "Dr. Desai",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-004",
+        "name": "Dr. Desai",
+        "specialty": "Pediatrics"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-05",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Desai",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Final",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": "2026-06-08T08:54:19.334Z",
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00005",
+    "admissionId": "ADM-2026-00005",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "age": 62,
+    "gender": "Male",
+    "bloodGroup": "O-",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vikram%20Singh",
+    "abhaId": "",
+    "admissionNumber": "ADM-2026-00005",
+    "admissionDate": "2026-06-04",
+    "dischargeDate": "2026-06-08",
+    "wardName": "General Male",
+    "bedNumber": "GEN-F-05",
+    "attendingDoctorId": "DR-005",
+    "attendingDoctorName": "Dr. Fernandes",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-005",
+        "name": "Dr. Fernandes",
+        "specialty": "Gynecology"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-04",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Fernandes",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Final",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": "2026-06-08T08:54:19.334Z",
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00006",
+    "admissionId": "ADM-2026-00006",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "age": 61,
+    "gender": "Female",
+    "bloodGroup": "B-",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Anita%20Desai",
+    "abhaId": "",
+    "admissionNumber": "ADM-2026-00006",
+    "admissionDate": "2026-06-03",
+    "dischargeDate": null,
+    "wardName": "General Male",
+    "bedNumber": "GEN-G-06",
+    "attendingDoctorId": "DR-006",
+    "attendingDoctorName": "Dr. Gupta",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-006",
+        "name": "Dr. Gupta",
+        "specialty": "Dermatology"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-03",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Gupta",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Draft",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": null,
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00007",
+    "admissionId": "ADM-2026-00007",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "age": 60,
+    "gender": "Male",
+    "bloodGroup": "A-",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Suresh%20Iyer",
+    "abhaId": "14-1234-5678-9006",
+    "admissionNumber": "ADM-2026-00007",
+    "admissionDate": "2026-06-02",
+    "dischargeDate": null,
+    "wardName": "General Male",
+    "bedNumber": "GEN-H-07",
+    "attendingDoctorId": "DR-007",
+    "attendingDoctorName": "Dr. Hegde",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-007",
+        "name": "Dr. Hegde",
+        "specialty": "ENT"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-02",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Hegde",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": false,
+    "mlcId": null,
+    "status": "Draft",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": null,
+    "fhirPushStatus": "Not Pushed"
+  },
+  {
+    "summaryId": "DS-00008",
+    "admissionId": "ADM-2026-00008",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "age": 59,
+    "gender": "Female",
+    "bloodGroup": "O+",
+    "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kavita%20Nair",
+    "abhaId": "",
+    "admissionNumber": "ADM-2026-00008",
+    "admissionDate": "2026-06-01",
+    "dischargeDate": null,
+    "wardName": "General Male",
+    "bedNumber": "GEN-I-08",
+    "attendingDoctorId": "DR-008",
+    "attendingDoctorName": "Dr. Iyer",
+    "attendingDoctorDesignation": "Consultant",
+    "attendingDoctorRegNumber": "MCI-12345",
+    "consultingDoctors": [
+      {
+        "doctorId": "DR-008",
+        "name": "Dr. Iyer",
+        "specialty": "Ophthalmology"
+      }
+    ],
+    "chiefComplaint": "Fever and weakness",
+    "admittingDiagnosis": "Hypertension with complications",
+    "finalDiagnosisPrimary": {
+      "icdCode": "I10",
+      "icdDescription": "Essential hypertension"
+    },
+    "finalDiagnosisSecondary": [],
+    "procedures": [],
+    "hospitalCourse": "Patient admitted and managed conservatively. Improved significantly.",
+    "investigationsSummary": [
+      {
+        "testName": "CBC",
+        "date": "2026-06-01",
+        "result": "WNL",
+        "referenceRange": "Normal",
+        "isAbnormal": false
+      }
+    ],
+    "medicationsOnDischarge": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "dischargeAdvice": "Rest at home. Take medications as prescribed. Report warning signs immediately.",
+    "followUpInstructions": "Follow up in 2 weeks",
+    "warningSignsToWatch": [
+      "Fever",
+      "Breathlessness"
+    ],
+    "nextAppointmentDate": "2026-06-22",
+    "nextAppointmentDoctor": "Dr. Iyer",
+    "conditionAtDischarge": "Improved",
+    "dischargeTypeAtSummary": "Routine",
+    "mlcFlag": true,
+    "mlcId": "MLC-20250608-002",
+    "status": "Draft",
+    "createdAt": "2026-06-08T02:54:19.334Z",
+    "lastUpdatedAt": "2026-06-08T08:44:19.334Z",
+    "finalizedAt": null,
+    "fhirPushStatus": "Not Pushed"
+  }
+]

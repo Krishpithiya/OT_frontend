@@ -1,0 +1,3848 @@
+[
+  {
+    "rxNormCode": "RXN-00001",
+    "medicineName": "Metformin",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": true,
+    "lasaPair": "Metformin",
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00002",
+    "medicineName": "Amlodipine",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00003",
+    "medicineName": "Atorvastatin",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00004",
+    "medicineName": "Pantoprazole",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00005",
+    "medicineName": "Amoxicillin",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00006",
+    "medicineName": "Azithromycin",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00007",
+    "medicineName": "Ciprofloxacin",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00008",
+    "medicineName": "Paracetamol",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00009",
+    "medicineName": "Diclofenac",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00010",
+    "medicineName": "Metronidazole",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00011",
+    "medicineName": "Omeprazole",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00012",
+    "medicineName": "Losartan",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00013",
+    "medicineName": "Atenolol",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00014",
+    "medicineName": "Glimepiride",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00015",
+    "medicineName": "Levothyroxine",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00016",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00017",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00018",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00019",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00020",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00021",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00022",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00023",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00024",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": true,
+    "lasaPair": "Metformin",
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00025",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00026",
+    "medicineName": "Omeprazole 250mg",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00027",
+    "medicineName": "Losartan 10mg",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00028",
+    "medicineName": "Atenolol 500mg",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00029",
+    "medicineName": "Glimepiride 250mg",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00030",
+    "medicineName": "Levothyroxine 10mg",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00031",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00032",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00033",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00034",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00035",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00036",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00037",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00038",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00039",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00040",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00041",
+    "medicineName": "Omeprazole 250mg",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00042",
+    "medicineName": "Losartan 10mg",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00043",
+    "medicineName": "Atenolol 500mg",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": true,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00044",
+    "medicineName": "Glimepiride 250mg",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00045",
+    "medicineName": "Levothyroxine 10mg",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00046",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00047",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": true,
+    "lasaPair": "Metformin",
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00048",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00049",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00050",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00051",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00052",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00053",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00054",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00055",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00056",
+    "medicineName": "Omeprazole 250mg",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00057",
+    "medicineName": "Losartan 10mg",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00058",
+    "medicineName": "Atenolol 500mg",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00059",
+    "medicineName": "Glimepiride 250mg",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00060",
+    "medicineName": "Levothyroxine 10mg",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00061",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00062",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00063",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00064",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00065",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00066",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00067",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00068",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00069",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00070",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": true,
+    "lasaPair": "Metformin",
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00071",
+    "medicineName": "Omeprazole 250mg",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00072",
+    "medicineName": "Losartan 10mg",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00073",
+    "medicineName": "Atenolol 500mg",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00074",
+    "medicineName": "Glimepiride 250mg",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00075",
+    "medicineName": "Levothyroxine 10mg",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00076",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00077",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00078",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00079",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00080",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00081",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00082",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00083",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00084",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00085",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00086",
+    "medicineName": "Omeprazole 250mg",
+    "genericName": "Omeprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": true,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00087",
+    "medicineName": "Losartan 10mg",
+    "genericName": "Losartan",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00088",
+    "medicineName": "Atenolol 500mg",
+    "genericName": "Atenolol",
+    "category": "Beta Blocker",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00089",
+    "medicineName": "Glimepiride 250mg",
+    "genericName": "Glimepiride",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00090",
+    "medicineName": "Levothyroxine 10mg",
+    "genericName": "Levothyroxine",
+    "category": "Thyroid",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00091",
+    "medicineName": "Metformin 500mg",
+    "genericName": "Metformin",
+    "category": "Antidiabetic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00092",
+    "medicineName": "Amlodipine 250mg",
+    "genericName": "Amlodipine",
+    "category": "Antihypertensive",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00093",
+    "medicineName": "Atorvastatin 10mg",
+    "genericName": "Atorvastatin",
+    "category": "Statin",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": true,
+    "lasaPair": "Metformin",
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00094",
+    "medicineName": "Pantoprazole 500mg",
+    "genericName": "Pantoprazole",
+    "category": "PPI",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00095",
+    "medicineName": "Amoxicillin 250mg",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00096",
+    "medicineName": "Azithromycin 10mg",
+    "genericName": "Azithromycin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00097",
+    "medicineName": "Ciprofloxacin 500mg",
+    "genericName": "Ciprofloxacin",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00098",
+    "medicineName": "Paracetamol 250mg",
+    "genericName": "Paracetamol",
+    "category": "Analgesic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00099",
+    "medicineName": "Diclofenac 10mg",
+    "genericName": "Diclofenac",
+    "category": "NSAID",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Warfarin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  },
+  {
+    "rxNormCode": "RXN-00100",
+    "medicineName": "Metronidazole 500mg",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "strengthOptions": [
+      "250mg",
+      "500mg",
+      "1g"
+    ],
+    "routeOptions": [
+      "Oral",
+      "IV",
+      "Topical"
+    ],
+    "frequencyOptions": [
+      "OD",
+      "BD",
+      "TDS",
+      "QID",
+      "SOS"
+    ],
+    "commonDurations": [
+      "3 days",
+      "5 days",
+      "7 days",
+      "14 days"
+    ],
+    "interactionsWith": [
+      "Metformin"
+    ],
+    "isNarcotic": false,
+    "isLASA": false,
+    "lasaPair": null,
+    "requiresCautionNote": false,
+    "commonSideEffects": [
+      "Nausea",
+      "Dizziness"
+    ]
+  }
+]

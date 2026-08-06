@@ -1,0 +1,92 @@
+[
+  {
+    "instructionId": "POI-001",
+    "caseId": "CASE-001",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO until bowel sounds, then sips of water",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  },
+  {
+    "instructionId": "POI-002",
+    "caseId": "CASE-002",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO until bowel sounds, then sips of water",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  },
+  {
+    "instructionId": "POI-003",
+    "caseId": "CASE-003",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO until bowel sounds, then sips of water",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  },
+  {
+    "instructionId": "POI-004",
+    "caseId": "CASE-004",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO until bowel sounds, then sips of water",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  },
+  {
+    "instructionId": "POI-005",
+    "caseId": "CASE-005",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO 4h then sips",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  },
+  {
+    "instructionId": "POI-006",
+    "caseId": "CASE-006",
+    "instructions": [
+      "Monitor vitals q15min x 2h",
+      "Pain score q4h",
+      "Incentive spirometry",
+      "Early mobilization when cleared"
+    ],
+    "dietOrders": "NPO until bowel sounds, then sips of water",
+    "activityOrders": "Bed rest 4h then sit out of bed with assist",
+    "medicationOrders": "IV Paracetamol 1g q6h\nEnoxaparin 40mg SC OD",
+    "authoredBy": "Dr. Surgeon",
+    "authoredAt": "2026-06-27T12:00:00.000Z"
+  }
+]

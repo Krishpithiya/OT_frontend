@@ -1,0 +1,34 @@
+[
+  {
+    "inventoryId": "INV-001",
+    "category": "Yellow",
+    "bagType": "Infectious waste bag (45L)",
+    "stockQty": 120,
+    "reorderLevel": 50,
+    "unit": "bags"
+  },
+  {
+    "inventoryId": "INV-002",
+    "category": "Red",
+    "bagType": "Sharps container (5L)",
+    "stockQty": 18,
+    "reorderLevel": 20,
+    "unit": "containers"
+  },
+  {
+    "inventoryId": "INV-003",
+    "category": "Blue",
+    "bagType": "Glass waste bag (30L)",
+    "stockQty": 45,
+    "reorderLevel": 30,
+    "unit": "bags"
+  },
+  {
+    "inventoryId": "INV-004",
+    "category": "White",
+    "bagType": "General waste bag (60L)",
+    "stockQty": 200,
+    "reorderLevel": 80,
+    "unit": "bags"
+  }
+]

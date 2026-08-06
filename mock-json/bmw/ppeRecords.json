@@ -1,0 +1,30 @@
+[
+  {
+    "workerId": "WKR-001",
+    "workerName": "Ravi Sharma",
+    "role": "Housekeeping",
+    "ppeItems": [
+      { "item": "Gloves", "compliant": true },
+      { "item": "Apron", "compliant": true },
+      { "item": "Mask", "compliant": true },
+      { "item": "Boots", "compliant": true }
+    ],
+    "hepBStatus": "Complete",
+    "lastVaccinationDate": "2025-11-10",
+    "lastChecked": "2026-06-20"
+  },
+  {
+    "workerId": "WKR-002",
+    "workerName": "Suresh Patel",
+    "role": "BMW Handler",
+    "ppeItems": [
+      { "item": "Gloves", "compliant": true },
+      { "item": "Apron", "compliant": false },
+      { "item": "Mask", "compliant": true },
+      { "item": "Boots", "compliant": true }
+    ],
+    "hepBStatus": "Due",
+    "lastVaccinationDate": "2024-06-01",
+    "lastChecked": "2026-06-22"
+  }
+]

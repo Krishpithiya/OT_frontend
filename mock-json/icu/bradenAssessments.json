@@ -1,0 +1,287 @@
+[
+  {
+    "bradenId": "BRD-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "assessedAt": "2026-06-24T13:41:51.215Z",
+    "assessedBy": "Nurse Rao",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 9,
+    "riskLevel": "Very High Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-002",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "assessedAt": "2026-06-24T05:41:51.215Z",
+    "assessedBy": "Nurse Desai",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 10,
+    "riskLevel": "High Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-003",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "assessedAt": "2026-06-23T21:41:51.215Z",
+    "assessedBy": "Nurse Mehta",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 11,
+    "riskLevel": "High Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-004",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "assessedAt": "2026-06-23T13:41:51.215Z",
+    "assessedBy": "Nurse Mehta",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 9,
+    "riskLevel": "Very High Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-005",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "assessedAt": "2026-06-23T05:41:51.215Z",
+    "assessedBy": "Nurse Rao",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 18,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-006",
+    "icuEncounterId": "ENC-006",
+    "uhid": "UH-2025-00006",
+    "assessedAt": "2026-06-22T21:41:51.215Z",
+    "assessedBy": "Nurse Reddy",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 14,
+    "riskLevel": "Moderate Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-007",
+    "icuEncounterId": "ENC-007",
+    "uhid": "UH-2025-00007",
+    "assessedAt": "2026-06-22T13:41:51.215Z",
+    "assessedBy": "Nurse Reddy",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 15,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-008",
+    "icuEncounterId": "ENC-008",
+    "uhid": "UH-2025-00008",
+    "assessedAt": "2026-06-22T05:41:51.215Z",
+    "assessedBy": "Nurse Joshi",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 16,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-009",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "assessedAt": "2026-06-21T21:41:51.215Z",
+    "assessedBy": "Nurse Desai",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 17,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-010",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "assessedAt": "2026-06-21T13:41:51.215Z",
+    "assessedBy": "Nurse Reddy",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 18,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-011",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "assessedAt": "2026-06-21T05:41:51.215Z",
+    "assessedBy": "Nurse Agarwal",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 14,
+    "riskLevel": "Moderate Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-012",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "assessedAt": "2026-06-20T21:41:51.215Z",
+    "assessedBy": "Nurse Agarwal",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 15,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-013",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "assessedAt": "2026-06-20T13:41:51.215Z",
+    "assessedBy": "Nurse Agarwal",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 16,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  },
+  {
+    "bradenId": "BRD-014",
+    "icuEncounterId": "ENC-006",
+    "uhid": "UH-2025-00006",
+    "assessedAt": "2026-06-20T05:41:51.215Z",
+    "assessedBy": "Nurse Agarwal",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 17,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Night"
+  },
+  {
+    "bradenId": "BRD-015",
+    "icuEncounterId": "ENC-007",
+    "uhid": "UH-2025-00007",
+    "assessedAt": "2026-06-19T21:41:51.215Z",
+    "assessedBy": "Nurse Agarwal",
+    "subscaleScores": {
+      "sensory": 2,
+      "moisture": 2,
+      "activity": 1,
+      "mobility": 1,
+      "nutrition": 2,
+      "friction": 2
+    },
+    "totalScore": 18,
+    "riskLevel": "Mild Risk",
+    "preventionPlan": "Reposition every 2 hours; heel protectors applied",
+    "shiftPeriod": "Day"
+  }
+]

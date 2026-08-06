@@ -1,0 +1,412 @@
+[
+  {
+    "transId": "TRN-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "productType": "Packed Red Blood Cells (pRBC)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1000",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-24T13:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-24T15:41:51.200Z",
+    "administeredBy": "Nurse Mehta",
+    "secondCheckBy": "Nurse Agarwal",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-002",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "productType": "Fresh Frozen Plasma (FFP)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1001",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-24T01:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-24T03:41:51.200Z",
+    "administeredBy": "Nurse Mehta",
+    "secondCheckBy": "Nurse Agarwal",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-003",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "productType": "Packed Red Blood Cells (pRBC)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1002",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-23T13:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-23T15:41:51.200Z",
+    "administeredBy": "Nurse Rao",
+    "secondCheckBy": "Nurse Rao",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-004",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "productType": "Fresh Frozen Plasma (FFP)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1003",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-23T01:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-23T03:41:51.200Z",
+    "administeredBy": "Nurse Agarwal",
+    "secondCheckBy": "Nurse Mehta",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-005",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "productType": "Packed Red Blood Cells (pRBC)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1004",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-22T13:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-22T15:41:51.200Z",
+    "administeredBy": "Nurse Joshi",
+    "secondCheckBy": "Nurse Agarwal",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-006",
+    "icuEncounterId": "ENC-006",
+    "uhid": "UH-2025-00006",
+    "productType": "Fresh Frozen Plasma (FFP)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1005",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-22T01:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-22T03:41:51.200Z",
+    "administeredBy": "Nurse Agarwal",
+    "secondCheckBy": "Nurse Reddy",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-007",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "productType": "Packed Red Blood Cells (pRBC)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1006",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-21T13:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-21T15:41:51.200Z",
+    "administeredBy": "Nurse Desai",
+    "secondCheckBy": "Nurse Desai",
+    "outcome": "Completed"
+  },
+  {
+    "transId": "TRN-008",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "productType": "Fresh Frozen Plasma (FFP)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1007",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-21T01:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": true,
+    "reactionType": "Febrile Non-Haemolytic",
+    "reactionOnsetTime": "2026-06-21T01:56:51.200Z",
+    "reactionDescription": "Reaction documented",
+    "transfusionStopped": true,
+    "managementGiven": "Antipyretics given",
+    "doctorNotified": true,
+    "bloodBankNotified": true,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-21T03:41:51.200Z",
+    "administeredBy": "Nurse Agarwal",
+    "secondCheckBy": "Nurse Joshi",
+    "outcome": "Stopped — Reaction"
+  },
+  {
+    "transId": "TRN-009",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "productType": "Packed Red Blood Cells (pRBC)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1008",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-20T13:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": true,
+    "reactionType": "Allergic-Urticarial",
+    "reactionOnsetTime": "2026-06-20T13:56:51.200Z",
+    "reactionDescription": "Reaction documented",
+    "transfusionStopped": true,
+    "managementGiven": "Antipyretics given",
+    "doctorNotified": true,
+    "bloodBankNotified": true,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-20T15:41:51.200Z",
+    "administeredBy": "Nurse Mehta",
+    "secondCheckBy": "Nurse Reddy",
+    "outcome": "Stopped — Reaction"
+  },
+  {
+    "transId": "TRN-010",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "productType": "Fresh Frozen Plasma (FFP)",
+    "bloodGroup": "B Positive",
+    "crossMatchDone": true,
+    "unitId": "BB-1009",
+    "volume_ml": 250,
+    "preVitals": {
+      "hr": 78,
+      "bp": "118/72",
+      "temp": 37,
+      "spo2": 97
+    },
+    "startTime": "2026-06-20T01:41:51.200Z",
+    "fifteenMinVitals": {
+      "hr": 80,
+      "bp": "120/74",
+      "temp": 37.2,
+      "spo2": 96
+    },
+    "reactionObserved": false,
+    "reactionType": null,
+    "reactionOnsetTime": null,
+    "reactionDescription": "",
+    "transfusionStopped": false,
+    "managementGiven": "",
+    "doctorNotified": false,
+    "bloodBankNotified": false,
+    "postVitals": {
+      "hr": 76,
+      "bp": "116/70",
+      "temp": 37,
+      "spo2": 98
+    },
+    "endTime": "2026-06-20T03:41:51.200Z",
+    "administeredBy": "Nurse Reddy",
+    "secondCheckBy": "Nurse Agarwal",
+    "outcome": "Completed"
+  }
+]

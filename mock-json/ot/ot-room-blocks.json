@@ -1,0 +1,38 @@
+[
+  {
+    "blockId": "BLK-001",
+    "roomId": "OT-1",
+    "surgeonId": "SURG-001",
+    "surgeonName": "Dr. Sharma",
+    "dayOfWeek": 1,
+    "startTime": "08:00",
+    "endTime": "14:00",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": null,
+    "notes": "General Surgery block — Monday AM"
+  },
+  {
+    "blockId": "BLK-002",
+    "roomId": "OT-2",
+    "surgeonId": "SURG-002",
+    "surgeonName": "Dr. Patel",
+    "dayOfWeek": 3,
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": null,
+    "notes": "Orthopaedics block — Wednesday"
+  },
+  {
+    "blockId": "BLK-003",
+    "roomId": "OT-3",
+    "surgeonId": "SURG-003",
+    "surgeonName": "Dr. Khan",
+    "dayOfWeek": 5,
+    "startTime": "07:00",
+    "endTime": "12:00",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": null,
+    "notes": "Emergency reserve block — Friday AM"
+  }
+]

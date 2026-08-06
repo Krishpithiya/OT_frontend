@@ -1,0 +1,497 @@
+[
+  {
+    "packageId": "PKG-001",
+    "packageName": "Normal Delivery",
+    "packageRate": 45000,
+    "validFor": 3,
+    "department": "Obstetrics",
+    "packageCategory": "Maternity",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 3
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-002",
+    "packageName": "LSCS",
+    "packageRate": 75000,
+    "validFor": 5,
+    "department": "Obstetrics",
+    "packageCategory": "Maternity",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 5
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-003",
+    "packageName": "Knee Replacement",
+    "packageRate": 185000,
+    "validFor": 7,
+    "department": "Orthopaedics",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 7
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-004",
+    "packageName": "Hip Replacement",
+    "packageRate": 195000,
+    "validFor": 7,
+    "department": "Orthopaedics",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 7
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-005",
+    "packageName": "Cataract Surgery",
+    "packageRate": 28000,
+    "validFor": 1,
+    "department": "Ophthalmology",
+    "packageCategory": "Daycare",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-006",
+    "packageName": "Appendectomy",
+    "packageRate": 65000,
+    "validFor": 3,
+    "department": "General Surgery",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 3
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-007",
+    "packageName": "CABG",
+    "packageRate": 350000,
+    "validFor": 10,
+    "department": "Cardiology",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 10
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-008",
+    "packageName": "Angioplasty",
+    "packageRate": 125000,
+    "validFor": 3,
+    "department": "Cardiology",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 3
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-009",
+    "packageName": "Laparoscopic Cholecystectomy",
+    "packageRate": 72000,
+    "validFor": 2,
+    "department": "General Surgery",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 2
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-010",
+    "packageName": "Septoplasty",
+    "packageRate": 55000,
+    "validFor": 2,
+    "department": "ENT",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 2
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-011",
+    "packageName": "Hysterectomy",
+    "packageRate": 85000,
+    "validFor": 4,
+    "department": "Obstetrics",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 4
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-012",
+    "packageName": "Dialysis Session",
+    "packageRate": 3500,
+    "validFor": 1,
+    "department": "Nephrology",
+    "packageCategory": "Medical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-013",
+    "packageName": "Chemotherapy Cycle",
+    "packageRate": 45000,
+    "validFor": 1,
+    "department": "Oncology",
+    "packageCategory": "Medical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-014",
+    "packageName": "Bariatric Surgery",
+    "packageRate": 220000,
+    "validFor": 5,
+    "department": "General Surgery",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 5
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  },
+  {
+    "packageId": "PKG-015",
+    "packageName": "Corneal Transplant",
+    "packageRate": 95000,
+    "validFor": 3,
+    "department": "Ophthalmology",
+    "packageCategory": "Surgical",
+    "gstApplicable": false,
+    "gstRate": null,
+    "inclusions": [
+      {
+        "serviceName": "Room rent",
+        "quantity": 3
+      },
+      {
+        "serviceName": "Surgeon fee",
+        "quantity": 1
+      },
+      {
+        "serviceName": "Anaesthesia",
+        "quantity": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "serviceName": "Implants"
+      },
+      {
+        "serviceName": "Blood products"
+      }
+    ],
+    "notes": "Standard package terms apply"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "readingId": "UTL-001",
+    "utility": "Electricity",
+    "month": "2026-01",
+    "consumption": 172000,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1376000
+  },
+  {
+    "readingId": "UTL-002",
+    "utility": "Water",
+    "month": "2026-01",
+    "consumption": 11800,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 82600
+  },
+  {
+    "readingId": "UTL-003",
+    "utility": "Diesel",
+    "month": "2026-01",
+    "consumption": 3100,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 279000
+  },
+  {
+    "readingId": "UTL-004",
+    "utility": "Oxygen",
+    "month": "2026-01",
+    "consumption": 8200,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 410000
+  },
+  {
+    "readingId": "UTL-005",
+    "utility": "Electricity",
+    "month": "2026-02",
+    "consumption": 175500,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1404000
+  },
+  {
+    "readingId": "UTL-006",
+    "utility": "Water",
+    "month": "2026-02",
+    "consumption": 12100,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 84700
+  },
+  {
+    "readingId": "UTL-007",
+    "utility": "Diesel",
+    "month": "2026-02",
+    "consumption": 3050,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 274500
+  },
+  {
+    "readingId": "UTL-008",
+    "utility": "Oxygen",
+    "month": "2026-02",
+    "consumption": 8450,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 422500
+  },
+  {
+    "readingId": "UTL-009",
+    "utility": "Electricity",
+    "month": "2026-03",
+    "consumption": 178200,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1425600
+  },
+  {
+    "readingId": "UTL-010",
+    "utility": "Water",
+    "month": "2026-03",
+    "consumption": 12350,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 86450
+  },
+  {
+    "readingId": "UTL-011",
+    "utility": "Diesel",
+    "month": "2026-03",
+    "consumption": 2980,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 268200
+  },
+  {
+    "readingId": "UTL-012",
+    "utility": "Oxygen",
+    "month": "2026-03",
+    "consumption": 8600,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 430000
+  },
+  {
+    "readingId": "UTL-013",
+    "utility": "Electricity",
+    "month": "2026-04",
+    "consumption": 180100,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1440800
+  },
+  {
+    "readingId": "UTL-014",
+    "utility": "Water",
+    "month": "2026-04",
+    "consumption": 12400,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 86800
+  },
+  {
+    "readingId": "UTL-015",
+    "utility": "Diesel",
+    "month": "2026-04",
+    "consumption": 3150,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 283500
+  },
+  {
+    "readingId": "UTL-016",
+    "utility": "Oxygen",
+    "month": "2026-04",
+    "consumption": 8720,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 436000
+  },
+  {
+    "readingId": "UTL-017",
+    "utility": "Electricity",
+    "month": "2026-05",
+    "consumption": 182800,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1462400
+  },
+  {
+    "readingId": "UTL-018",
+    "utility": "Water",
+    "month": "2026-05",
+    "consumption": 12600,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 88200
+  },
+  {
+    "readingId": "UTL-019",
+    "utility": "Diesel",
+    "month": "2026-05",
+    "consumption": 3180,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 286200
+  },
+  {
+    "readingId": "UTL-020",
+    "utility": "Oxygen",
+    "month": "2026-05",
+    "consumption": 8810,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 440500
+  },
+  {
+    "readingId": "UTL-021",
+    "utility": "Electricity",
+    "month": "2026-06",
+    "consumption": 185000,
+    "unit": "kWh",
+    "target": 200000,
+    "costInr": 1480000
+  },
+  {
+    "readingId": "UTL-022",
+    "utility": "Water",
+    "month": "2026-06",
+    "consumption": 12500,
+    "unit": "kL",
+    "target": 14000,
+    "costInr": 87500
+  },
+  {
+    "readingId": "UTL-023",
+    "utility": "Diesel",
+    "month": "2026-06",
+    "consumption": 3200,
+    "unit": "L",
+    "target": 3500,
+    "costInr": 288000
+  },
+  {
+    "readingId": "UTL-024",
+    "utility": "Oxygen",
+    "month": "2026-06",
+    "consumption": 8900,
+    "unit": "m³",
+    "target": 10000,
+    "costInr": 445000
+  }
+]

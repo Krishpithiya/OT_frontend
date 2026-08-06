@@ -1,0 +1,1148 @@
+[
+  {
+    "consultationId": "CON-00001",
+    "queueId": "Q-001",
+    "uhid": "UH-2024-00001",
+    "doctorId": "DR-001",
+    "startedAt": "2026-06-08T07:54:02.127Z",
+    "completedAt": "2026-06-08T08:09:02.127Z",
+    "durationMins": 12,
+    "subjective": {
+      "chiefComplaint": "Fever",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "SendHome",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00002",
+    "queueId": "Q-002",
+    "uhid": "UH-2024-00002",
+    "doctorId": "DR-002",
+    "startedAt": "2026-06-08T07:55:02.127Z",
+    "completedAt": "2026-06-08T08:10:02.127Z",
+    "durationMins": 13,
+    "subjective": {
+      "chiefComplaint": "Cough",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Follow-up",
+      "followUpInDays": 7,
+      "followUpNotes": "Review with reports"
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00003",
+    "queueId": "Q-003",
+    "uhid": "UH-2024-00003",
+    "doctorId": "DR-003",
+    "startedAt": "2026-06-08T07:56:02.127Z",
+    "completedAt": "2026-06-08T08:11:02.127Z",
+    "durationMins": 14,
+    "subjective": {
+      "chiefComplaint": "Cold",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Refer",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00004",
+    "queueId": "Q-004",
+    "uhid": "UH-2024-00004",
+    "doctorId": "DR-004",
+    "startedAt": "2026-06-08T07:57:02.127Z",
+    "completedAt": "2026-06-08T08:12:02.127Z",
+    "durationMins": 15,
+    "subjective": {
+      "chiefComplaint": "Headache",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00005",
+    "queueId": "Q-005",
+    "uhid": "UH-2024-00005",
+    "doctorId": "DR-005",
+    "startedAt": "2026-06-08T07:58:02.127Z",
+    "completedAt": "2026-06-08T08:13:02.127Z",
+    "durationMins": 16,
+    "subjective": {
+      "chiefComplaint": "Chest Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Daycare",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00006",
+    "queueId": "Q-006",
+    "uhid": "UH-2024-00006",
+    "doctorId": "DR-006",
+    "startedAt": "2026-06-08T07:59:02.127Z",
+    "completedAt": "2026-06-08T08:14:02.127Z",
+    "durationMins": 17,
+    "subjective": {
+      "chiefComplaint": "Abdominal Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "SendHome",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00007",
+    "queueId": "Q-007",
+    "uhid": "UH-2024-00007",
+    "doctorId": "DR-007",
+    "startedAt": "2026-06-08T08:00:02.127Z",
+    "completedAt": "2026-06-08T08:15:02.127Z",
+    "durationMins": 18,
+    "subjective": {
+      "chiefComplaint": "Nausea/Vomiting",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Follow-up",
+      "followUpInDays": 7,
+      "followUpNotes": "Review with reports"
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00008",
+    "queueId": "Q-008",
+    "uhid": "UH-2024-00008",
+    "doctorId": "DR-008",
+    "startedAt": "2026-06-08T08:01:02.127Z",
+    "completedAt": "2026-06-08T08:16:02.127Z",
+    "durationMins": 19,
+    "subjective": {
+      "chiefComplaint": "Diarrhoea",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Refer",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00009",
+    "queueId": "Q-009",
+    "uhid": "UH-2024-00009",
+    "doctorId": "DR-009",
+    "startedAt": "2026-06-08T08:02:02.127Z",
+    "completedAt": null,
+    "durationMins": 20,
+    "subjective": {
+      "chiefComplaint": "Back Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00010",
+    "queueId": "Q-010",
+    "uhid": "UH-2024-00010",
+    "doctorId": "DR-010",
+    "startedAt": "2026-06-08T08:03:02.127Z",
+    "completedAt": null,
+    "durationMins": 21,
+    "subjective": {
+      "chiefComplaint": "Joint Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Daycare",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00011",
+    "queueId": "Q-011",
+    "uhid": "UH-2024-00011",
+    "doctorId": "DR-011",
+    "startedAt": "2026-06-08T08:04:02.127Z",
+    "completedAt": null,
+    "durationMins": 12,
+    "subjective": {
+      "chiefComplaint": "Breathlessness",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "SendHome",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00012",
+    "queueId": "Q-012",
+    "uhid": "UH-2024-00012",
+    "doctorId": "DR-012",
+    "startedAt": "2026-06-08T08:05:02.127Z",
+    "completedAt": null,
+    "durationMins": 13,
+    "subjective": {
+      "chiefComplaint": "Dizziness",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Follow-up",
+      "followUpInDays": 7,
+      "followUpNotes": "Review with reports"
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00013",
+    "queueId": "Q-013",
+    "uhid": "UH-2024-00013",
+    "doctorId": "DR-013",
+    "startedAt": "2026-06-08T08:06:02.127Z",
+    "completedAt": null,
+    "durationMins": 14,
+    "subjective": {
+      "chiefComplaint": "Fatigue",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Refer",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00014",
+    "queueId": "Q-014",
+    "uhid": "UH-2024-00014",
+    "doctorId": "DR-014",
+    "startedAt": "2026-06-08T08:07:02.127Z",
+    "completedAt": null,
+    "durationMins": 15,
+    "subjective": {
+      "chiefComplaint": "Skin Rash",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00015",
+    "queueId": "Q-015",
+    "uhid": "UH-2024-00015",
+    "doctorId": "DR-015",
+    "startedAt": "2026-06-08T08:08:02.127Z",
+    "completedAt": null,
+    "durationMins": 16,
+    "subjective": {
+      "chiefComplaint": "Eye Complaints",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Daycare",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00016",
+    "queueId": "Q-016",
+    "uhid": "UH-2025-00016",
+    "doctorId": "DR-001",
+    "startedAt": "2026-06-08T08:09:02.128Z",
+    "completedAt": null,
+    "durationMins": 17,
+    "subjective": {
+      "chiefComplaint": "Ear Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "SendHome",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00017",
+    "queueId": "Q-017",
+    "uhid": "UH-2025-00017",
+    "doctorId": "DR-002",
+    "startedAt": "2026-06-08T08:10:02.128Z",
+    "completedAt": null,
+    "durationMins": 18,
+    "subjective": {
+      "chiefComplaint": "Throat Pain",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Follow-up",
+      "followUpInDays": 7,
+      "followUpNotes": "Review with reports"
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00018",
+    "queueId": "Q-018",
+    "uhid": "UH-2025-00018",
+    "doctorId": "DR-003",
+    "startedAt": "2026-06-08T08:11:02.128Z",
+    "completedAt": null,
+    "durationMins": 19,
+    "subjective": {
+      "chiefComplaint": "Urinary Complaints",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Refer",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00019",
+    "queueId": "Q-019",
+    "uhid": "UH-2025-00019",
+    "doctorId": "DR-004",
+    "startedAt": "2026-06-08T08:12:02.128Z",
+    "completedAt": null,
+    "durationMins": 20,
+    "subjective": {
+      "chiefComplaint": "Menstrual Complaints",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00020",
+    "queueId": "Q-020",
+    "uhid": "UH-2025-00020",
+    "doctorId": "DR-005",
+    "startedAt": "2026-06-08T08:13:02.128Z",
+    "completedAt": null,
+    "durationMins": 21,
+    "subjective": {
+      "chiefComplaint": "Follow-up",
+      "historyOfPresentIllness": "Patient presents with symptoms for 3 days",
+      "pastHistory": [
+        "Hypertension"
+      ],
+      "familyHistory": "Father - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Office worker"
+      }
+    },
+    "objective": {
+      "generalExamination": "Well oriented, afebrile",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ]
+    },
+    "plan": {
+      "treatmentPlan": "Conservative management",
+      "disposition": "Daycare",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": null,
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00026",
+    "queueId": "Q-026",
+    "uhid": "UH-2025-00026",
+    "doctorId": "DR-001",
+    "startedAt": "2026-06-07T08:30:02.127Z",
+    "completedAt": "2026-06-07T08:50:02.127Z",
+    "durationMins": 18,
+    "subjective": {
+      "chiefComplaint": "High blood sugar and weakness",
+      "historyOfPresentIllness": "Known diabetic; poor control for 2 weeks with polyuria",
+      "pastHistory": ["Diabetes Type 2", "Hypertension"],
+      "familyHistory": "Mother - DM",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Never",
+        "tobacco": "Never",
+        "occupation": "Teacher"
+      }
+    },
+    "objective": {
+      "generalExamination": "Alert, mild dehydration",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft, non-tender",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "icdCode": "E11.9",
+          "icdDescription": "Type 2 diabetes mellitus without complications",
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ],
+      "clinicalImpression": "Uncontrolled T2DM — admit for glycemic control"
+    },
+    "plan": {
+      "treatmentPlan": "Inpatient insulin protocol",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": { "requestId": "REQ-20260608-00026" },
+    "internalNotes": ""
+  },
+  {
+    "consultationId": "CON-00027",
+    "queueId": "Q-027",
+    "uhid": "UH-2025-00027",
+    "doctorId": "DR-001",
+    "startedAt": "2026-06-06T15:10:02.127Z",
+    "completedAt": "2026-06-06T15:28:02.127Z",
+    "durationMins": 15,
+    "subjective": {
+      "chiefComplaint": "Fever with body ache",
+      "historyOfPresentIllness": "Low-grade fever for 4 days, no cough",
+      "pastHistory": [],
+      "familyHistory": "Nil significant",
+      "socialHistory": {
+        "smoking": "Never",
+        "alcohol": "Occasional",
+        "tobacco": "Never",
+        "occupation": "Engineer"
+      }
+    },
+    "objective": {
+      "generalExamination": "Febrile, no pallor",
+      "systemicExamination": {
+        "cvs": "S1S2 normal",
+        "respiratory": "Clear",
+        "abdomen": "Soft",
+        "cns": "Normal",
+        "msk": "Normal",
+        "skin": "Normal"
+      },
+      "localExamination": ""
+    },
+    "assessment": {
+      "diagnosisList": [
+        {
+          "icdCode": "R50.9",
+          "icdDescription": "Fever, unspecified",
+          "diagnosisType": "Primary",
+          "notes": ""
+        }
+      ],
+      "clinicalImpression": "Acute febrile illness — admit for workup"
+    },
+    "plan": {
+      "treatmentPlan": "IV antibiotics and observation",
+      "disposition": "Admit",
+      "followUpInDays": null,
+      "followUpNotes": null
+    },
+    "referralDetails": null,
+    "admissionRequest": { "requestId": "REQ-20260608-00027" },
+    "internalNotes": ""
+  }
+]

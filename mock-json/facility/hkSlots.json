@@ -1,0 +1,218 @@
+[
+  {
+    "slotId": "HK-001",
+    "ward": "HDU Ward 1",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-002",
+    "ward": "HDU Ward 1",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-003",
+    "ward": "HDU Ward 1",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-004",
+    "ward": "Maternity Ward 2",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-005",
+    "ward": "Maternity Ward 2",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Pending",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-006",
+    "ward": "Maternity Ward 2",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-007",
+    "ward": "HDU Ward 3",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "In Progress",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-008",
+    "ward": "HDU Ward 3",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-009",
+    "ward": "HDU Ward 3",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-010",
+    "ward": "Isolation Ward 4",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Pending",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-011",
+    "ward": "Isolation Ward 4",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-012",
+    "ward": "Isolation Ward 4",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-013",
+    "ward": "Maternity Ward 5",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-014",
+    "ward": "Maternity Ward 5",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "In Progress",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-015",
+    "ward": "Maternity Ward 5",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Pending",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-016",
+    "ward": "Private Ward 6",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-017",
+    "ward": "Private Ward 6",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-018",
+    "ward": "Private Ward 6",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-019",
+    "ward": "Maternity Ward 7",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-020",
+    "ward": "Maternity Ward 7",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Pending",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-021",
+    "ward": "Maternity Ward 7",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "In Progress",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-022",
+    "ward": "Maternity Ward 8",
+    "shift": "Morning",
+    "cleaningType": "Routine",
+    "assignedStaff": "HK Team 2",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-023",
+    "ward": "Maternity Ward 8",
+    "shift": "Afternoon",
+    "cleaningType": "Terminal",
+    "assignedStaff": "HK Team 3",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  },
+  {
+    "slotId": "HK-024",
+    "ward": "Maternity Ward 8",
+    "shift": "Night",
+    "cleaningType": "Isolation",
+    "assignedStaff": "HK Team 1",
+    "status": "Done",
+    "scheduledDate": "2026-06-25"
+  }
+]

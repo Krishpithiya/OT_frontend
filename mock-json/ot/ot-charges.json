@@ -1,0 +1,424 @@
+[
+  {
+    "chargeId": "CHG-001",
+    "caseId": "CASE-001",
+    "status": "Draft",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 3,
+        "rate": 8500,
+        "amount": 25500,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": true,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "chargeId": "CHG-002",
+    "caseId": "CASE-002",
+    "status": "Draft",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 5,
+        "rate": 8500,
+        "amount": 42500,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L4",
+        "description": "Knee Prosthesis",
+        "category": "Implant",
+        "qty": 1,
+        "rate": 185000,
+        "amount": 185000,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "chargeId": "CHG-003",
+    "caseId": "CASE-003",
+    "status": "Draft",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 8,
+        "rate": 8500,
+        "amount": 68000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  {
+    "chargeId": "CHG-004",
+    "caseId": "CASE-004",
+    "status": "Reviewed",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 2,
+        "rate": 8500,
+        "amount": 17000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.825Z"
+  },
+  {
+    "chargeId": "CHG-005",
+    "caseId": "CASE-005",
+    "status": "Reviewed",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 10,
+        "rate": 8500,
+        "amount": 85000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": true,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.825Z"
+  },
+  {
+    "chargeId": "CHG-006",
+    "caseId": "CASE-006",
+    "status": "Reviewed",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 3,
+        "rate": 8500,
+        "amount": 25500,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.825Z"
+  },
+  {
+    "chargeId": "CHG-007",
+    "caseId": "CASE-007",
+    "status": "Posted",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 2,
+        "rate": 8500,
+        "amount": 17000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-26T17:30:00.000Z",
+    "postedToBillingAt": "2026-06-26T18:00:00.000Z",
+    "billingReference": "BILL-OT-CASE-007-1719500000"
+  },
+  {
+    "chargeId": "CHG-008",
+    "caseId": "CASE-008",
+    "status": "Posted",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 2,
+        "rate": 8500,
+        "amount": 17000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.825Z"
+  },
+  {
+    "chargeId": "CHG-009",
+    "caseId": "CASE-009",
+    "status": "Posted",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 4,
+        "rate": 8500,
+        "amount": 34000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": true,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.825Z"
+  },
+  {
+    "chargeId": "CHG-010",
+    "caseId": "CASE-010",
+    "status": "Posted",
+    "lines": [
+      {
+        "lineId": "L1",
+        "description": "OT Time Charges",
+        "category": "OT",
+        "qty": 4,
+        "rate": 8500,
+        "amount": 34000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L2",
+        "description": "Anaesthesia Fee",
+        "category": "Anaesthesia",
+        "qty": 1,
+        "rate": 12000,
+        "amount": 12000,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L3",
+        "description": "Consumables Pack",
+        "category": "Consumables",
+        "qty": 1,
+        "rate": 4500,
+        "amount": 4500,
+        "waived": false,
+        "waiveReason": null
+      },
+      {
+        "lineId": "L4",
+        "description": "Hip Prosthesis",
+        "category": "Implant",
+        "qty": 1,
+        "rate": 185000,
+        "amount": 185000,
+        "waived": false,
+        "waiveReason": null
+      }
+    ],
+    "packageBilling": false,
+    "reviewedBy": "Billing Coordinator",
+    "reviewedAt": "2026-06-24T11:54:00.827Z"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "nurseId": "OTN-001",
+    "name": "Nurse Sunita Reddy",
+    "role": "Scrub",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-002",
+    "name": "Nurse Anita Verma",
+    "role": "Circulating",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-003",
+    "name": "Nurse Lakshmi Pillai",
+    "role": "Scrub",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-004",
+    "name": "Nurse Rekha Das",
+    "role": "Recovery",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-005",
+    "name": "Nurse Geeta Shah",
+    "role": "Circulating",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-006",
+    "name": "Nurse Manju Thomas",
+    "role": "Scrub",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-007",
+    "name": "Nurse Fatima Khan",
+    "role": "Recovery",
+    "available": true
+  },
+  {
+    "nurseId": "OTN-008",
+    "name": "Nurse Radha Iyer",
+    "role": "Circulating",
+    "available": true
+  }
+]

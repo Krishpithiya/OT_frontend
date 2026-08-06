@@ -1,0 +1,82 @@
+[
+  {
+    "id": "task-001",
+    "type": "verification_pending",
+    "caseId": "PMC-2024-10003",
+    "uhid": "UH-2024-00005",
+    "patientName": "Suresh Reddy",
+    "title": "BIS verification pending",
+    "assigneeRole": "pmjay_desk",
+    "createdAt": "2026-06-25T07:00:00.000Z"
+  },
+  {
+    "id": "task-002",
+    "type": "verification_pending",
+    "caseId": "PMC-2024-10004",
+    "uhid": "UH-2024-00006",
+    "patientName": "Kavita Singh",
+    "title": "BIS verification pending",
+    "assigneeRole": "pmjay_desk",
+    "createdAt": "2026-06-25T07:30:00.000Z"
+  },
+  {
+    "id": "task-003",
+    "type": "preauth_pending_submit",
+    "caseId": "PMC-2024-10005",
+    "uhid": "UH-2024-00007",
+    "patientName": "Vikram Joshi",
+    "title": "Pre-auth docs incomplete",
+    "assigneeRole": "pmjay_desk",
+    "createdAt": "2026-06-25T08:00:00.000Z"
+  },
+  {
+    "id": "task-004",
+    "type": "preauth_query",
+    "caseId": "PMC-2024-10002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "title": "Pre-auth query — upload investigation",
+    "assigneeRole": "pmjay_desk",
+    "createdAt": "2026-06-22T12:00:00.000Z"
+  },
+  {
+    "id": "task-005",
+    "type": "discharge_docs_incomplete",
+    "caseId": "PMC-2024-10007",
+    "uhid": "UH-2024-00004",
+    "patientName": "Lakshmi Devi",
+    "title": "Discharge summary pending",
+    "assigneeRole": "mrd",
+    "createdAt": "2026-06-25T06:00:00.000Z"
+  },
+  {
+    "id": "task-006",
+    "type": "claim_pending",
+    "caseId": "PMC-2024-10006",
+    "uhid": "UH-2024-00009",
+    "patientName": "Mohammed Khan",
+    "title": "Claim ready for submission",
+    "assigneeRole": "billing",
+    "createdAt": "2026-06-25T09:00:00.000Z"
+  },
+  {
+    "id": "task-007",
+    "type": "claim_query",
+    "caseId": "PMC-2024-10008",
+    "uhid": "UH-2024-00010",
+    "patientName": "Sunita Verma",
+    "title": "Claim query — missing discharge page",
+    "assigneeRole": "billing",
+    "createdAt": "2026-06-25T09:00:00.000Z"
+  },
+  {
+    "id": "task-008",
+    "type": "integration_failures",
+    "caseId": "PMC-2024-10011",
+    "uhid": "UH-2024-00013",
+    "patientName": "Anil Desai",
+    "title": "BIS gateway timeout — retry",
+    "assigneeRole": "pmjay_desk",
+    "createdAt": "2026-06-25T10:30:00.000Z"
+  }
+]

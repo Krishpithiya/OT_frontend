@@ -1,0 +1,32 @@
+[
+  {
+    "waitlistId": "WL-001",
+    "uhid": "UHID-2026-10050",
+    "patientName": "Sanjay Gupta",
+    "surgeryName": "Laparoscopic Appendectomy",
+    "specialty": "General Surgery",
+    "category": "Urgent",
+    "requestedDate": "2026-06-24",
+    "urgency": 2
+  },
+  {
+    "waitlistId": "WL-002",
+    "uhid": "UHID-2026-10051",
+    "patientName": "Pooja Agarwal",
+    "surgeryName": "Cataract + IOL",
+    "specialty": "General Surgery",
+    "category": "Elective",
+    "requestedDate": "2026-06-25",
+    "urgency": 4
+  },
+  {
+    "waitlistId": "WL-003",
+    "uhid": "UHID-2026-10052",
+    "patientName": "Kiran Rao",
+    "surgeryName": "ACL Reconstruction",
+    "specialty": "Orthopaedics",
+    "category": "Elective",
+    "requestedDate": "2026-06-24",
+    "urgency": 3
+  }
+]

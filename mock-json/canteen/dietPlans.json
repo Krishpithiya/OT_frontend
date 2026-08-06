@@ -1,0 +1,28 @@
+[
+  {
+    "planId": "DP-001",
+    "uhid": "UHID-10042",
+    "patientName": "Ramesh Kumar",
+    "dietType": "Diabetic",
+    "allergens": ["Peanuts"],
+    "calories": 1800,
+    "proteinG": 65,
+    "fluidRestrictionMl": 1500,
+    "meals": ["Breakfast", "Lunch", "Dinner", "Snack"],
+    "createdAt": "2026-06-24T10:00:00",
+    "createdBy": "Dr. Priya Dietitian"
+  },
+  {
+    "planId": "DP-002",
+    "uhid": "UHID-10089",
+    "patientName": "Sunita Devi",
+    "dietType": "Soft",
+    "allergens": [],
+    "calories": 1600,
+    "proteinG": 55,
+    "fluidRestrictionMl": null,
+    "meals": ["Breakfast", "Lunch", "Dinner"],
+    "createdAt": "2026-06-24T11:30:00",
+    "createdBy": "Dr. Priya Dietitian"
+  }
+]

@@ -1,0 +1,2252 @@
+[
+  {
+    "date": "2026-05-10",
+    "totalBeds": 80,
+    "occupiedBeds": 45,
+    "availableBeds": 30,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 56,
+    "admissionsToday": 3,
+    "dischargesToday": 2,
+    "deathsToday": 1,
+    "lamaToday": 1,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-11",
+    "totalBeds": 80,
+    "occupiedBeds": 46,
+    "availableBeds": 29,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 57,
+    "admissionsToday": 4,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-12",
+    "totalBeds": 80,
+    "occupiedBeds": 47,
+    "availableBeds": 28,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 59,
+    "admissionsToday": 5,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-13",
+    "totalBeds": 80,
+    "occupiedBeds": 48,
+    "availableBeds": 27,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 60,
+    "admissionsToday": 6,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-14",
+    "totalBeds": 80,
+    "occupiedBeds": 49,
+    "availableBeds": 26,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 61,
+    "admissionsToday": 3,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-15",
+    "totalBeds": 80,
+    "occupiedBeds": 50,
+    "availableBeds": 25,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 63,
+    "admissionsToday": 4,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-16",
+    "totalBeds": 80,
+    "occupiedBeds": 51,
+    "availableBeds": 24,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 64,
+    "admissionsToday": 5,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-17",
+    "totalBeds": 80,
+    "occupiedBeds": 52,
+    "availableBeds": 23,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 65,
+    "admissionsToday": 6,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-18",
+    "totalBeds": 80,
+    "occupiedBeds": 53,
+    "availableBeds": 22,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 66,
+    "admissionsToday": 3,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-19",
+    "totalBeds": 80,
+    "occupiedBeds": 54,
+    "availableBeds": 21,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 68,
+    "admissionsToday": 4,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-20",
+    "totalBeds": 80,
+    "occupiedBeds": 45,
+    "availableBeds": 30,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 56,
+    "admissionsToday": 5,
+    "dischargesToday": 3,
+    "deathsToday": 1,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-21",
+    "totalBeds": 80,
+    "occupiedBeds": 46,
+    "availableBeds": 29,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 57,
+    "admissionsToday": 6,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-22",
+    "totalBeds": 80,
+    "occupiedBeds": 47,
+    "availableBeds": 28,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 59,
+    "admissionsToday": 3,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23",
+    "totalBeds": 80,
+    "occupiedBeds": 48,
+    "availableBeds": 27,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 60,
+    "admissionsToday": 4,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24",
+    "totalBeds": 80,
+    "occupiedBeds": 49,
+    "availableBeds": 26,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 61,
+    "admissionsToday": 5,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-25",
+    "totalBeds": 80,
+    "occupiedBeds": 50,
+    "availableBeds": 25,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 63,
+    "admissionsToday": 6,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 1,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-26",
+    "totalBeds": 80,
+    "occupiedBeds": 51,
+    "availableBeds": 24,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 64,
+    "admissionsToday": 3,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-27",
+    "totalBeds": 80,
+    "occupiedBeds": 52,
+    "availableBeds": 23,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 65,
+    "admissionsToday": 4,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-28",
+    "totalBeds": 80,
+    "occupiedBeds": 53,
+    "availableBeds": 22,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 66,
+    "admissionsToday": 5,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-29",
+    "totalBeds": 80,
+    "occupiedBeds": 54,
+    "availableBeds": 21,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 68,
+    "admissionsToday": 6,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-30",
+    "totalBeds": 80,
+    "occupiedBeds": 45,
+    "availableBeds": 30,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 56,
+    "admissionsToday": 3,
+    "dischargesToday": 4,
+    "deathsToday": 1,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-05-31",
+    "totalBeds": 80,
+    "occupiedBeds": 46,
+    "availableBeds": 29,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 57,
+    "admissionsToday": 4,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-01",
+    "totalBeds": 80,
+    "occupiedBeds": 47,
+    "availableBeds": 28,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 59,
+    "admissionsToday": 5,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-02",
+    "totalBeds": 80,
+    "occupiedBeds": 48,
+    "availableBeds": 27,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 60,
+    "admissionsToday": 6,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-03",
+    "totalBeds": 80,
+    "occupiedBeds": 49,
+    "availableBeds": 26,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 61,
+    "admissionsToday": 3,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-04",
+    "totalBeds": 80,
+    "occupiedBeds": 50,
+    "availableBeds": 25,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 63,
+    "admissionsToday": 4,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-05",
+    "totalBeds": 80,
+    "occupiedBeds": 51,
+    "availableBeds": 24,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 64,
+    "admissionsToday": 5,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-06",
+    "totalBeds": 80,
+    "occupiedBeds": 52,
+    "availableBeds": 23,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 65,
+    "admissionsToday": 6,
+    "dischargesToday": 2,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.2,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-07",
+    "totalBeds": 80,
+    "occupiedBeds": 53,
+    "availableBeds": 22,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 66,
+    "admissionsToday": 3,
+    "dischargesToday": 3,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.5,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-06-08",
+    "totalBeds": 80,
+    "occupiedBeds": 54,
+    "availableBeds": 21,
+    "cleaningBeds": 3,
+    "reservedBeds": 2,
+    "blockedBeds": 0,
+    "bor": 68,
+    "admissionsToday": 4,
+    "dischargesToday": 4,
+    "deathsToday": 0,
+    "lamaToday": 0,
+    "transfersIn": 1,
+    "transfersOut": 1,
+    "avgLos": 4.8,
+    "byWard": [
+      {
+        "wardId": "W-GEN-M",
+        "wardName": "General Male",
+        "occupied": 6,
+        "available": 6,
+        "bor": 50
+      },
+      {
+        "wardId": "W-GEN-F",
+        "wardName": "General Female",
+        "occupied": 7,
+        "available": 5,
+        "bor": 58
+      },
+      {
+        "wardId": "W-SEMI",
+        "wardName": "Semi-Private",
+        "occupied": 7,
+        "available": 3,
+        "bor": 70
+      },
+      {
+        "wardId": "W-PRIV",
+        "wardName": "Private",
+        "occupied": 4,
+        "available": 4,
+        "bor": 50
+      },
+      {
+        "wardId": "W-ICU",
+        "wardName": "ICU",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      },
+      {
+        "wardId": "W-HDU",
+        "wardName": "HDU",
+        "occupied": 5,
+        "available": 3,
+        "bor": 63
+      },
+      {
+        "wardId": "W-PAED",
+        "wardName": "Paediatric",
+        "occupied": 5,
+        "available": 5,
+        "bor": 50
+      },
+      {
+        "wardId": "W-MAT",
+        "wardName": "Maternity",
+        "occupied": 6,
+        "available": 4,
+        "bor": 60
+      }
+    ]
+  }
+]

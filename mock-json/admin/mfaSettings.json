@@ -1,0 +1,164 @@
+[
+  {
+    "settingId": "MFA-01",
+    "settingName": "Admin MFA mandatory",
+    "enabled": true,
+    "appliesToRoles": [
+      "System Admin",
+      "IT Admin",
+      "Security Officer"
+    ],
+    "appliesToModules": [
+      "Reception",
+      "OPD",
+      "IPD"
+    ],
+    "gracePeriodMins": 30,
+    "backupMethods": [
+      "Email"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-02",
+    "settingName": "Clinical MFA optional",
+    "enabled": true,
+    "appliesToRoles": [
+      "IT Admin",
+      "Security Officer",
+      "Super Admin"
+    ],
+    "appliesToModules": [
+      "OPD",
+      "IPD",
+      "Lab"
+    ],
+    "gracePeriodMins": 15,
+    "backupMethods": [
+      "Recovery Codes"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-03",
+    "settingName": "Billing step-up auth",
+    "enabled": true,
+    "appliesToRoles": [
+      "Security Officer",
+      "Super Admin",
+      "Support Desk"
+    ],
+    "appliesToModules": [
+      "IPD",
+      "Lab",
+      "Radiology"
+    ],
+    "gracePeriodMins": 60,
+    "backupMethods": [
+      "SMS"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-04",
+    "settingName": "Remote access MFA",
+    "enabled": true,
+    "appliesToRoles": [
+      "Super Admin",
+      "Support Desk",
+      "Hospital Administrator"
+    ],
+    "appliesToModules": [
+      "Lab",
+      "Radiology",
+      "Pharmacy"
+    ],
+    "gracePeriodMins": 30,
+    "backupMethods": [
+      "SMS",
+      "Email"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-05",
+    "settingName": "Passwordless pilot",
+    "enabled": false,
+    "appliesToRoles": [
+      "Support Desk",
+      "Hospital Administrator",
+      "Medical Director"
+    ],
+    "appliesToModules": [
+      "Radiology",
+      "Pharmacy",
+      "Billing"
+    ],
+    "gracePeriodMins": 60,
+    "backupMethods": [
+      "SMS"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-06",
+    "settingName": "SMS OTP fallback",
+    "enabled": true,
+    "appliesToRoles": [
+      "Hospital Administrator",
+      "Medical Director",
+      "Nursing Superintendent"
+    ],
+    "appliesToModules": [
+      "Reception",
+      "OPD",
+      "IPD"
+    ],
+    "gracePeriodMins": 15,
+    "backupMethods": [
+      "Email"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-07",
+    "settingName": "Authenticator app primary",
+    "enabled": true,
+    "appliesToRoles": [
+      "Medical Director",
+      "Nursing Superintendent",
+      "HOD Clinical"
+    ],
+    "appliesToModules": [
+      "OPD",
+      "IPD",
+      "Lab"
+    ],
+    "gracePeriodMins": 60,
+    "backupMethods": [
+      "SMS",
+      "Email"
+    ],
+    "notes": ""
+  },
+  {
+    "settingId": "MFA-08",
+    "settingName": "Biometric kiosk bypass",
+    "enabled": true,
+    "appliesToRoles": [
+      "Nursing Superintendent",
+      "HOD Clinical",
+      "Reception Supervisor"
+    ],
+    "appliesToModules": [
+      "IPD",
+      "Lab",
+      "Radiology"
+    ],
+    "gracePeriodMins": 0,
+    "backupMethods": [
+      "Email"
+    ],
+    "notes": ""
+  }
+]

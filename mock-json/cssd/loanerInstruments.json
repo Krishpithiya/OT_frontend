@@ -1,0 +1,22 @@
+[
+  {
+    "loanerId": "LN-001",
+    "vendor": "Stryker India",
+    "instrumentName": "Power Drill Loaner",
+    "ifuRef": "IFU-SK-2024-88",
+    "expectedReceipt": "2026-06-26",
+    "receivedAt": null,
+    "status": "Expected",
+    "returnDue": "2026-07-10"
+  },
+  {
+    "loanerId": "LN-002",
+    "vendor": "Johnson & Johnson",
+    "instrumentName": "Lap Stack Loaner",
+    "ifuRef": "IFU-JJ-2023-12",
+    "expectedReceipt": "2026-06-20",
+    "receivedAt": "2026-06-20T10:00:00",
+    "status": "In Process",
+    "returnDue": "2026-07-05"
+  }
+]

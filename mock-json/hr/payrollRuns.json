@@ -1,0 +1,22 @@
+[
+  {
+    "runId": "PR-2025-05",
+    "month": "2025-05",
+    "status": "Posted",
+    "runBy": "Mr. Vikram Rao",
+    "totalGross": 4850000,
+    "totalDeductions": 620000,
+    "totalNet": 4230000,
+    "createdAt": "2025-06-01T10:00:00"
+  },
+  {
+    "runId": "PR-2026-06",
+    "month": "2026-06",
+    "status": "Preview",
+    "runBy": "Mr. Vikram Rao",
+    "totalGross": 4920000,
+    "totalDeductions": 635000,
+    "totalNet": 4285000,
+    "createdAt": "2026-06-28T09:00:00"
+  }
+]

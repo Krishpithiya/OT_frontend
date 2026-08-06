@@ -1,0 +1,10 @@
+[
+  {
+    "loadId": "WL-001",
+    "washerId": "WD-01",
+    "program": "Heavy Soil — Instruments",
+    "trayIds": ["TR-001"],
+    "cycleStart": "2026-06-24T08:00:00",
+    "startedBy": "CSSD Tech Ravi"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "biId": "BI-001",
+    "batchId": "STB-011",
+    "placedAt": "2026-06-24T11:00:00",
+    "incubationHours": 24,
+    "result": "Incubating",
+    "resultAt": null,
+    "recordedBy": "CSSD Tech Priya"
+  },
+  {
+    "biId": "BI-002",
+    "batchId": "STB-009",
+    "placedAt": "2026-06-23T15:00:00",
+    "incubationHours": 24,
+    "result": "Fail",
+    "resultAt": "2026-06-24T15:00:00",
+    "recordedBy": "Lab Tech"
+  }
+]

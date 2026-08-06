@@ -1,0 +1,23 @@
+[
+  {
+    "accountId": "LYT-001",
+    "patientName": "Sneha Kapoor",
+    "uhid": "UHID-10001",
+    "pointsEarned": 1250,
+    "pointsRedeemable": 850,
+    "history": [
+      { "txnId": "TXN-01", "date": "2026-06-20", "type": "Earned", "points": 200, "description": "OPD visit" },
+      { "txnId": "TXN-02", "date": "2026-06-15", "type": "Redeemed", "points": 400, "description": "Health check-up discount" }
+    ]
+  },
+  {
+    "accountId": "LYT-002",
+    "patientName": "Rohit Mehta",
+    "uhid": "UHID-10022",
+    "pointsEarned": 600,
+    "pointsRedeemable": 600,
+    "history": [
+      { "txnId": "TXN-03", "date": "2026-06-18", "type": "Earned", "points": 150, "description": "Lab package" }
+    ]
+  }
+]

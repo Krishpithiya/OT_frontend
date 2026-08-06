@@ -1,0 +1,172 @@
+[
+  {
+    "assessmentId": "POA-001",
+    "caseId": "CASE-001",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 72,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "HTN, DM Type 2",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-002",
+    "caseId": "CASE-002",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 73,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "None significant",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-003",
+    "caseId": "CASE-003",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 74,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "HTN, DM Type 2",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-004",
+    "caseId": "CASE-004",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 75,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "None significant",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-005",
+    "caseId": "CASE-005",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 76,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "HTN, DM Type 2",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-006",
+    "caseId": "CASE-006",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 77,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "None significant",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-007",
+    "caseId": "CASE-007",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 78,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "HTN, DM Type 2",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Ready"
+  },
+  {
+    "assessmentId": "POA-008",
+    "caseId": "CASE-008",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 79,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "None significant",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": false,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "Blocked"
+  },
+  {
+    "assessmentId": "POA-009",
+    "caseId": "CASE-009",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 80,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "HTN, DM Type 2",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "InProgress"
+  },
+  {
+    "assessmentId": "POA-010",
+    "caseId": "CASE-010",
+    "vitals": {
+      "bp": "120/80",
+      "hr": 81,
+      "spo2": 98,
+      "temp": 36.6
+    },
+    "comorbidities": "None significant",
+    "npoSince": "2026-06-26T22:00:00.000Z",
+    "medicationsHeld": "Metformin held; Aspirin stopped 5 days ago",
+    "investigationsReady": true,
+    "assessedBy": "Nurse Pre-op Team",
+    "assessedAt": "2026-06-27T06:00:00.000Z",
+    "status": "InProgress"
+  }
+]

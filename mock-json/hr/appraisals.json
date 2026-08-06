@@ -1,0 +1,236 @@
+[
+  {
+    "appraisalId": "APR-EMP-001",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-001",
+    "employeeName": "Dr. Rajesh Mehta",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 3,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 3.5,
+    "finalBand": "Outstanding",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  },
+  {
+    "appraisalId": "APR-EMP-002",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-002",
+    "employeeName": "Dr. Priya Nair",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 5,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 4,
+    "finalBand": "Exceeds",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  },
+  {
+    "appraisalId": "APR-EMP-003",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-003",
+    "employeeName": "Nurse Sunita Desai",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 3,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 4.5,
+    "finalBand": "Meets",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  },
+  {
+    "appraisalId": "APR-EMP-004",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-004",
+    "employeeName": "Nurse Anita Verma",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 5,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 3.5,
+    "finalBand": "Meets",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  },
+  {
+    "appraisalId": "APR-EMP-005",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-005",
+    "employeeName": "Mr. Vikram Rao",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 3,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 4,
+    "finalBand": "Exceeds",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  },
+  {
+    "appraisalId": "APR-EMP-006",
+    "cycleId": "APC-2025",
+    "employeeId": "EMP-006",
+    "employeeName": "Ms. Pooja Agarwal",
+    "kras": [
+      {
+        "title": "Clinical / Job Quality",
+        "weight": 40,
+        "kpiScore": 5,
+        "selfRating": 4,
+        "managerRating": 4
+      },
+      {
+        "title": "Teamwork & Communication",
+        "weight": 25,
+        "kpiScore": 4,
+        "selfRating": 4,
+        "managerRating": 3
+      },
+      {
+        "title": "Compliance & Documentation",
+        "weight": 20,
+        "kpiScore": 4,
+        "selfRating": 5,
+        "managerRating": 4
+      },
+      {
+        "title": "Initiative & Learning",
+        "weight": 15,
+        "kpiScore": 3,
+        "selfRating": 3,
+        "managerRating": 4
+      }
+    ],
+    "peerRating": 4.5,
+    "finalBand": "Meets",
+    "managerComments": "Consistent performer with scope for leadership growth."
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "checklistId": "PREOP-001",
+    "caseId": "CASE-001",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": "Nurse Sunita Reddy",
+    "completedAt": "2026-06-24T11:54:00.795Z",
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-002",
+    "caseId": "CASE-002",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": "Nurse Sunita Reddy",
+    "completedAt": "2026-06-24T11:54:00.797Z",
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-003",
+    "caseId": "CASE-003",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": "Nurse Sunita Reddy",
+    "completedAt": "2026-06-24T11:54:00.800Z",
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-004",
+    "caseId": "CASE-004",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": null,
+    "completedAt": null,
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-005",
+    "caseId": "CASE-005",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": null,
+    "completedAt": null,
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-006",
+    "caseId": "CASE-006",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": null,
+    "completedAt": null,
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-007",
+    "caseId": "CASE-007",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": null,
+    "completedAt": null,
+    "blocked": false
+  },
+  {
+    "checklistId": "PREOP-008",
+    "caseId": "CASE-008",
+    "sections": [
+      {
+        "title": "Patient Identity & Consent",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Patient identity verified with 2 identifiers",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Consent form signed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Consent witnessed and dated",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Patient understands procedure",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-4",
+            "label": "Blood group and cross-match done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-5",
+            "label": "Allergy status verified and wristband attached",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Pre-Anaesthetic Clearance (PAC)",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "PAC done by anaesthetist",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "PAC clearance date recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "ASA Grade recorded",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Airway assessment documented",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "NPO & Medications",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "NPO since documented",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Anticoagulants held",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Insulin protocol followed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Morning medications reviewed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Site & Skin Prep",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Site marked",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Laterality confirmed",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Hair removal done",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-3",
+            "label": "Skin prep completed",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Investigations & Blood",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Imaging available",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Cross-match complete",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "Blood products reserved",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Equipment & Implants",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Special equipment ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Implant/prosthesis ready",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-2",
+            "label": "CSSD trays available",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      },
+      {
+        "title": "Nursing Sign-off",
+        "items": [
+          {
+            "id": "item-0",
+            "label": "Checklist completed by nurse",
+            "answer": null,
+            "remarks": ""
+          },
+          {
+            "id": "item-1",
+            "label": "Entry to OT authorized",
+            "answer": null,
+            "remarks": ""
+          }
+        ]
+      }
+    ],
+    "completedBy": null,
+    "completedAt": null,
+    "blocked": false
+  }
+]

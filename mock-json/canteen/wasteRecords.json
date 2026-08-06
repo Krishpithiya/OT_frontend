@@ -1,0 +1,26 @@
+[
+  {
+    "recordId": "WR-001",
+    "dietType": "Diabetic",
+    "ward": "General Ward A",
+    "acceptanceRate": 82,
+    "lowIntakeCount": 3,
+    "period": "2026-06-24"
+  },
+  {
+    "recordId": "WR-002",
+    "dietType": "Soft",
+    "ward": "ICU",
+    "acceptanceRate": 68,
+    "lowIntakeCount": 5,
+    "period": "2026-06-24"
+  },
+  {
+    "recordId": "WR-003",
+    "dietType": "Renal",
+    "ward": "General Ward B",
+    "acceptanceRate": 91,
+    "lowIntakeCount": 1,
+    "period": "2026-06-24"
+  }
+]

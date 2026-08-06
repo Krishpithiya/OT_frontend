@@ -1,0 +1,24 @@
+[
+  {
+    "scoreId": "APACHE-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "scoredAt": "2026-06-21T14:00:00.000Z",
+    "scoredBy": "Dr. Nair",
+    "temperature": 37,
+    "map": 72,
+    "hr": 88,
+    "respiratoryRate": 22,
+    "pao2": 68,
+    "arterialPh": 7.32,
+    "sodium": 138,
+    "potassium": 4.2,
+    "creatinine": 1.1,
+    "hematocrit": 32,
+    "wbc": 14,
+    "gcs": 10,
+    "agePoints": 4,
+    "chronicHealthPoints": 2,
+    "totalScore": 22
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "month": "2026-01",
+    "monthLabel": "Jan 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 3731994,
+    "totalCgst": 223920,
+    "totalSgst": 223920,
+    "totalIgst": 0,
+    "totalGst": 447840,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 799111,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 166616,
+        "gstRate": 12,
+        "cgst": 9997,
+        "sgst": 9997,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 843175,
+        "gstRate": 18,
+        "cgst": 75886,
+        "sgst": 75886,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 758826,
+        "gstRate": 12,
+        "cgst": 45530,
+        "sgst": 45530,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 755261,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      }
+    ]
+  },
+  {
+    "month": "2026-02",
+    "monthLabel": "Feb 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 1245226,
+    "totalCgst": 74714,
+    "totalSgst": 74714,
+    "totalIgst": 0,
+    "totalGst": 149428,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 727191,
+        "gstRate": 12,
+        "cgst": 43632,
+        "sgst": 43632,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 861456,
+        "gstRate": 5,
+        "cgst": 21537,
+        "sgst": 21537,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 232329,
+        "gstRate": 12,
+        "cgst": 13940,
+        "sgst": 13940,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 558664,
+        "gstRate": 5,
+        "cgst": 13967,
+        "sgst": 13967,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 371786,
+        "gstRate": 12,
+        "cgst": 22307,
+        "sgst": 22307,
+        "igst": 0
+      }
+    ]
+  },
+  {
+    "month": "2026-03",
+    "monthLabel": "Mar 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 3745488,
+    "totalCgst": 224729,
+    "totalSgst": 224729,
+    "totalIgst": 0,
+    "totalGst": 449458,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 784852,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 280805,
+        "gstRate": 12,
+        "cgst": 16849,
+        "sgst": 16849,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 340436,
+        "gstRate": 5,
+        "cgst": 8511,
+        "sgst": 8511,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 197174,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 198382,
+        "gstRate": 5,
+        "cgst": 4960,
+        "sgst": 4960,
+        "igst": 0
+      }
+    ]
+  },
+  {
+    "month": "2026-04",
+    "monthLabel": "Apr 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 2088719,
+    "totalCgst": 125323,
+    "totalSgst": 125323,
+    "totalIgst": 0,
+    "totalGst": 250646,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 490469,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 201715,
+        "gstRate": 5,
+        "cgst": 5043,
+        "sgst": 5043,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 758399,
+        "gstRate": 5,
+        "cgst": 18960,
+        "sgst": 18960,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 801850,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 326295,
+        "gstRate": 5,
+        "cgst": 8158,
+        "sgst": 8158,
+        "igst": 0
+      }
+    ]
+  },
+  {
+    "month": "2026-05",
+    "monthLabel": "May 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 2549345,
+    "totalCgst": 152961,
+    "totalSgst": 152961,
+    "totalIgst": 0,
+    "totalGst": 305922,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 246207,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 688371,
+        "gstRate": 5,
+        "cgst": 17210,
+        "sgst": 17210,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 427944,
+        "gstRate": 12,
+        "cgst": 25677,
+        "sgst": 25677,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 641897,
+        "gstRate": 5,
+        "cgst": 16048,
+        "sgst": 16048,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 773781,
+        "gstRate": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0
+      }
+    ]
+  },
+  {
+    "month": "2026-06",
+    "monthLabel": "Jun 2026",
+    "gstin": "24AABCM1234F1Z5",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "totalTaxableValue": 3784571,
+    "totalCgst": 227074,
+    "totalSgst": 227074,
+    "totalIgst": 0,
+    "totalGst": 454148,
+    "hsnBreakdown": [
+      {
+        "hsnSac": "3004",
+        "description": "Medicaments",
+        "taxableValue": 458003,
+        "gstRate": 5,
+        "cgst": 11450,
+        "sgst": 11450,
+        "igst": 0
+      },
+      {
+        "hsnSac": "9018",
+        "description": "Medical devices",
+        "taxableValue": 492228,
+        "gstRate": 12,
+        "cgst": 29534,
+        "sgst": 29534,
+        "igst": 0
+      },
+      {
+        "hsnSac": "999311",
+        "description": "Healthcare services",
+        "taxableValue": 794027,
+        "gstRate": 12,
+        "cgst": 47642,
+        "sgst": 47642,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3304",
+        "description": "Cosmetics",
+        "taxableValue": 627618,
+        "gstRate": 5,
+        "cgst": 15691,
+        "sgst": 15691,
+        "igst": 0
+      },
+      {
+        "hsnSac": "3822",
+        "description": "Diagnostic reagents",
+        "taxableValue": 354146,
+        "gstRate": 12,
+        "cgst": 21249,
+        "sgst": 21249,
+        "igst": 0
+      }
+    ]
+  }
+]

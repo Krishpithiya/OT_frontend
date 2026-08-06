@@ -1,0 +1,17 @@
+[
+  {
+    "taskId": "HK-2026-00001",
+    "bedId": "BED-0015",
+    "wardId": "W-GEN-M",
+    "wardName": "General Male",
+    "bedNumber": "GEN-B-15",
+    "admissionId": null,
+    "trigger": "Transfer",
+    "status": "Pending",
+    "assignedTo": null,
+    "createdAt": "2026-06-08T08:30:00.000Z",
+    "acceptedAt": null,
+    "completedAt": null,
+    "completedBy": null
+  }
+]

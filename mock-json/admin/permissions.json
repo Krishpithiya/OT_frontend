@@ -1,0 +1,1912 @@
+[
+  {
+    "permissionId": "PERM-001",
+    "moduleName": "Reception",
+    "featureName": "Dashboard",
+    "action": "View",
+    "permissionKey": "reception.dashboard.view",
+    "description": "View access for Dashboard in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-002",
+    "moduleName": "OPD",
+    "featureName": "Dashboard",
+    "action": "Create",
+    "permissionKey": "opd.dashboard.create",
+    "description": "Create access for Dashboard in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Hospital Administrator",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-003",
+    "moduleName": "IPD",
+    "featureName": "Dashboard",
+    "action": "Edit",
+    "permissionKey": "ipd.dashboard.edit",
+    "description": "Edit access for Dashboard in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-004",
+    "moduleName": "Lab",
+    "featureName": "Dashboard",
+    "action": "Delete",
+    "permissionKey": "lab.dashboard.delete",
+    "description": "Delete access for Dashboard in Lab",
+    "isCritical": true,
+    "defaultRoles": [
+      "System Admin",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-005",
+    "moduleName": "Radiology",
+    "featureName": "Dashboard",
+    "action": "Approve",
+    "permissionKey": "radiology.dashboard.approve",
+    "description": "Approve access for Dashboard in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Lab Incharge",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-006",
+    "moduleName": "Pharmacy",
+    "featureName": "Dashboard",
+    "action": "Export",
+    "permissionKey": "pharmacy.dashboard.export",
+    "description": "Export access for Dashboard in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-007",
+    "moduleName": "Billing",
+    "featureName": "Dashboard",
+    "action": "Print",
+    "permissionKey": "billing.dashboard.print",
+    "description": "Print access for Dashboard in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-008",
+    "moduleName": "Reports",
+    "featureName": "Dashboard",
+    "action": "Configure",
+    "permissionKey": "reports.dashboard.configure",
+    "description": "Configure access for Dashboard in Reports",
+    "isCritical": true,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-009",
+    "moduleName": "Sysadmin",
+    "featureName": "Dashboard",
+    "action": "Override",
+    "permissionKey": "sysadmin.dashboard.override",
+    "description": "Override access for Dashboard in Sysadmin",
+    "isCritical": true,
+    "defaultRoles": [
+      "Billing Manager",
+      "IT Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-010",
+    "moduleName": "Reception",
+    "featureName": "Patient Registry",
+    "action": "Audit",
+    "permissionKey": "reception.patient_registry.audit",
+    "description": "Audit access for Patient Registry in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Lab Incharge",
+      "HOD Clinical"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-011",
+    "moduleName": "OPD",
+    "featureName": "Patient Registry",
+    "action": "View",
+    "permissionKey": "opd.patient_registry.view",
+    "description": "View access for Patient Registry in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-012",
+    "moduleName": "IPD",
+    "featureName": "Patient Registry",
+    "action": "Create",
+    "permissionKey": "ipd.patient_registry.create",
+    "description": "Create access for Patient Registry in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-013",
+    "moduleName": "Lab",
+    "featureName": "Patient Registry",
+    "action": "Edit",
+    "permissionKey": "lab.patient_registry.edit",
+    "description": "Edit access for Patient Registry in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-014",
+    "moduleName": "Radiology",
+    "featureName": "Patient Registry",
+    "action": "Delete",
+    "permissionKey": "radiology.patient_registry.delete",
+    "description": "Delete access for Patient Registry in Radiology",
+    "isCritical": true,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Medical Director"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-015",
+    "moduleName": "Pharmacy",
+    "featureName": "Patient Registry",
+    "action": "Approve",
+    "permissionKey": "pharmacy.patient_registry.approve",
+    "description": "Approve access for Patient Registry in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-016",
+    "moduleName": "Billing",
+    "featureName": "Patient Registry",
+    "action": "Export",
+    "permissionKey": "billing.patient_registry.export",
+    "description": "Export access for Patient Registry in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Radiology Lead"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-017",
+    "moduleName": "Reports",
+    "featureName": "Patient Registry",
+    "action": "Print",
+    "permissionKey": "reports.patient_registry.print",
+    "description": "Print access for Patient Registry in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "System Admin"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-018",
+    "moduleName": "Sysadmin",
+    "featureName": "Patient Registry",
+    "action": "Configure",
+    "permissionKey": "sysadmin.patient_registry.configure",
+    "description": "Configure access for Patient Registry in Sysadmin",
+    "isCritical": true,
+    "defaultRoles": [
+      "Nursing Superintendent",
+      "System Admin"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-019",
+    "moduleName": "Reception",
+    "featureName": "Appointments",
+    "action": "Override",
+    "permissionKey": "reception.appointments.override",
+    "description": "Override access for Appointments in Reception",
+    "isCritical": true,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-020",
+    "moduleName": "OPD",
+    "featureName": "Appointments",
+    "action": "Audit",
+    "permissionKey": "opd.appointments.audit",
+    "description": "Audit access for Appointments in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-021",
+    "moduleName": "IPD",
+    "featureName": "Appointments",
+    "action": "View",
+    "permissionKey": "ipd.appointments.view",
+    "description": "View access for Appointments in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-022",
+    "moduleName": "Lab",
+    "featureName": "Appointments",
+    "action": "Create",
+    "permissionKey": "lab.appointments.create",
+    "description": "Create access for Appointments in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Radiology Lead"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-023",
+    "moduleName": "Radiology",
+    "featureName": "Appointments",
+    "action": "Edit",
+    "permissionKey": "radiology.appointments.edit",
+    "description": "Edit access for Appointments in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-024",
+    "moduleName": "Pharmacy",
+    "featureName": "Appointments",
+    "action": "Delete",
+    "permissionKey": "pharmacy.appointments.delete",
+    "description": "Delete access for Appointments in Pharmacy",
+    "isCritical": true,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Reception Supervisor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-025",
+    "moduleName": "Billing",
+    "featureName": "Appointments",
+    "action": "Approve",
+    "permissionKey": "billing.appointments.approve",
+    "description": "Approve access for Appointments in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-026",
+    "moduleName": "Reports",
+    "featureName": "Appointments",
+    "action": "Export",
+    "permissionKey": "reports.appointments.export",
+    "description": "Export access for Appointments in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "System Admin",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-027",
+    "moduleName": "Sysadmin",
+    "featureName": "Appointments",
+    "action": "Print",
+    "permissionKey": "sysadmin.appointments.print",
+    "description": "Print access for Appointments in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-028",
+    "moduleName": "Reception",
+    "featureName": "Queue",
+    "action": "Configure",
+    "permissionKey": "reception.queue.configure",
+    "description": "Configure access for Queue in Reception",
+    "isCritical": true,
+    "defaultRoles": [
+      "Lab Incharge",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-029",
+    "moduleName": "OPD",
+    "featureName": "Queue",
+    "action": "Override",
+    "permissionKey": "opd.queue.override",
+    "description": "Override access for Queue in OPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-030",
+    "moduleName": "IPD",
+    "featureName": "Queue",
+    "action": "Audit",
+    "permissionKey": "ipd.queue.audit",
+    "description": "Audit access for Queue in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-031",
+    "moduleName": "Lab",
+    "featureName": "Queue",
+    "action": "View",
+    "permissionKey": "lab.queue.view",
+    "description": "View access for Queue in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "IT Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-032",
+    "moduleName": "Radiology",
+    "featureName": "Queue",
+    "action": "Create",
+    "permissionKey": "radiology.queue.create",
+    "description": "Create access for Queue in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-033",
+    "moduleName": "Pharmacy",
+    "featureName": "Queue",
+    "action": "Edit",
+    "permissionKey": "pharmacy.queue.edit",
+    "description": "Edit access for Queue in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-034",
+    "moduleName": "Billing",
+    "featureName": "Queue",
+    "action": "Delete",
+    "permissionKey": "billing.queue.delete",
+    "description": "Delete access for Queue in Billing",
+    "isCritical": true,
+    "defaultRoles": [
+      "Support Desk",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-035",
+    "moduleName": "Reports",
+    "featureName": "Queue",
+    "action": "Approve",
+    "permissionKey": "reports.queue.approve",
+    "description": "Approve access for Queue in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-036",
+    "moduleName": "Sysadmin",
+    "featureName": "Queue",
+    "action": "Export",
+    "permissionKey": "sysadmin.queue.export",
+    "description": "Export access for Queue in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-037",
+    "moduleName": "Reception",
+    "featureName": "Consultation",
+    "action": "Print",
+    "permissionKey": "reception.consultation.print",
+    "description": "Print access for Consultation in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Hospital Administrator",
+      "IT Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-038",
+    "moduleName": "OPD",
+    "featureName": "Consultation",
+    "action": "Configure",
+    "permissionKey": "opd.consultation.configure",
+    "description": "Configure access for Consultation in OPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "IT Admin",
+      "Reception Supervisor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-039",
+    "moduleName": "IPD",
+    "featureName": "Consultation",
+    "action": "Override",
+    "permissionKey": "ipd.consultation.override",
+    "description": "Override access for Consultation in IPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-040",
+    "moduleName": "Lab",
+    "featureName": "Consultation",
+    "action": "Audit",
+    "permissionKey": "lab.consultation.audit",
+    "description": "Audit access for Consultation in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Hospital Administrator",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-041",
+    "moduleName": "Radiology",
+    "featureName": "Consultation",
+    "action": "View",
+    "permissionKey": "radiology.consultation.view",
+    "description": "View access for Consultation in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-042",
+    "moduleName": "Pharmacy",
+    "featureName": "Consultation",
+    "action": "Create",
+    "permissionKey": "pharmacy.consultation.create",
+    "description": "Create access for Consultation in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "Lab Incharge",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-043",
+    "moduleName": "Billing",
+    "featureName": "Consultation",
+    "action": "Edit",
+    "permissionKey": "billing.consultation.edit",
+    "description": "Edit access for Consultation in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-044",
+    "moduleName": "Reports",
+    "featureName": "Consultation",
+    "action": "Delete",
+    "permissionKey": "reports.consultation.delete",
+    "description": "Delete access for Consultation in Reports",
+    "isCritical": true,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-045",
+    "moduleName": "Sysadmin",
+    "featureName": "Consultation",
+    "action": "Approve",
+    "permissionKey": "sysadmin.consultation.approve",
+    "description": "Approve access for Consultation in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-046",
+    "moduleName": "Reception",
+    "featureName": "Prescription",
+    "action": "Export",
+    "permissionKey": "reception.prescription.export",
+    "description": "Export access for Prescription in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Billing Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-047",
+    "moduleName": "OPD",
+    "featureName": "Prescription",
+    "action": "Print",
+    "permissionKey": "opd.prescription.print",
+    "description": "Print access for Prescription in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-048",
+    "moduleName": "IPD",
+    "featureName": "Prescription",
+    "action": "Configure",
+    "permissionKey": "ipd.prescription.configure",
+    "description": "Configure access for Prescription in IPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "System Admin",
+      "Lab Incharge"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-049",
+    "moduleName": "Lab",
+    "featureName": "Prescription",
+    "action": "Override",
+    "permissionKey": "lab.prescription.override",
+    "description": "Override access for Prescription in Lab",
+    "isCritical": true,
+    "defaultRoles": [
+      "Nursing Superintendent",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-050",
+    "moduleName": "Radiology",
+    "featureName": "Prescription",
+    "action": "Audit",
+    "permissionKey": "radiology.prescription.audit",
+    "description": "Audit access for Prescription in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Lab Incharge",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-051",
+    "moduleName": "Pharmacy",
+    "featureName": "Prescription",
+    "action": "View",
+    "permissionKey": "pharmacy.prescription.view",
+    "description": "View access for Prescription in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-052",
+    "moduleName": "Billing",
+    "featureName": "Prescription",
+    "action": "Create",
+    "permissionKey": "billing.prescription.create",
+    "description": "Create access for Prescription in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-053",
+    "moduleName": "Reports",
+    "featureName": "Prescription",
+    "action": "Edit",
+    "permissionKey": "reports.prescription.edit",
+    "description": "Edit access for Prescription in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-054",
+    "moduleName": "Sysadmin",
+    "featureName": "Prescription",
+    "action": "Delete",
+    "permissionKey": "sysadmin.prescription.delete",
+    "description": "Delete access for Prescription in Sysadmin",
+    "isCritical": true,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-055",
+    "moduleName": "Reception",
+    "featureName": "Admission",
+    "action": "Approve",
+    "permissionKey": "reception.admission.approve",
+    "description": "Approve access for Admission in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-056",
+    "moduleName": "OPD",
+    "featureName": "Admission",
+    "action": "Export",
+    "permissionKey": "opd.admission.export",
+    "description": "Export access for Admission in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-057",
+    "moduleName": "IPD",
+    "featureName": "Admission",
+    "action": "Print",
+    "permissionKey": "ipd.admission.print",
+    "description": "Print access for Admission in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-058",
+    "moduleName": "Lab",
+    "featureName": "Admission",
+    "action": "Configure",
+    "permissionKey": "lab.admission.configure",
+    "description": "Configure access for Admission in Lab",
+    "isCritical": true,
+    "defaultRoles": [
+      "IT Admin",
+      "Lab Incharge"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-059",
+    "moduleName": "Radiology",
+    "featureName": "Admission",
+    "action": "Override",
+    "permissionKey": "radiology.admission.override",
+    "description": "Override access for Admission in Radiology",
+    "isCritical": true,
+    "defaultRoles": [
+      "Super Admin",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-060",
+    "moduleName": "Pharmacy",
+    "featureName": "Admission",
+    "action": "Audit",
+    "permissionKey": "pharmacy.admission.audit",
+    "description": "Audit access for Admission in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Billing Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-061",
+    "moduleName": "Billing",
+    "featureName": "Admission",
+    "action": "View",
+    "permissionKey": "billing.admission.view",
+    "description": "View access for Admission in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-062",
+    "moduleName": "Reports",
+    "featureName": "Admission",
+    "action": "Create",
+    "permissionKey": "reports.admission.create",
+    "description": "Create access for Admission in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "Support Desk",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-063",
+    "moduleName": "Sysadmin",
+    "featureName": "Admission",
+    "action": "Edit",
+    "permissionKey": "sysadmin.admission.edit",
+    "description": "Edit access for Admission in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-064",
+    "moduleName": "Reception",
+    "featureName": "Bed Management",
+    "action": "Delete",
+    "permissionKey": "reception.bed_management.delete",
+    "description": "Delete access for Bed Management in Reception",
+    "isCritical": true,
+    "defaultRoles": [
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-065",
+    "moduleName": "OPD",
+    "featureName": "Bed Management",
+    "action": "Approve",
+    "permissionKey": "opd.bed_management.approve",
+    "description": "Approve access for Bed Management in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-066",
+    "moduleName": "IPD",
+    "featureName": "Bed Management",
+    "action": "Export",
+    "permissionKey": "ipd.bed_management.export",
+    "description": "Export access for Bed Management in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-067",
+    "moduleName": "Lab",
+    "featureName": "Bed Management",
+    "action": "Print",
+    "permissionKey": "lab.bed_management.print",
+    "description": "Print access for Bed Management in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-068",
+    "moduleName": "Radiology",
+    "featureName": "Bed Management",
+    "action": "Configure",
+    "permissionKey": "radiology.bed_management.configure",
+    "description": "Configure access for Bed Management in Radiology",
+    "isCritical": true,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Billing Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-069",
+    "moduleName": "Pharmacy",
+    "featureName": "Bed Management",
+    "action": "Override",
+    "permissionKey": "pharmacy.bed_management.override",
+    "description": "Override access for Bed Management in Pharmacy",
+    "isCritical": true,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-070",
+    "moduleName": "Billing",
+    "featureName": "Bed Management",
+    "action": "Audit",
+    "permissionKey": "billing.bed_management.audit",
+    "description": "Audit access for Bed Management in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "System Admin",
+      "Billing Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-071",
+    "moduleName": "Reports",
+    "featureName": "Bed Management",
+    "action": "View",
+    "permissionKey": "reports.bed_management.view",
+    "description": "View access for Bed Management in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-072",
+    "moduleName": "Sysadmin",
+    "featureName": "Bed Management",
+    "action": "Create",
+    "permissionKey": "sysadmin.bed_management.create",
+    "description": "Create access for Bed Management in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-073",
+    "moduleName": "Reception",
+    "featureName": "Orders",
+    "action": "Edit",
+    "permissionKey": "reception.orders.edit",
+    "description": "Edit access for Orders in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Support Desk",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-074",
+    "moduleName": "OPD",
+    "featureName": "Orders",
+    "action": "Delete",
+    "permissionKey": "opd.orders.delete",
+    "description": "Delete access for Orders in OPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "Super Admin",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-075",
+    "moduleName": "IPD",
+    "featureName": "Orders",
+    "action": "Approve",
+    "permissionKey": "ipd.orders.approve",
+    "description": "Approve access for Orders in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Support Desk",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-076",
+    "moduleName": "Lab",
+    "featureName": "Orders",
+    "action": "Export",
+    "permissionKey": "lab.orders.export",
+    "description": "Export access for Orders in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-077",
+    "moduleName": "Radiology",
+    "featureName": "Orders",
+    "action": "Print",
+    "permissionKey": "radiology.orders.print",
+    "description": "Print access for Orders in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-078",
+    "moduleName": "Pharmacy",
+    "featureName": "Orders",
+    "action": "Configure",
+    "permissionKey": "pharmacy.orders.configure",
+    "description": "Configure access for Orders in Pharmacy",
+    "isCritical": true,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-079",
+    "moduleName": "Billing",
+    "featureName": "Orders",
+    "action": "Override",
+    "permissionKey": "billing.orders.override",
+    "description": "Override access for Orders in Billing",
+    "isCritical": true,
+    "defaultRoles": [
+      "Super Admin",
+      "Radiology Lead"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-080",
+    "moduleName": "Reports",
+    "featureName": "Orders",
+    "action": "Audit",
+    "permissionKey": "reports.orders.audit",
+    "description": "Audit access for Orders in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "Support Desk",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-081",
+    "moduleName": "Sysadmin",
+    "featureName": "Orders",
+    "action": "View",
+    "permissionKey": "sysadmin.orders.view",
+    "description": "View access for Orders in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-082",
+    "moduleName": "Reception",
+    "featureName": "Results",
+    "action": "Create",
+    "permissionKey": "reception.results.create",
+    "description": "Create access for Results in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Hospital Administrator",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-083",
+    "moduleName": "OPD",
+    "featureName": "Results",
+    "action": "Edit",
+    "permissionKey": "opd.results.edit",
+    "description": "Edit access for Results in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "System Admin",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-084",
+    "moduleName": "IPD",
+    "featureName": "Results",
+    "action": "Delete",
+    "permissionKey": "ipd.results.delete",
+    "description": "Delete access for Results in IPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Billing Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-085",
+    "moduleName": "Lab",
+    "featureName": "Results",
+    "action": "Approve",
+    "permissionKey": "lab.results.approve",
+    "description": "Approve access for Results in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Security Officer"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-086",
+    "moduleName": "Radiology",
+    "featureName": "Results",
+    "action": "Export",
+    "permissionKey": "radiology.results.export",
+    "description": "Export access for Results in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-087",
+    "moduleName": "Pharmacy",
+    "featureName": "Results",
+    "action": "Print",
+    "permissionKey": "pharmacy.results.print",
+    "description": "Print access for Results in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "IT Admin",
+      "Medical Director"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-088",
+    "moduleName": "Billing",
+    "featureName": "Results",
+    "action": "Configure",
+    "permissionKey": "billing.results.configure",
+    "description": "Configure access for Results in Billing",
+    "isCritical": true,
+    "defaultRoles": [
+      "Billing Manager",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-089",
+    "moduleName": "Reports",
+    "featureName": "Results",
+    "action": "Override",
+    "permissionKey": "reports.results.override",
+    "description": "Override access for Results in Reports",
+    "isCritical": true,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-090",
+    "moduleName": "Sysadmin",
+    "featureName": "Results",
+    "action": "Audit",
+    "permissionKey": "sysadmin.results.audit",
+    "description": "Audit access for Results in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-091",
+    "moduleName": "Reception",
+    "featureName": "Billing",
+    "action": "View",
+    "permissionKey": "reception.billing.view",
+    "description": "View access for Billing in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-092",
+    "moduleName": "OPD",
+    "featureName": "Billing",
+    "action": "Create",
+    "permissionKey": "opd.billing.create",
+    "description": "Create access for Billing in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Security Officer",
+      "Lab Incharge"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-093",
+    "moduleName": "IPD",
+    "featureName": "Billing",
+    "action": "Edit",
+    "permissionKey": "ipd.billing.edit",
+    "description": "Edit access for Billing in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Security Officer",
+      "Billing Manager"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-094",
+    "moduleName": "Lab",
+    "featureName": "Billing",
+    "action": "Delete",
+    "permissionKey": "lab.billing.delete",
+    "description": "Delete access for Billing in Lab",
+    "isCritical": true,
+    "defaultRoles": [
+      "Medical Director",
+      "HOD Clinical"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-095",
+    "moduleName": "Radiology",
+    "featureName": "Billing",
+    "action": "Approve",
+    "permissionKey": "radiology.billing.approve",
+    "description": "Approve access for Billing in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Medical Director",
+      "Reception Supervisor"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-096",
+    "moduleName": "Pharmacy",
+    "featureName": "Billing",
+    "action": "Export",
+    "permissionKey": "pharmacy.billing.export",
+    "description": "Export access for Billing in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "Security Officer",
+      "System Admin"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-097",
+    "moduleName": "Billing",
+    "featureName": "Billing",
+    "action": "Print",
+    "permissionKey": "billing.billing.print",
+    "description": "Print access for Billing in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Super Admin"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-098",
+    "moduleName": "Reports",
+    "featureName": "Billing",
+    "action": "Configure",
+    "permissionKey": "reports.billing.configure",
+    "description": "Configure access for Billing in Reports",
+    "isCritical": true,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "HOD Clinical"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-099",
+    "moduleName": "Sysadmin",
+    "featureName": "Billing",
+    "action": "Override",
+    "permissionKey": "sysadmin.billing.override",
+    "description": "Override access for Billing in Sysadmin",
+    "isCritical": true,
+    "defaultRoles": [
+      "Nursing Superintendent",
+      "Security Officer"
+    ],
+    "sensitiveData": true,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-100",
+    "moduleName": "Reception",
+    "featureName": "Payments",
+    "action": "Audit",
+    "permissionKey": "reception.payments.audit",
+    "description": "Audit access for Payments in Reception",
+    "isCritical": false,
+    "defaultRoles": [
+      "Super Admin",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-101",
+    "moduleName": "OPD",
+    "featureName": "Payments",
+    "action": "View",
+    "permissionKey": "opd.payments.view",
+    "description": "View access for Payments in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Consultant Doctor",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-102",
+    "moduleName": "IPD",
+    "featureName": "Payments",
+    "action": "Create",
+    "permissionKey": "ipd.payments.create",
+    "description": "Create access for Payments in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-103",
+    "moduleName": "Lab",
+    "featureName": "Payments",
+    "action": "Edit",
+    "permissionKey": "lab.payments.edit",
+    "description": "Edit access for Payments in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "Hospital Administrator"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-104",
+    "moduleName": "Radiology",
+    "featureName": "Payments",
+    "action": "Delete",
+    "permissionKey": "radiology.payments.delete",
+    "description": "Delete access for Payments in Radiology",
+    "isCritical": true,
+    "defaultRoles": [
+      "Nursing Superintendent",
+      "Reception Supervisor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-105",
+    "moduleName": "Pharmacy",
+    "featureName": "Payments",
+    "action": "Approve",
+    "permissionKey": "pharmacy.payments.approve",
+    "description": "Approve access for Payments in Pharmacy",
+    "isCritical": false,
+    "defaultRoles": [
+      "System Admin",
+      "Consultant Doctor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-106",
+    "moduleName": "Billing",
+    "featureName": "Payments",
+    "action": "Export",
+    "permissionKey": "billing.payments.export",
+    "description": "Export access for Payments in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Super Admin",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-107",
+    "moduleName": "Reports",
+    "featureName": "Payments",
+    "action": "Print",
+    "permissionKey": "reports.payments.print",
+    "description": "Print access for Payments in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "Super Admin",
+      "Radiology Lead"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-108",
+    "moduleName": "Sysadmin",
+    "featureName": "Payments",
+    "action": "Configure",
+    "permissionKey": "sysadmin.payments.configure",
+    "description": "Configure access for Payments in Sysadmin",
+    "isCritical": true,
+    "defaultRoles": [
+      "IT Admin",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-109",
+    "moduleName": "Reception",
+    "featureName": "Reports",
+    "action": "Override",
+    "permissionKey": "reception.reports.override",
+    "description": "Override access for Reports in Reception",
+    "isCritical": true,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-110",
+    "moduleName": "OPD",
+    "featureName": "Reports",
+    "action": "Audit",
+    "permissionKey": "opd.reports.audit",
+    "description": "Audit access for Reports in OPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-111",
+    "moduleName": "IPD",
+    "featureName": "Reports",
+    "action": "View",
+    "permissionKey": "ipd.reports.view",
+    "description": "View access for Reports in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-112",
+    "moduleName": "Lab",
+    "featureName": "Reports",
+    "action": "Create",
+    "permissionKey": "lab.reports.create",
+    "description": "Create access for Reports in Lab",
+    "isCritical": false,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-113",
+    "moduleName": "Radiology",
+    "featureName": "Reports",
+    "action": "Edit",
+    "permissionKey": "radiology.reports.edit",
+    "description": "Edit access for Reports in Radiology",
+    "isCritical": false,
+    "defaultRoles": [
+      "Security Officer",
+      "Super Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-114",
+    "moduleName": "Pharmacy",
+    "featureName": "Reports",
+    "action": "Delete",
+    "permissionKey": "pharmacy.reports.delete",
+    "description": "Delete access for Reports in Pharmacy",
+    "isCritical": true,
+    "defaultRoles": [
+      "Reception Supervisor",
+      "Pharmacy Manager"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-115",
+    "moduleName": "Billing",
+    "featureName": "Reports",
+    "action": "Approve",
+    "permissionKey": "billing.reports.approve",
+    "description": "Approve access for Reports in Billing",
+    "isCritical": false,
+    "defaultRoles": [
+      "Radiology Lead",
+      "System Admin"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-116",
+    "moduleName": "Reports",
+    "featureName": "Reports",
+    "action": "Export",
+    "permissionKey": "reports.reports.export",
+    "description": "Export access for Reports in Reports",
+    "isCritical": false,
+    "defaultRoles": [
+      "HOD Clinical",
+      "Reception Supervisor"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-117",
+    "moduleName": "Sysadmin",
+    "featureName": "Reports",
+    "action": "Print",
+    "permissionKey": "sysadmin.reports.print",
+    "description": "Print access for Reports in Sysadmin",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "HOD Clinical"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-118",
+    "moduleName": "Reception",
+    "featureName": "User Management",
+    "action": "Configure",
+    "permissionKey": "reception.user_management.configure",
+    "description": "Configure access for User Management in Reception",
+    "isCritical": true,
+    "defaultRoles": [
+      "Pharmacy Manager",
+      "Lab Incharge"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-119",
+    "moduleName": "OPD",
+    "featureName": "User Management",
+    "action": "Override",
+    "permissionKey": "opd.user_management.override",
+    "description": "Override access for User Management in OPD",
+    "isCritical": true,
+    "defaultRoles": [
+      "Billing Manager",
+      "Nursing Superintendent"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": true,
+    "notes": ""
+  },
+  {
+    "permissionId": "PERM-120",
+    "moduleName": "IPD",
+    "featureName": "User Management",
+    "action": "Audit",
+    "permissionKey": "ipd.user_management.audit",
+    "description": "Audit access for User Management in IPD",
+    "isCritical": false,
+    "defaultRoles": [
+      "Billing Manager",
+      "Support Desk"
+    ],
+    "sensitiveData": false,
+    "requiresApproval": false,
+    "notes": ""
+  }
+]

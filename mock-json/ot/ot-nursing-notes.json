@@ -1,0 +1,98 @@
+[
+  {
+    "noteId": "NOTE-001",
+    "caseId": "CASE-001",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Sunita Reddy",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-002",
+    "caseId": "CASE-001",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Anita Verma",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  },
+  {
+    "noteId": "NOTE-003",
+    "caseId": "CASE-002",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Lakshmi Pillai",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-004",
+    "caseId": "CASE-002",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Geeta Shah",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  },
+  {
+    "noteId": "NOTE-005",
+    "caseId": "CASE-003",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Manju Thomas",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-006",
+    "caseId": "CASE-003",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Radha Iyer",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  },
+  {
+    "noteId": "NOTE-007",
+    "caseId": "CASE-004",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Sunita Reddy",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-008",
+    "caseId": "CASE-004",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Anita Verma",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  },
+  {
+    "noteId": "NOTE-009",
+    "caseId": "CASE-005",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Lakshmi Pillai",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-010",
+    "caseId": "CASE-005",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Geeta Shah",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  },
+  {
+    "noteId": "NOTE-011",
+    "caseId": "CASE-006",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Manju Thomas",
+    "note": "Patient positioned supine, pressure points padded",
+    "noteType": "Positioning"
+  },
+  {
+    "noteId": "NOTE-012",
+    "caseId": "CASE-006",
+    "timestamp": "2026-06-24T11:54:00.815Z",
+    "author": "Nurse Radha Iyer",
+    "note": "Initial count correct: sponges 10, needles 4, instruments 45",
+    "noteType": "Count"
+  }
+]

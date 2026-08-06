@@ -1,0 +1,10 @@
+[
+  {
+    "cancellationId": "CAN-001",
+    "caseId": "CASE-011",
+    "reason": "Patient unfit — chest infection",
+    "cancelledBy": "Dr. Surgeon",
+    "cancelledAt": "2026-06-23T07:00:00.000Z",
+    "stageAtCancellation": "Pre-op"
+  }
+]

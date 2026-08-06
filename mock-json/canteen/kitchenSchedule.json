@@ -1,0 +1,29 @@
+[
+  {
+    "scheduleId": "KS-001",
+    "shift": "Morning",
+    "meal": "Breakfast",
+    "ward": "General Ward A",
+    "mealCount": 28,
+    "recipe": "Idli-Sambar (Diabetic variant)",
+    "prepMinutes": 90
+  },
+  {
+    "scheduleId": "KS-002",
+    "shift": "Morning",
+    "meal": "Lunch",
+    "ward": "ICU",
+    "mealCount": 12,
+    "recipe": "Soft diet khichdi",
+    "prepMinutes": 60
+  },
+  {
+    "scheduleId": "KS-003",
+    "shift": "Evening",
+    "meal": "Dinner",
+    "ward": "General Ward B",
+    "mealCount": 32,
+    "recipe": "Roti-Dal-Veg (Renal low K)",
+    "prepMinutes": 75
+  }
+]

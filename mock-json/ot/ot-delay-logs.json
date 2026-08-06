@@ -1,0 +1,29 @@
+[
+  {
+    "delayId": "DLY-001",
+    "caseId": "CASE-008",
+    "reason": "Anaesthesia delay",
+    "category": "Clinical",
+    "loggedBy": "OT Coordinator",
+    "loggedAt": "2026-06-27T08:00:00.000Z",
+    "durationMins": 45
+  },
+  {
+    "delayId": "DLY-002",
+    "caseId": "CASE-002",
+    "reason": "Implant not ready in store",
+    "category": "Materials",
+    "loggedBy": "Implant Coordinator",
+    "loggedAt": "2026-06-27T07:50:00.000Z",
+    "durationMins": 20
+  },
+  {
+    "delayId": "DLY-003",
+    "caseId": "CASE-003",
+    "reason": "First case equipment check",
+    "category": "Operational",
+    "loggedBy": "OT Coordinator",
+    "loggedAt": "2026-06-27T08:30:00.000Z",
+    "durationMins": 15
+  }
+]

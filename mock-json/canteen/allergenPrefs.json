@@ -1,0 +1,26 @@
+[
+  {
+    "prefId": "AP-001",
+    "uhid": "UHID-10042",
+    "patientName": "Ramesh Kumar",
+    "allergens": ["Peanuts", "Shellfish"],
+    "halal": false,
+    "jain": false,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "notes": "Prefers vegetarian lunch",
+    "updatedAt": "2026-06-24T10:15:00"
+  },
+  {
+    "prefId": "AP-002",
+    "uhid": "UHID-10120",
+    "patientName": "Anil Mehta",
+    "allergens": [],
+    "halal": true,
+    "jain": false,
+    "glutenFree": false,
+    "lactoseFree": false,
+    "notes": "Halal meat only",
+    "updatedAt": "2026-06-23T14:00:00"
+  }
+]

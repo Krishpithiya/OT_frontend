@@ -1,0 +1,38 @@
+[
+  {
+    "batchId": "STB-011",
+    "steriliserId": "AUTO-01",
+    "method": "Steam",
+    "temperatureC": 134,
+    "pressureKpa": 210,
+    "durationMin": 18,
+    "trayIds": ["TR-003"],
+    "status": "Running",
+    "startedAt": "2026-06-24T11:00:00",
+    "completedAt": null
+  },
+  {
+    "batchId": "STB-010",
+    "steriliserId": "AUTO-01",
+    "method": "Steam",
+    "temperatureC": 134,
+    "pressureKpa": 210,
+    "durationMin": 18,
+    "trayIds": ["TR-002"],
+    "status": "Completed",
+    "startedAt": "2026-06-18T12:00:00",
+    "completedAt": "2026-06-18T12:20:00"
+  },
+  {
+    "batchId": "STB-009",
+    "steriliserId": "AUTO-02",
+    "method": "Steam",
+    "temperatureC": 134,
+    "pressureKpa": 205,
+    "durationMin": 18,
+    "trayIds": ["TR-004"],
+    "status": "Failed",
+    "startedAt": "2026-06-23T15:00:00",
+    "completedAt": "2026-06-23T15:22:00"
+  }
+]

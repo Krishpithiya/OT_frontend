@@ -1,0 +1,42 @@
+[
+  {
+    "kmcId": "KMC-001",
+    "icuEncounterId": "ENC-012",
+    "uhid": "UH-2025-00012",
+    "sessionDate": "2026-06-08",
+    "durationMins": 60,
+    "performedBy": "Nurse Reddy",
+    "motherName": "Mother",
+    "notes": "KMC session completed"
+  },
+  {
+    "kmcId": "KMC-002",
+    "icuEncounterId": "ENC-013",
+    "uhid": "UH-2025-00013",
+    "sessionDate": "2026-06-08",
+    "durationMins": 75,
+    "performedBy": "Nurse Desai",
+    "motherName": "Mother",
+    "notes": "KMC session completed"
+  },
+  {
+    "kmcId": "KMC-003",
+    "icuEncounterId": "ENC-014",
+    "uhid": "UH-2025-00014",
+    "sessionDate": "2026-06-08",
+    "durationMins": 90,
+    "performedBy": "Nurse Joshi",
+    "motherName": "Mother",
+    "notes": "KMC session completed"
+  },
+  {
+    "kmcId": "KMC-004",
+    "icuEncounterId": "ENC-015",
+    "uhid": "UH-2025-00015",
+    "sessionDate": "2026-06-08",
+    "durationMins": 105,
+    "performedBy": "Nurse Rao",
+    "motherName": "Mother",
+    "notes": "KMC session completed"
+  }
+]

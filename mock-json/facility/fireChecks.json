@@ -1,0 +1,46 @@
+[
+  {
+    "checkId": "FIRE-001",
+    "month": "2026-06",
+    "inspectedBy": "Safety Officer",
+    "items": [
+      {
+        "zone": "Ground Floor",
+        "item": "Fire extinguishers",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "zone": "Ground Floor",
+        "item": "Sprinkler heads",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "zone": "Ground Floor",
+        "item": "Exit lights",
+        "result": "Fail",
+        "notes": "ER exit sign dim"
+      },
+      {
+        "zone": "ICU Floor",
+        "item": "Fire extinguishers",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "zone": "ICU Floor",
+        "item": "Sprinkler heads",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "zone": "ICU Floor",
+        "item": "Exit lights",
+        "result": "Pass",
+        "notes": ""
+      }
+    ],
+    "compliancePercent": 83
+  }
+]

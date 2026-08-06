@@ -1,0 +1,762 @@
+[
+  {
+    "preAuthId": "PREAUTH-2026-00001",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "admissionId": "ADM-2026-00001",
+    "tpaName": "Star Health",
+    "insurerName": "Star Health",
+    "policyNumber": "POL-10000",
+    "policyHolderName": "Rajesh Kumar",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 73671,
+    "requestedAmount": 73671,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-08T10:21:21.180Z",
+    "submittedBy": "Kavita Mehta",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Draft",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-08T10:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Vikram Singh"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "admissionId": "ADM-2026-00002",
+    "tpaName": "Medi Assist",
+    "insurerName": "Medi Assist",
+    "policyNumber": "POL-10001",
+    "policyHolderName": "Priya Sharma",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 51471,
+    "requestedAmount": 51471,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-08T05:21:21.180Z",
+    "submittedBy": "Vikram Singh",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Submitted",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-08T03:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Vikram Singh"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00003",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "admissionId": "ADM-2026-00003",
+    "tpaName": "Paramount TPA",
+    "insurerName": "Paramount TPA",
+    "policyNumber": "POL-10002",
+    "policyHolderName": "Amit Patel",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 204961,
+    "requestedAmount": 204961,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-08T00:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Under Review",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-07T21:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Vikram Singh"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00004",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "admissionId": "ADM-2026-00004",
+    "tpaName": "Raksha TPA",
+    "insurerName": "Raksha TPA",
+    "policyNumber": "POL-10003",
+    "policyHolderName": "Sunita Reddy",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 274993,
+    "requestedAmount": 274993,
+    "approvedAmount": 233744,
+    "submittedAt": "2026-06-07T19:21:21.180Z",
+    "submittedBy": "Rahul Joshi",
+    "approvedAt": "2026-06-08T05:21:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-13",
+    "preAuthNumber": "PA-319451",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-07T14:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Kavita Mehta"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00005",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "admissionId": "ADM-2026-00005",
+    "tpaName": "Heritage Health",
+    "insurerName": "Heritage Health",
+    "policyNumber": "POL-10004",
+    "policyHolderName": "Vikram Singh",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 256752,
+    "requestedAmount": 256752,
+    "approvedAmount": 218239,
+    "submittedAt": "2026-06-07T14:21:21.180Z",
+    "submittedBy": "Rahul Joshi",
+    "approvedAt": "2026-06-08T03:41:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Partially Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-14",
+    "preAuthNumber": "PA-801420",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-07T07:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Kavita Mehta"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00006",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "admissionId": "ADM-2026-00006",
+    "tpaName": "Family Health Plan",
+    "insurerName": "Family Health Plan",
+    "policyNumber": "POL-10005",
+    "policyHolderName": "Anita Desai",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 111190,
+    "requestedAmount": 111190,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-07T09:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Rejected",
+    "enhancementReason": null,
+    "rejectionReason": "Policy exclusion",
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-07T01:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00007",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "admissionId": "ADM-2026-00007",
+    "tpaName": "Raksha TPA",
+    "insurerName": "Medi Assist",
+    "policyNumber": "POL-10006",
+    "policyHolderName": "Suresh Iyer",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 254981,
+    "requestedAmount": 254981,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-07T04:21:21.180Z",
+    "submittedBy": "Rahul Joshi",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Enhancement Requested",
+    "enhancementReason": "Additional ICU days required",
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-06T18:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Rahul Joshi"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00008",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "admissionId": "ADM-2026-00008",
+    "tpaName": "Star Health",
+    "insurerName": "Heritage Health",
+    "policyNumber": "POL-10007",
+    "policyHolderName": "Kavita Nair",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 86909,
+    "requestedAmount": 86909,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-06T23:21:21.180Z",
+    "submittedBy": "Amit Desai",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Draft",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-06T11:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Amit Desai"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00009",
+    "uhid": "UH-2024-00009",
+    "patientName": "Rahul Mehta",
+    "admissionId": "ADM-2026-00009",
+    "tpaName": "Star Health",
+    "insurerName": "Star Health",
+    "policyNumber": "POL-10008",
+    "policyHolderName": "Rahul Mehta",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 191719,
+    "requestedAmount": 191719,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-06T18:21:21.180Z",
+    "submittedBy": "Kavita Mehta",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Submitted",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-06T05:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00010",
+    "uhid": "UH-2024-00010",
+    "patientName": "Deepa Joshi",
+    "admissionId": "ADM-2026-00010",
+    "tpaName": "Medi Assist",
+    "insurerName": "Medi Assist",
+    "policyNumber": "POL-10009",
+    "policyHolderName": "Deepa Joshi",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 134992,
+    "requestedAmount": 134992,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-06T13:21:21.180Z",
+    "submittedBy": "Priya Sharma",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Under Review",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-05T22:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00011",
+    "uhid": "UH-2024-00011",
+    "patientName": "Arun Menon",
+    "admissionId": "ADM-2026-00011",
+    "tpaName": "Paramount TPA",
+    "insurerName": "Paramount TPA",
+    "policyNumber": "POL-10010",
+    "policyHolderName": "Arun Menon",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 218426,
+    "requestedAmount": 218426,
+    "approvedAmount": 185662,
+    "submittedAt": "2026-06-06T08:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": "2026-06-07T17:41:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-28",
+    "preAuthNumber": "PA-600556",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-05T15:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Vikram Singh"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00012",
+    "uhid": "UH-2024-00012",
+    "patientName": "Meera Krishnan",
+    "admissionId": "ADM-2026-00012",
+    "tpaName": "Raksha TPA",
+    "insurerName": "Raksha TPA",
+    "policyNumber": "POL-10011",
+    "policyHolderName": "Meera Krishnan",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 126697,
+    "requestedAmount": 126697,
+    "approvedAmount": 107692,
+    "submittedAt": "2026-06-06T03:21:21.180Z",
+    "submittedBy": "Priya Sharma",
+    "approvedAt": "2026-06-07T16:01:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Partially Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-17",
+    "preAuthNumber": "PA-707663",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-05T09:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Kavita Mehta"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00013",
+    "uhid": "UH-2024-00013",
+    "patientName": "Sanjay Gupta",
+    "admissionId": "ADM-2026-00013",
+    "tpaName": "Heritage Health",
+    "insurerName": "Heritage Health",
+    "policyNumber": "POL-10012",
+    "policyHolderName": "Sanjay Gupta",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 194353,
+    "requestedAmount": 194353,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-05T22:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Rejected",
+    "enhancementReason": null,
+    "rejectionReason": "Policy exclusion",
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-05T02:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Priya Sharma"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00014",
+    "uhid": "UH-2024-00014",
+    "patientName": "Pooja Agarwal",
+    "admissionId": "ADM-2026-00014",
+    "tpaName": "Family Health Plan",
+    "insurerName": "Family Health Plan",
+    "policyNumber": "POL-10013",
+    "policyHolderName": "Pooja Agarwal",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 173324,
+    "requestedAmount": 173324,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-05T17:21:21.180Z",
+    "submittedBy": "Vikram Singh",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Enhancement Requested",
+    "enhancementReason": "Additional ICU days required",
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-04T19:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Vikram Singh"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00015",
+    "uhid": "UH-2024-00015",
+    "patientName": "Kiran Rao",
+    "admissionId": "ADM-2026-00015",
+    "tpaName": "Family Health Plan",
+    "insurerName": "Paramount TPA",
+    "policyNumber": "POL-10014",
+    "policyHolderName": "Kiran Rao",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 203997,
+    "requestedAmount": 203997,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-05T12:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Draft",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-04T13:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00016",
+    "uhid": "UH-2025-00016",
+    "patientName": "Lakshmi Pillai",
+    "admissionId": "ADM-2026-00016",
+    "tpaName": "Medi Assist",
+    "insurerName": "United India",
+    "policyNumber": "POL-10015",
+    "policyHolderName": "Lakshmi Pillai",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 285130,
+    "requestedAmount": 285130,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-05T07:21:21.180Z",
+    "submittedBy": "Kavita Mehta",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Submitted",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-04T06:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00017",
+    "uhid": "UH-2025-00017",
+    "patientName": "Harish Choudhary",
+    "admissionId": "ADM-2026-00017",
+    "tpaName": "Star Health",
+    "insurerName": "Star Health",
+    "policyNumber": "POL-10016",
+    "policyHolderName": "Harish Choudhary",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 145376,
+    "requestedAmount": 145376,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-05T02:21:21.180Z",
+    "submittedBy": "Kavita Mehta",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Under Review",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-03T23:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Priya Sharma"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00018",
+    "uhid": "UH-2025-00018",
+    "patientName": "Nisha Verma",
+    "admissionId": "ADM-2026-00018",
+    "tpaName": "Medi Assist",
+    "insurerName": "Medi Assist",
+    "policyNumber": "POL-10017",
+    "policyHolderName": "Nisha Verma",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 116758,
+    "requestedAmount": 116758,
+    "approvedAmount": 99244,
+    "submittedAt": "2026-06-04T21:21:21.180Z",
+    "submittedBy": "Rahul Joshi",
+    "approvedAt": "2026-06-07T06:01:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-29",
+    "preAuthNumber": "PA-430753",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-03T17:01:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Kavita Mehta"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00019",
+    "uhid": "UH-2025-00019",
+    "patientName": "Gopal Das",
+    "admissionId": "ADM-2026-00019",
+    "tpaName": "Paramount TPA",
+    "insurerName": "Paramount TPA",
+    "policyNumber": "POL-10018",
+    "policyHolderName": "Gopal Das",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 225283,
+    "requestedAmount": 225283,
+    "approvedAmount": 191491,
+    "submittedAt": "2026-06-04T16:21:21.180Z",
+    "submittedBy": "Rahul Joshi",
+    "approvedAt": "2026-06-07T04:21:21.180Z",
+    "approvedBy": "TPA Desk",
+    "status": "Partially Approved",
+    "enhancementReason": null,
+    "rejectionReason": null,
+    "validUpto": "2026-06-29",
+    "preAuthNumber": "PA-713530",
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-03T10:21:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Sneha Patel"
+      }
+    ]
+  },
+  {
+    "preAuthId": "PREAUTH-2026-00020",
+    "uhid": "UH-2025-00020",
+    "patientName": "Rekha Banerjee",
+    "admissionId": "ADM-2026-00020",
+    "tpaName": "Raksha TPA",
+    "insurerName": "Raksha TPA",
+    "policyNumber": "POL-10019",
+    "policyHolderName": "Rekha Banerjee",
+    "diagnosisCode": "I10",
+    "diagnosisDescription": "Essential hypertension",
+    "plannedProcedure": "Surgical intervention",
+    "estimatedCost": 129648,
+    "requestedAmount": 129648,
+    "approvedAmount": null,
+    "submittedAt": "2026-06-04T11:21:21.180Z",
+    "submittedBy": "Sneha Patel",
+    "approvedAt": null,
+    "approvedBy": null,
+    "status": "Rejected",
+    "enhancementReason": null,
+    "rejectionReason": "Policy exclusion",
+    "validUpto": null,
+    "preAuthNumber": null,
+    "notes": "",
+    "attachments": [
+      "clinical_note.pdf",
+      "policy_copy.pdf"
+    ],
+    "correspondenceLog": [
+      {
+        "date": "2026-06-03T03:41:21.180Z",
+        "action": "Submitted to TPA",
+        "notes": "Initial submission",
+        "by": "Amit Desai"
+      }
+    ]
+  }
+]

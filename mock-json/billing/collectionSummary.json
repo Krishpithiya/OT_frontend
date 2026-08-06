@@ -1,0 +1,2042 @@
+[
+  {
+    "date": "2026-05-10",
+    "totalCollected": 647214,
+    "byCash": 161804,
+    "byCard": 129443,
+    "byUpi": 194164,
+    "byErupi": 32361,
+    "byNeft": 64721,
+    "byCheque": 32361,
+    "byTpa": 19416,
+    "byCorporate": 12944,
+    "byAdvance": 26238,
+    "billsGenerated": 74,
+    "billsPaid": 65,
+    "billsOutstanding": 5,
+    "refundsProcessed": 1,
+    "advancesCollected": 19,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 64390
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 72666
+      },
+      {
+        "department": "Cardiology",
+        "amount": 27988
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 49897
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 22688
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 23693
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 24566
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 16237
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 25866
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 78165
+      }
+    ],
+    "byShift": {
+      "morning": 258886,
+      "afternoon": 226525,
+      "night": 161804
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-11",
+    "totalCollected": 588830,
+    "byCash": 147208,
+    "byCard": 117766,
+    "byUpi": 176649,
+    "byErupi": 29442,
+    "byNeft": 58883,
+    "byCheque": 29442,
+    "byTpa": 17665,
+    "byCorporate": 11777,
+    "byAdvance": 14665,
+    "billsGenerated": 49,
+    "billsPaid": 67,
+    "billsOutstanding": 9,
+    "refundsProcessed": 3,
+    "advancesCollected": 17,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 30963
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 80605
+      },
+      {
+        "department": "Cardiology",
+        "amount": 61557
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 92626
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 46615
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 69226
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 52123
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 17946
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 44126
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 55733
+      }
+    ],
+    "byShift": {
+      "morning": 235532,
+      "afternoon": 206091,
+      "night": 147208
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-12",
+    "totalCollected": 648076,
+    "byCash": 162019,
+    "byCard": 129615,
+    "byUpi": 194423,
+    "byErupi": 32404,
+    "byNeft": 64808,
+    "byCheque": 32404,
+    "byTpa": 19442,
+    "byCorporate": 12962,
+    "byAdvance": 34921,
+    "billsGenerated": 64,
+    "billsPaid": 58,
+    "billsOutstanding": 17,
+    "refundsProcessed": 1,
+    "advancesCollected": 19,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 81695
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 77380
+      },
+      {
+        "department": "Cardiology",
+        "amount": 90482
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 91014
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 50337
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 23353
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 52867
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 33920
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 17297
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 41045
+      }
+    ],
+    "byShift": {
+      "morning": 259230,
+      "afternoon": 226827,
+      "night": 162019
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-13",
+    "totalCollected": 299191,
+    "byCash": 74798,
+    "byCard": 59838,
+    "byUpi": 89757,
+    "byErupi": 14960,
+    "byNeft": 29919,
+    "byCheque": 14960,
+    "byTpa": 8976,
+    "byCorporate": 5984,
+    "byAdvance": 49812,
+    "billsGenerated": 50,
+    "billsPaid": 22,
+    "billsOutstanding": 23,
+    "refundsProcessed": 5,
+    "advancesCollected": 7,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 71469
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 81467
+      },
+      {
+        "department": "Cardiology",
+        "amount": 86298
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 60172
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 92056
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 73832
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 17365
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 26211
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 53073
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 55971
+      }
+    ],
+    "byShift": {
+      "morning": 119676,
+      "afternoon": 104717,
+      "night": 74798
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-14",
+    "totalCollected": 213600,
+    "byCash": 53400,
+    "byCard": 42720,
+    "byUpi": 64080,
+    "byErupi": 10680,
+    "byNeft": 21360,
+    "byCheque": 10680,
+    "byTpa": 6408,
+    "byCorporate": 4272,
+    "byAdvance": 31272,
+    "billsGenerated": 48,
+    "billsPaid": 31,
+    "billsOutstanding": 23,
+    "refundsProcessed": 5,
+    "advancesCollected": 8,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 26388
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 48096
+      },
+      {
+        "department": "Cardiology",
+        "amount": 30819
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 66064
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 69025
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 20273
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 28276
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 16559
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 31783
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 36547
+      }
+    ],
+    "byShift": {
+      "morning": 85440,
+      "afternoon": 74760,
+      "night": 53400
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-15",
+    "totalCollected": 495728,
+    "byCash": 123932,
+    "byCard": 99146,
+    "byUpi": 148718,
+    "byErupi": 24786,
+    "byNeft": 49573,
+    "byCheque": 24786,
+    "byTpa": 14872,
+    "byCorporate": 9915,
+    "byAdvance": 21318,
+    "billsGenerated": 29,
+    "billsPaid": 43,
+    "billsOutstanding": 14,
+    "refundsProcessed": 0,
+    "advancesCollected": 11,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 68565
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 50033
+      },
+      {
+        "department": "Cardiology",
+        "amount": 31155
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 41862
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 70114
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 43795
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 44415
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 52851
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 30144
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 58311
+      }
+    ],
+    "byShift": {
+      "morning": 198291,
+      "afternoon": 173505,
+      "night": 123932
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-16",
+    "totalCollected": 460019,
+    "byCash": 115005,
+    "byCard": 92004,
+    "byUpi": 138006,
+    "byErupi": 23001,
+    "byNeft": 46002,
+    "byCheque": 23001,
+    "byTpa": 13801,
+    "byCorporate": 9200,
+    "byAdvance": 41743,
+    "billsGenerated": 56,
+    "billsPaid": 63,
+    "billsOutstanding": 30,
+    "refundsProcessed": 4,
+    "advancesCollected": 10,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 88549
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 83049
+      },
+      {
+        "department": "Cardiology",
+        "amount": 31107
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 62651
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 22008
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 52882
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 59778
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 54007
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 41240
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 39630
+      }
+    ],
+    "byShift": {
+      "morning": 184008,
+      "afternoon": 161007,
+      "night": 115005
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-17",
+    "totalCollected": 676821,
+    "byCash": 169205,
+    "byCard": 135364,
+    "byUpi": 203046,
+    "byErupi": 33841,
+    "byNeft": 67682,
+    "byCheque": 33841,
+    "byTpa": 20305,
+    "byCorporate": 13536,
+    "byAdvance": 35119,
+    "billsGenerated": 48,
+    "billsPaid": 44,
+    "billsOutstanding": 28,
+    "refundsProcessed": 5,
+    "advancesCollected": 7,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 31276
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 39476
+      },
+      {
+        "department": "Cardiology",
+        "amount": 94730
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 89949
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 68273
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 32787
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 29723
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 73014
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 17578
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 18311
+      }
+    ],
+    "byShift": {
+      "morning": 270728,
+      "afternoon": 236887,
+      "night": 169205
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-18",
+    "totalCollected": 759943,
+    "byCash": 189986,
+    "byCard": 151989,
+    "byUpi": 227983,
+    "byErupi": 37997,
+    "byNeft": 75994,
+    "byCheque": 37997,
+    "byTpa": 22798,
+    "byCorporate": 15199,
+    "byAdvance": 30680,
+    "billsGenerated": 55,
+    "billsPaid": 58,
+    "billsOutstanding": 16,
+    "refundsProcessed": 2,
+    "advancesCollected": 19,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 67149
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 47223
+      },
+      {
+        "department": "Cardiology",
+        "amount": 90311
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 42427
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 85535
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 22389
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 64787
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 72356
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 61128
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 61583
+      }
+    ],
+    "byShift": {
+      "morning": 303977,
+      "afternoon": 265980,
+      "night": 189986
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-19",
+    "totalCollected": 672490,
+    "byCash": 168123,
+    "byCard": 134498,
+    "byUpi": 201747,
+    "byErupi": 33625,
+    "byNeft": 67249,
+    "byCheque": 33625,
+    "byTpa": 20175,
+    "byCorporate": 13450,
+    "byAdvance": 31157,
+    "billsGenerated": 21,
+    "billsPaid": 22,
+    "billsOutstanding": 25,
+    "refundsProcessed": 2,
+    "advancesCollected": 7,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 97724
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 76907
+      },
+      {
+        "department": "Cardiology",
+        "amount": 65129
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 97802
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 25103
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 72331
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 59517
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 72412
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 58529
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 46335
+      }
+    ],
+    "byShift": {
+      "morning": 268996,
+      "afternoon": 235371,
+      "night": 168123
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-20",
+    "totalCollected": 357623,
+    "byCash": 89406,
+    "byCard": 71525,
+    "byUpi": 107287,
+    "byErupi": 17881,
+    "byNeft": 35762,
+    "byCheque": 17881,
+    "byTpa": 10729,
+    "byCorporate": 7152,
+    "byAdvance": 10038,
+    "billsGenerated": 70,
+    "billsPaid": 31,
+    "billsOutstanding": 18,
+    "refundsProcessed": 2,
+    "advancesCollected": 17,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 71652
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 47742
+      },
+      {
+        "department": "Cardiology",
+        "amount": 87101
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 25833
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 84661
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 65446
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 49155
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 74489
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 41758
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 42938
+      }
+    ],
+    "byShift": {
+      "morning": 143049,
+      "afternoon": 125168,
+      "night": 89406
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-21",
+    "totalCollected": 424721,
+    "byCash": 106180,
+    "byCard": 84944,
+    "byUpi": 127416,
+    "byErupi": 21236,
+    "byNeft": 42472,
+    "byCheque": 21236,
+    "byTpa": 12742,
+    "byCorporate": 8494,
+    "byAdvance": 18140,
+    "billsGenerated": 59,
+    "billsPaid": 56,
+    "billsOutstanding": 16,
+    "refundsProcessed": 4,
+    "advancesCollected": 20,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 70516
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 24553
+      },
+      {
+        "department": "Cardiology",
+        "amount": 46092
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 33980
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 86397
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 57621
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 64315
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 25177
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 28856
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 40630
+      }
+    ],
+    "byShift": {
+      "morning": 169888,
+      "afternoon": 148652,
+      "night": 106180
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-22",
+    "totalCollected": 300627,
+    "byCash": 75157,
+    "byCard": 60125,
+    "byUpi": 90188,
+    "byErupi": 15031,
+    "byNeft": 30063,
+    "byCheque": 15031,
+    "byTpa": 9019,
+    "byCorporate": 6013,
+    "byAdvance": 46050,
+    "billsGenerated": 31,
+    "billsPaid": 50,
+    "billsOutstanding": 14,
+    "refundsProcessed": 0,
+    "advancesCollected": 15,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 82396
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 63685
+      },
+      {
+        "department": "Cardiology",
+        "amount": 52183
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 65692
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 88046
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 43552
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 62248
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 42072
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 50955
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 53205
+      }
+    ],
+    "byShift": {
+      "morning": 120251,
+      "afternoon": 105219,
+      "night": 75157
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-23",
+    "totalCollected": 663099,
+    "byCash": 165775,
+    "byCard": 132620,
+    "byUpi": 198930,
+    "byErupi": 33155,
+    "byNeft": 66310,
+    "byCheque": 33155,
+    "byTpa": 19893,
+    "byCorporate": 13262,
+    "byAdvance": 25038,
+    "billsGenerated": 25,
+    "billsPaid": 35,
+    "billsOutstanding": 14,
+    "refundsProcessed": 1,
+    "advancesCollected": 19,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 26941
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 42203
+      },
+      {
+        "department": "Cardiology",
+        "amount": 78567
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 22912
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 89922
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 41528
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 69202
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 63160
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 37230
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 27815
+      }
+    ],
+    "byShift": {
+      "morning": 265240,
+      "afternoon": 232085,
+      "night": 165775
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-24",
+    "totalCollected": 685197,
+    "byCash": 171299,
+    "byCard": 137039,
+    "byUpi": 205559,
+    "byErupi": 34260,
+    "byNeft": 68520,
+    "byCheque": 34260,
+    "byTpa": 20556,
+    "byCorporate": 13704,
+    "byAdvance": 46417,
+    "billsGenerated": 75,
+    "billsPaid": 16,
+    "billsOutstanding": 6,
+    "refundsProcessed": 1,
+    "advancesCollected": 17,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 34668
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 72511
+      },
+      {
+        "department": "Cardiology",
+        "amount": 42833
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 77253
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 47561
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 79530
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 76935
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 59092
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 36262
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 78199
+      }
+    ],
+    "byShift": {
+      "morning": 274079,
+      "afternoon": 239819,
+      "night": 171299
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-25",
+    "totalCollected": 333631,
+    "byCash": 83408,
+    "byCard": 66726,
+    "byUpi": 100089,
+    "byErupi": 16682,
+    "byNeft": 33363,
+    "byCheque": 16682,
+    "byTpa": 10009,
+    "byCorporate": 6673,
+    "byAdvance": 43080,
+    "billsGenerated": 64,
+    "billsPaid": 62,
+    "billsOutstanding": 23,
+    "refundsProcessed": 0,
+    "advancesCollected": 15,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 97852
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 63862
+      },
+      {
+        "department": "Cardiology",
+        "amount": 82459
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 20939
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 42953
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 38962
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 53127
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 64480
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 75521
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 58872
+      }
+    ],
+    "byShift": {
+      "morning": 133452,
+      "afternoon": 116771,
+      "night": 83408
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-26",
+    "totalCollected": 701959,
+    "byCash": 175490,
+    "byCard": 140392,
+    "byUpi": 210588,
+    "byErupi": 35098,
+    "byNeft": 70196,
+    "byCheque": 35098,
+    "byTpa": 21059,
+    "byCorporate": 14039,
+    "byAdvance": 46234,
+    "billsGenerated": 42,
+    "billsPaid": 46,
+    "billsOutstanding": 16,
+    "refundsProcessed": 3,
+    "advancesCollected": 10,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 84838
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 65629
+      },
+      {
+        "department": "Cardiology",
+        "amount": 24783
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 40947
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 69960
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 51251
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 50125
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 41771
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 61152
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 37330
+      }
+    ],
+    "byShift": {
+      "morning": 280784,
+      "afternoon": 245686,
+      "night": 175490
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-27",
+    "totalCollected": 558051,
+    "byCash": 139513,
+    "byCard": 111610,
+    "byUpi": 167415,
+    "byErupi": 27903,
+    "byNeft": 55805,
+    "byCheque": 27903,
+    "byTpa": 16742,
+    "byCorporate": 11161,
+    "byAdvance": 31666,
+    "billsGenerated": 59,
+    "billsPaid": 39,
+    "billsOutstanding": 24,
+    "refundsProcessed": 0,
+    "advancesCollected": 12,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 70282
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 28986
+      },
+      {
+        "department": "Cardiology",
+        "amount": 54030
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 95064
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 69797
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 48261
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 18755
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 78742
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 68844
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 73622
+      }
+    ],
+    "byShift": {
+      "morning": 223220,
+      "afternoon": 195318,
+      "night": 139513
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-28",
+    "totalCollected": 426804,
+    "byCash": 106701,
+    "byCard": 85361,
+    "byUpi": 128041,
+    "byErupi": 21340,
+    "byNeft": 42680,
+    "byCheque": 21340,
+    "byTpa": 12804,
+    "byCorporate": 8536,
+    "byAdvance": 15784,
+    "billsGenerated": 50,
+    "billsPaid": 61,
+    "billsOutstanding": 14,
+    "refundsProcessed": 5,
+    "advancesCollected": 7,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 38598
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 88206
+      },
+      {
+        "department": "Cardiology",
+        "amount": 50352
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 60707
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 86719
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 57877
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 65860
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 69153
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 66108
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 45847
+      }
+    ],
+    "byShift": {
+      "morning": 170722,
+      "afternoon": 149381,
+      "night": 106701
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-29",
+    "totalCollected": 252058,
+    "byCash": 63015,
+    "byCard": 50412,
+    "byUpi": 75617,
+    "byErupi": 12603,
+    "byNeft": 25206,
+    "byCheque": 12603,
+    "byTpa": 7562,
+    "byCorporate": 5041,
+    "byAdvance": 33019,
+    "billsGenerated": 76,
+    "billsPaid": 69,
+    "billsOutstanding": 6,
+    "refundsProcessed": 1,
+    "advancesCollected": 14,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 31965
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 59504
+      },
+      {
+        "department": "Cardiology",
+        "amount": 71639
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 75828
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 44892
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 28925
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 78014
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 18648
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 79285
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 37644
+      }
+    ],
+    "byShift": {
+      "morning": 100823,
+      "afternoon": 88220,
+      "night": 63015
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-30",
+    "totalCollected": 610988,
+    "byCash": 152747,
+    "byCard": 122198,
+    "byUpi": 183296,
+    "byErupi": 30549,
+    "byNeft": 61099,
+    "byCheque": 30549,
+    "byTpa": 18330,
+    "byCorporate": 12220,
+    "byAdvance": 20672,
+    "billsGenerated": 56,
+    "billsPaid": 45,
+    "billsOutstanding": 8,
+    "refundsProcessed": 5,
+    "advancesCollected": 10,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 24251
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 35479
+      },
+      {
+        "department": "Cardiology",
+        "amount": 27733
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 45744
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 76198
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 24984
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 63941
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 27338
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 58269
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 38081
+      }
+    ],
+    "byShift": {
+      "morning": 244395,
+      "afternoon": 213846,
+      "night": 152747
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-05-31",
+    "totalCollected": 304917,
+    "byCash": 76229,
+    "byCard": 60983,
+    "byUpi": 91475,
+    "byErupi": 15246,
+    "byNeft": 30492,
+    "byCheque": 15246,
+    "byTpa": 9148,
+    "byCorporate": 6098,
+    "byAdvance": 10191,
+    "billsGenerated": 34,
+    "billsPaid": 25,
+    "billsOutstanding": 22,
+    "refundsProcessed": 2,
+    "advancesCollected": 8,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 51797
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 64246
+      },
+      {
+        "department": "Cardiology",
+        "amount": 32203
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 68804
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 34198
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 31720
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 17103
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 55766
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 60327
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 37284
+      }
+    ],
+    "byShift": {
+      "morning": 121967,
+      "afternoon": 106721,
+      "night": 76229
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-01",
+    "totalCollected": 301978,
+    "byCash": 75495,
+    "byCard": 60396,
+    "byUpi": 90593,
+    "byErupi": 15099,
+    "byNeft": 30198,
+    "byCheque": 15099,
+    "byTpa": 9059,
+    "byCorporate": 6040,
+    "byAdvance": 26248,
+    "billsGenerated": 26,
+    "billsPaid": 45,
+    "billsOutstanding": 25,
+    "refundsProcessed": 1,
+    "advancesCollected": 6,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 64831
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 94112
+      },
+      {
+        "department": "Cardiology",
+        "amount": 75326
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 40420
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 29075
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 43844
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 22730
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 65938
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 35389
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 79513
+      }
+    ],
+    "byShift": {
+      "morning": 120791,
+      "afternoon": 105692,
+      "night": 75495
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-02",
+    "totalCollected": 777479,
+    "byCash": 194370,
+    "byCard": 155496,
+    "byUpi": 233244,
+    "byErupi": 38874,
+    "byNeft": 77748,
+    "byCheque": 38874,
+    "byTpa": 23324,
+    "byCorporate": 15550,
+    "byAdvance": 42779,
+    "billsGenerated": 29,
+    "billsPaid": 32,
+    "billsOutstanding": 24,
+    "refundsProcessed": 0,
+    "advancesCollected": 15,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 25975
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 34405
+      },
+      {
+        "department": "Cardiology",
+        "amount": 80826
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 95675
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 71419
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 38096
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 64598
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 56740
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 48057
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 58357
+      }
+    ],
+    "byShift": {
+      "morning": 310992,
+      "afternoon": 272118,
+      "night": 194370
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-03",
+    "totalCollected": 524435,
+    "byCash": 131109,
+    "byCard": 104887,
+    "byUpi": 157331,
+    "byErupi": 26222,
+    "byNeft": 52444,
+    "byCheque": 26222,
+    "byTpa": 15733,
+    "byCorporate": 10489,
+    "byAdvance": 20224,
+    "billsGenerated": 71,
+    "billsPaid": 38,
+    "billsOutstanding": 13,
+    "refundsProcessed": 3,
+    "advancesCollected": 16,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 75733
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 83573
+      },
+      {
+        "department": "Cardiology",
+        "amount": 20682
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 26764
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 52900
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 65031
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 42497
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 38828
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 64377
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 71504
+      }
+    ],
+    "byShift": {
+      "morning": 209774,
+      "afternoon": 183552,
+      "night": 131109
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-04",
+    "totalCollected": 740816,
+    "byCash": 185204,
+    "byCard": 148163,
+    "byUpi": 222245,
+    "byErupi": 37041,
+    "byNeft": 74082,
+    "byCheque": 37041,
+    "byTpa": 22224,
+    "byCorporate": 14816,
+    "byAdvance": 35157,
+    "billsGenerated": 29,
+    "billsPaid": 24,
+    "billsOutstanding": 15,
+    "refundsProcessed": 4,
+    "advancesCollected": 10,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 67486
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 29802
+      },
+      {
+        "department": "Cardiology",
+        "amount": 44442
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 22319
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 31596
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 53914
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 33310
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 51080
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 64090
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 76690
+      }
+    ],
+    "byShift": {
+      "morning": 296326,
+      "afternoon": 259286,
+      "night": 185204
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-05",
+    "totalCollected": 703103,
+    "byCash": 175776,
+    "byCard": 140621,
+    "byUpi": 210931,
+    "byErupi": 35155,
+    "byNeft": 70310,
+    "byCheque": 35155,
+    "byTpa": 21093,
+    "byCorporate": 14062,
+    "byAdvance": 47841,
+    "billsGenerated": 26,
+    "billsPaid": 32,
+    "billsOutstanding": 7,
+    "refundsProcessed": 3,
+    "advancesCollected": 8,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 55439
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 78535
+      },
+      {
+        "department": "Cardiology",
+        "amount": 46971
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 53460
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 92055
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 68959
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 68867
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 15175
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 42560
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 32594
+      }
+    ],
+    "byShift": {
+      "morning": 281241,
+      "afternoon": 246086,
+      "night": 175776
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-06",
+    "totalCollected": 766971,
+    "byCash": 191743,
+    "byCard": 153394,
+    "byUpi": 230091,
+    "byErupi": 38349,
+    "byNeft": 76697,
+    "byCheque": 38349,
+    "byTpa": 23009,
+    "byCorporate": 15339,
+    "byAdvance": 30651,
+    "billsGenerated": 47,
+    "billsPaid": 56,
+    "billsOutstanding": 27,
+    "refundsProcessed": 4,
+    "advancesCollected": 13,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 27477
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 46099
+      },
+      {
+        "department": "Cardiology",
+        "amount": 55452
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 98703
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 28503
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 34791
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 65718
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 64048
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 77890
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 48016
+      }
+    ],
+    "byShift": {
+      "morning": 306788,
+      "afternoon": 268440,
+      "night": 191743
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-07",
+    "totalCollected": 380689,
+    "byCash": 95172,
+    "byCard": 76138,
+    "byUpi": 114207,
+    "byErupi": 19034,
+    "byNeft": 38069,
+    "byCheque": 19034,
+    "byTpa": 11421,
+    "byCorporate": 7614,
+    "byAdvance": 23785,
+    "billsGenerated": 54,
+    "billsPaid": 49,
+    "billsOutstanding": 28,
+    "refundsProcessed": 4,
+    "advancesCollected": 11,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 59482
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 95846
+      },
+      {
+        "department": "Cardiology",
+        "amount": 84384
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 68038
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 96723
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 66460
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 71226
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 42312
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 52005
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 21763
+      }
+    ],
+    "byShift": {
+      "morning": 152276,
+      "afternoon": 133241,
+      "night": 95172
+    },
+    "notes": ""
+  },
+  {
+    "date": "2026-06-08",
+    "totalCollected": 378302,
+    "byCash": 94576,
+    "byCard": 75660,
+    "byUpi": 113491,
+    "byErupi": 18915,
+    "byNeft": 37830,
+    "byCheque": 18915,
+    "byTpa": 11349,
+    "byCorporate": 7566,
+    "byAdvance": 36929,
+    "billsGenerated": 77,
+    "billsPaid": 56,
+    "billsOutstanding": 8,
+    "refundsProcessed": 1,
+    "advancesCollected": 10,
+    "byDepartment": [
+      {
+        "department": "General Medicine",
+        "amount": 31964
+      },
+      {
+        "department": "Orthopaedics",
+        "amount": 97060
+      },
+      {
+        "department": "Cardiology",
+        "amount": 42483
+      },
+      {
+        "department": "Obstetrics",
+        "amount": 86484
+      },
+      {
+        "department": "Paediatrics",
+        "amount": 54738
+      }
+    ],
+    "byDoctor": [
+      {
+        "doctorName": "Dr. Agarwal",
+        "amount": 41654
+      },
+      {
+        "doctorName": "Dr. Banerjee",
+        "amount": 45771
+      },
+      {
+        "doctorName": "Dr. Chopra",
+        "amount": 73179
+      },
+      {
+        "doctorName": "Dr. Desai",
+        "amount": 52264
+      },
+      {
+        "doctorName": "Dr. Fernandes",
+        "amount": 32232
+      }
+    ],
+    "byShift": {
+      "morning": 151321,
+      "afternoon": 132406,
+      "night": 94576
+    },
+    "notes": ""
+  }
+]

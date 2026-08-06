@@ -1,0 +1,122 @@
+[
+  {
+    "trayId": "TRAY-001",
+    "trayName": "General Surgery Major Set",
+    "barcode": "CSSD-GS-001",
+    "sterility": "Sterile",
+    "expiryDate": "2026-09-15",
+    "location": "CSSD Store A",
+    "contents": [
+      "Scalpel",
+      "Forceps",
+      "Retractors",
+      "Needle holders"
+    ],
+    "assignedCaseId": "CASE-001",
+    "cssdCycleId": "CYCLE-2026-0140"
+  },
+  {
+    "trayId": "TRAY-002",
+    "trayName": "Orthopaedic TKR Set",
+    "barcode": "CSSD-ORT-002",
+    "sterility": "Sterile",
+    "expiryDate": "2026-08-20",
+    "location": "CSSD Store B",
+    "contents": [
+      "Bone saw",
+      "Osteotomes",
+      "Trial implants"
+    ],
+    "assignedCaseId": null,
+    "cssdCycleId": "CYCLE-2026-0141"
+  },
+  {
+    "trayId": "TRAY-003",
+    "trayName": "Laparoscopic Chole Set",
+    "barcode": "CSSD-LAP-003",
+    "sterility": "Issued",
+    "expiryDate": "2026-07-30",
+    "location": "OT-1",
+    "contents": [
+      "Trocars",
+      "Graspers",
+      "Clip applier"
+    ],
+    "assignedCaseId": "CASE-001",
+    "cssdCycleId": "CYCLE-2026-0142"
+  },
+  {
+    "trayId": "TRAY-004",
+    "trayName": "Neurosurgery Craniotomy",
+    "barcode": "CSSD-NEU-004",
+    "sterility": "Sterile",
+    "expiryDate": "2026-06-01",
+    "location": "CSSD Store A",
+    "contents": [
+      "Craniotome",
+      "Rongeurs",
+      "Dural hooks"
+    ],
+    "assignedCaseId": null,
+    "cssdCycleId": "CYCLE-2026-0143"
+  },
+  {
+    "trayId": "TRAY-005",
+    "trayName": "Obstetric LSCS Set",
+    "barcode": "CSSD-OBS-005",
+    "sterility": "Processing",
+    "expiryDate": "2026-10-01",
+    "location": "CSSD Sterilizer",
+    "contents": [
+      "Uterine forceps",
+      "Needle holders",
+      "Scissors"
+    ],
+    "assignedCaseId": null,
+    "cssdCycleId": "CYCLE-2026-0144"
+  },
+  {
+    "trayId": "TRAY-006",
+    "trayName": "Urology TURP Set",
+    "barcode": "CSSD-URO-006",
+    "sterility": "Expired",
+    "expiryDate": "2026-05-01",
+    "location": "CSSD Quarantine",
+    "contents": [
+      "Resectoscope",
+      "Ellik evacuator"
+    ],
+    "assignedCaseId": null,
+    "cssdCycleId": "CYCLE-2026-0145"
+  },
+  {
+    "trayId": "TRAY-007",
+    "trayName": "Cardiac CABG Set",
+    "barcode": "CSSD-CT-007",
+    "sterility": "Sterile",
+    "expiryDate": "2026-11-15",
+    "location": "CSSD Store C",
+    "contents": [
+      "Sternal saw",
+      "Cannulae",
+      "Vascular clamps"
+    ],
+    "assignedCaseId": "CASE-003",
+    "cssdCycleId": "CYCLE-2026-0146"
+  },
+  {
+    "trayId": "TRAY-008",
+    "trayName": "Emergency Laparotomy",
+    "barcode": "CSSD-EM-008",
+    "sterility": "Sterile",
+    "expiryDate": "2026-08-05",
+    "location": "Emergency OT",
+    "contents": [
+      "Bowel clamps",
+      "Retractors",
+      "Suction"
+    ],
+    "assignedCaseId": null,
+    "cssdCycleId": "CYCLE-2026-0147"
+  }
+]

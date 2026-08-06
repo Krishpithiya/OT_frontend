@@ -1,0 +1,18 @@
+[
+  {
+    "promptId": "RP-001",
+    "patientName": "Rajesh Kumar",
+    "uhid": "UHID-10042",
+    "npsScore": 9,
+    "platform": "Google",
+    "promptedAt": "2026-06-24T09:15:00"
+  },
+  {
+    "promptId": "RP-002",
+    "patientName": "Kavita Rao",
+    "uhid": "UHID-10055",
+    "npsScore": 10,
+    "platform": "Practo",
+    "promptedAt": "2026-06-20T16:00:00"
+  }
+]

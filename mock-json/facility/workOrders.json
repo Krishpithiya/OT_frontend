@@ -1,0 +1,77 @@
+[
+  {
+    "woId": "WO-001",
+    "source": "Breakdown",
+    "sourceRef": "BR-001",
+    "assetId": "AST-0007",
+    "assetName": "Central AC Plant",
+    "assignee": "Facility Engineer",
+    "status": "In Progress",
+    "description": "Compressor failure",
+    "partsUsed": [
+      "Compressor belt",
+      "Refrigerant R22"
+    ],
+    "progressNotes": "Parts ordered",
+    "createdOn": "2026-06-24",
+    "closedOn": null
+  },
+  {
+    "woId": "WO-002",
+    "source": "PPM",
+    "sourceRef": "PPM-005",
+    "assetId": "AST-0005",
+    "assetName": "Defibrillator ER",
+    "assignee": "Biomedical Engineer",
+    "status": "Open",
+    "description": "Quarterly PPM",
+    "partsUsed": [],
+    "progressNotes": "",
+    "createdOn": "2026-06-25",
+    "closedOn": null
+  },
+  {
+    "woId": "WO-003",
+    "source": "PPM",
+    "sourceRef": "PPM-003",
+    "assetId": "AST-0003",
+    "assetName": "Ventilator ICU-01",
+    "assignee": "Biomedical Engineer",
+    "status": "Closed",
+    "description": "Annual service",
+    "partsUsed": [
+      "Filter kit"
+    ],
+    "progressNotes": "Completed",
+    "createdOn": "2026-06-11",
+    "closedOn": "2026-06-15"
+  },
+  {
+    "woId": "WO-004",
+    "source": "Breakdown",
+    "sourceRef": "BR-002",
+    "assetId": "AST-0012",
+    "assetName": "Elevator Block B",
+    "assignee": "Facility Engineer",
+    "status": "On Hold",
+    "description": "Door sensor fault",
+    "partsUsed": [],
+    "progressNotes": "Awaiting OEM part",
+    "createdOn": "2026-06-26",
+    "closedOn": null
+  },
+  {
+    "woId": "WO-005",
+    "source": "Breakdown",
+    "sourceRef": "BR-003",
+    "assetId": "AST-0002",
+    "assetName": "CT Scanner 128-slice",
+    "assignee": null,
+    "status": "Open",
+    "description": "Cooling system alarm",
+    "partsUsed": [],
+    "progressNotes": "",
+    "createdOn": "2026-06-27",
+    "closedOn": null
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "handoverId": "HO-0001",
+    "shiftDate": "2026-06-08",
+    "outgoingShift": "Morning",
+    "incomingShift": "Night",
+    "wardId": "W-GEN-M",
+    "outgoingStaffId": "NRS-IPD-001",
+    "outgoingStaffName": "Anita Patel",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-002",
+    "incomingStaffName": "Sunita Desai",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Rajesh Kumar",
+        "bedNumber": "GEN-B-01"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": true,
+    "incomingAcknowledgedAt": "2026-06-08T09:14:19.335Z",
+    "createdAt": "2026-06-08T07:54:19.335Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0002",
+    "shiftDate": "2026-06-07",
+    "outgoingShift": "Afternoon",
+    "incomingShift": "Morning",
+    "wardId": "W-GEN-F",
+    "outgoingStaffId": "NRS-IPD-002",
+    "outgoingStaffName": "Sunita Desai",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-003",
+    "incomingStaffName": "Kavita Shah",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Priya Sharma",
+        "bedNumber": "GEN-C-02"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": false,
+    "incomingAcknowledgedAt": null,
+    "createdAt": "2026-06-08T07:53:19.335Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0003",
+    "shiftDate": "2026-06-06",
+    "outgoingShift": "Night",
+    "incomingShift": "Afternoon",
+    "wardId": "W-SEMI",
+    "outgoingStaffId": "NRS-IPD-003",
+    "outgoingStaffName": "Kavita Shah",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-004",
+    "incomingStaffName": "Meena Joshi",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Amit Patel",
+        "bedNumber": "GEN-D-03"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [
+      {
+        "patientName": "Amit Patel",
+        "bedNumber": "GEN-D-03",
+        "criticalNote": "Monitor closely"
+      }
+    ],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": true,
+    "incomingAcknowledgedAt": "2026-06-08T09:14:19.336Z",
+    "createdAt": "2026-06-08T07:52:19.336Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0004",
+    "shiftDate": "2026-06-08",
+    "outgoingShift": "Morning",
+    "incomingShift": "Night",
+    "wardId": "W-PRIV",
+    "outgoingStaffId": "NRS-IPD-004",
+    "outgoingStaffName": "Meena Joshi",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-005",
+    "incomingStaffName": "Pooja Mehta",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Sunita Reddy",
+        "bedNumber": "GEN-E-04"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": false,
+    "incomingAcknowledgedAt": null,
+    "createdAt": "2026-06-08T07:51:19.336Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0005",
+    "shiftDate": "2026-06-07",
+    "outgoingShift": "Afternoon",
+    "incomingShift": "Morning",
+    "wardId": "W-ICU",
+    "outgoingStaffId": "NRS-IPD-005",
+    "outgoingStaffName": "Pooja Mehta",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-006",
+    "incomingStaffName": "Ritu Agarwal",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Vikram Singh",
+        "bedNumber": "GEN-F-05"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": true,
+    "incomingAcknowledgedAt": "2026-06-08T09:14:19.336Z",
+    "createdAt": "2026-06-08T07:50:19.336Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0006",
+    "shiftDate": "2026-06-06",
+    "outgoingShift": "Night",
+    "incomingShift": "Afternoon",
+    "wardId": "W-HDU",
+    "outgoingStaffId": "NRS-IPD-006",
+    "outgoingStaffName": "Ritu Agarwal",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-007",
+    "incomingStaffName": "Neha Gupta",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Anita Desai",
+        "bedNumber": "GEN-G-06"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [
+      {
+        "patientName": "Anita Desai",
+        "bedNumber": "GEN-G-06",
+        "criticalNote": "Monitor closely"
+      }
+    ],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": false,
+    "incomingAcknowledgedAt": null,
+    "createdAt": "2026-06-08T07:49:19.336Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0007",
+    "shiftDate": "2026-06-08",
+    "outgoingShift": "Morning",
+    "incomingShift": "Night",
+    "wardId": "W-PAED",
+    "outgoingStaffId": "NRS-IPD-007",
+    "outgoingStaffName": "Neha Gupta",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-008",
+    "incomingStaffName": "Divya Reddy",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Suresh Iyer",
+        "bedNumber": "GEN-H-07"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": true,
+    "incomingAcknowledgedAt": "2026-06-08T09:14:19.336Z",
+    "createdAt": "2026-06-08T07:48:19.336Z",
+    "printedAt": null
+  },
+  {
+    "handoverId": "HO-0008",
+    "shiftDate": "2026-06-07",
+    "outgoingShift": "Afternoon",
+    "incomingShift": "Morning",
+    "wardId": "W-MAT",
+    "outgoingStaffId": "NRS-IPD-008",
+    "outgoingStaffName": "Divya Reddy",
+    "outgoingStaffRole": "Nurse",
+    "incomingStaffId": "NRS-IPD-009",
+    "incomingStaffName": "Lakshmi Iyer",
+    "incomingStaffRole": "Nurse",
+    "admissionsThisShift": [
+      {
+        "patientName": "Kavita Nair",
+        "bedNumber": "GEN-I-08"
+      }
+    ],
+    "dischargesThisShift": [],
+    "transfersThisShift": [],
+    "deathsLamaThisShift": [],
+    "criticalPatients": [],
+    "overdueMARDoses": [],
+    "pendingInvestigations": [],
+    "activeAlerts": [],
+    "bedsUnderCleaning": [
+      "GEN-J-09",
+      "GEN-M-12"
+    ],
+    "handoverNotes": "Routine handover completed",
+    "incomingAcknowledged": false,
+    "incomingAcknowledgedAt": null,
+    "createdAt": "2026-06-08T07:47:19.336Z",
+    "printedAt": null
+  }
+]

@@ -1,0 +1,550 @@
+[
+  {
+    "beneficiaryId": "GJ-WB-120394-001",
+    "urn": "PMJAY-GJ-2024-7834562",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Ramesh Kumar",
+    "fatherName": "Suresh Kumar",
+    "dob": "1970-01-15",
+    "gender": "Male",
+    "mobile": "9876543210",
+    "aadhaarLinked": true,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "10, Main Road, Rajkot - 360000",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 45200,
+    "availableBalance": 454800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Ramesh Kumar",
+        "relation": "Self",
+        "dob": "1970-01-15",
+        "gender": "Male",
+        "uid": "GJ-WB-120394-001",
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120394-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [
+      {
+        "claimId": "CLM-GJ-2023-45678",
+        "claimAmount": 45200,
+        "approvedAmount": 45200,
+        "procedure": "Laparoscopic Appendectomy",
+        "hbpCode": "HBP2003",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "hospital": "Rajkot Civil Hospital",
+        "status": "SETTLED",
+        "settlementDate": "2023-11-20",
+        "rejectionReason": null
+      }
+    ],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|GJ-WB-120394-001|RAMESH KUMAR|1970-01-15|M|9876543210|ACTIVE",
+    "linkedUhid": "UH-2024-00001"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120395-001",
+    "urn": "PMJAY-GJ-2024-7834563",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Priya Sharma",
+    "fatherName": "Suresh Kumar",
+    "dob": "1971-02-15",
+    "gender": "Female",
+    "mobile": "9876543211",
+    "aadhaarLinked": true,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "11, Main Road, Rajkot - 360011",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 50200,
+    "availableBalance": 449800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Priya Sharma",
+        "relation": "Self",
+        "dob": "1971-02-15",
+        "gender": "Female",
+        "uid": "GJ-WB-120395-001",
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120395-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [
+      {
+        "claimId": "CLM-GJ-2023-45678",
+        "claimAmount": 45200,
+        "approvedAmount": 45200,
+        "procedure": "Laparoscopic Appendectomy",
+        "hbpCode": "HBP2003",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "hospital": "Rajkot Civil Hospital",
+        "status": "SETTLED",
+        "settlementDate": "2023-11-20",
+        "rejectionReason": null
+      }
+    ],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|GJ-WB-120395-001|PRIYA SHARMA|1971-02-15|F|9876543211|ACTIVE",
+    "linkedUhid": "UH-2024-00002"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120396-001",
+    "urn": "PMJAY-GJ-2024-7834564",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Lakshmi Devi",
+    "fatherName": "Suresh Kumar",
+    "dob": "1972-03-15",
+    "gender": "Male",
+    "mobile": "9876543212",
+    "aadhaarLinked": true,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "12, Main Road, Rajkot - 360022",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 55200,
+    "availableBalance": 444800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Amit Patel",
+        "relation": "Self",
+        "dob": "1972-03-15",
+        "gender": "Male",
+        "uid": "GJ-WB-120396-001",
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120396-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [
+      {
+        "claimId": "CLM-GJ-2023-45678",
+        "claimAmount": 45200,
+        "approvedAmount": 45200,
+        "procedure": "Laparoscopic Appendectomy",
+        "hbpCode": "HBP2003",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "hospital": "Rajkot Civil Hospital",
+        "status": "SETTLED",
+        "settlementDate": "2023-11-20",
+        "rejectionReason": null
+      }
+    ],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|GJ-WB-120396-001|AMIT PATEL|1972-03-15|M|9876543212|ACTIVE",
+    "linkedUhid": "UH-2024-00004"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120397-001",
+    "urn": "PMJAY-GJ-2024-7834565",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Suresh Reddy",
+    "fatherName": "Suresh Kumar",
+    "dob": "1973-04-15",
+    "gender": "Male",
+    "mobile": "9876543213",
+    "aadhaarLinked": true,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "13, Main Road, Rajkot - 360033",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 60200,
+    "availableBalance": 439800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Sunita Reddy",
+        "relation": "Self",
+        "dob": "1973-04-15",
+        "gender": "Male",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120397-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|SUNITA REDDY|1973-04-15|M|9876543213|ACTIVE",
+    "linkedUhid": "UH-2024-00005"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120398-001",
+    "urn": "PMJAY-GJ-2024-7834566",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Vikram Joshi",
+    "fatherName": "Suresh Kumar",
+    "dob": "1974-05-15",
+    "gender": "Female",
+    "mobile": "9876543214",
+    "aadhaarLinked": true,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "14, Main Road, Rajkot - 360044",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 65200,
+    "availableBalance": 434800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Vikram Singh",
+        "relation": "Self",
+        "dob": "1974-05-15",
+        "gender": "Female",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120398-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|VIKRAM SINGH|1974-05-15|F|9876543214|ACTIVE",
+    "linkedUhid": "UH-2024-00007"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120399-001",
+    "urn": "PMJAY-GJ-2024-7834567",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Mohammed Khan",
+    "fatherName": "Suresh Kumar",
+    "dob": "1975-06-15",
+    "gender": "Female",
+    "mobile": "9876543215",
+    "aadhaarLinked": false,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "15, Main Road, Rajkot - 360055",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 70200,
+    "availableBalance": 429800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Anita Desai",
+        "relation": "Self",
+        "dob": "1975-06-15",
+        "gender": "Female",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120399-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|ANITA DESAI|1975-06-15|F|9876543215|ACTIVE",
+    "linkedUhid": "UH-2024-00009"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120400-001",
+    "urn": "PMJAY-GJ-2024-7834568",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Suresh Iyer",
+    "fatherName": "Suresh Kumar",
+    "dob": "1976-07-15",
+    "gender": "Male",
+    "mobile": "9876543216",
+    "aadhaarLinked": false,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "16, Main Road, Rajkot - 360066",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 75200,
+    "availableBalance": 424800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Suresh Iyer",
+        "relation": "Self",
+        "dob": "1976-07-15",
+        "gender": "Male",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120400-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|SURESH IYER|1976-07-15|M|9876543216|ACTIVE"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120401-001",
+    "urn": "PMJAY-GJ-2024-7834569",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Kavita Nair",
+    "fatherName": "Suresh Kumar",
+    "dob": "1977-08-15",
+    "gender": "Female",
+    "mobile": "9876543217",
+    "aadhaarLinked": false,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Rajkot",
+    "districtCode": "GJ-RJK",
+    "address": "17, Main Road, Rajkot - 360077",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 80200,
+    "availableBalance": 419800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Kavita Nair",
+        "relation": "Self",
+        "dob": "1977-08-15",
+        "gender": "Female",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120401-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|KAVITA NAIR|1977-08-15|F|9876543217|ACTIVE"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120402-001",
+    "urn": "PMJAY-GJ-2024-7834570",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Rahul Mehta",
+    "fatherName": "Suresh Kumar",
+    "dob": "1978-09-15",
+    "gender": "Male",
+    "mobile": "9876543218",
+    "aadhaarLinked": false,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Ahmedabad",
+    "districtCode": "GJ-RJK",
+    "address": "18, Main Road, Ahmedabad - 360088",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 85200,
+    "availableBalance": 414800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Rahul Mehta",
+        "relation": "Self",
+        "dob": "1978-09-15",
+        "gender": "Male",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120402-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|RAHUL MEHTA|1978-09-15|M|9876543218|ACTIVE"
+  },
+  {
+    "beneficiaryId": "GJ-WB-120403-001",
+    "urn": "PMJAY-GJ-2024-7834571",
+    "scheme": "AB-PMJAY",
+    "stateScheme": "MA VATSALYA YOJANA",
+    "name": "Deepa Joshi",
+    "fatherName": "Suresh Kumar",
+    "dob": "1979-10-15",
+    "gender": "Male",
+    "mobile": "9876543219",
+    "aadhaarLinked": false,
+    "state": "Gujarat",
+    "stateCode": "GJ",
+    "district": "Ahmedabad",
+    "districtCode": "GJ-RJK",
+    "address": "19, Main Road, Ahmedabad - 360099",
+    "cardStatus": "ACTIVE",
+    "cardGeneratedOn": "2022-01-14",
+    "annualLimit": 500000,
+    "usedAmount": 90200,
+    "availableBalance": 409800,
+    "familySize": 3,
+    "familyMembers": [
+      {
+        "name": "Deepa Joshi",
+        "relation": "Self",
+        "dob": "1979-10-15",
+        "gender": "Male",
+        "uid": null,
+        "abhaLinked": true
+      },
+      {
+        "name": "Spouse Member",
+        "relation": "Spouse",
+        "dob": "1996-07-22",
+        "gender": "Female",
+        "uid": "GJ-WB-120403-002",
+        "abhaLinked": false
+      }
+    ],
+    "activeAdmission": null,
+    "claimHistory": [],
+    "eligiblePackageCategories": [
+      "General Surgery",
+      "General Medicine",
+      "Orthopedics",
+      "Gynecology"
+    ],
+    "eCardQrData": "PMJAY|GJ|null|DEEPA JOSHI|1979-10-15|M|9876543219|ACTIVE"
+  }
+]

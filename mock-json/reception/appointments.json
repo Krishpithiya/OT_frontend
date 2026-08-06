@@ -1,0 +1,990 @@
+[
+  {
+    "appointmentId": "APT-2025-00001",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "patientMobile": "9870000000",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Scheduled",
+    "tokenNumber": "T001",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "patientMobile": "9870123456",
+    "doctorId": "DR-002",
+    "doctorName": "Dr. Banerjee",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-09",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "Confirmed",
+    "tokenNumber": "T002",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-09T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00003",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "patientMobile": "9870246913",
+    "doctorId": "DR-003",
+    "doctorName": "Dr. Chopra",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-10",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Checked-in",
+    "tokenNumber": "T003",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00004",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "patientMobile": "9870370370",
+    "doctorId": "DR-004",
+    "doctorName": "Dr. Desai",
+    "department": "Pediatrics",
+    "slot": {
+      "date": "2026-06-11",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "No-show",
+    "tokenNumber": "T004",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00005",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "patientMobile": "9870493826",
+    "doctorId": "DR-005",
+    "doctorName": "Dr. Fernandes",
+    "department": "Gynecology",
+    "slot": {
+      "date": "2026-06-12",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Cancelled",
+    "tokenNumber": "T005",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00006",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "patientMobile": "9870617283",
+    "doctorId": "DR-006",
+    "doctorName": "Dr. Gupta",
+    "department": "Dermatology",
+    "slot": {
+      "date": "2026-06-13",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "Rescheduled",
+    "tokenNumber": "T006",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-13T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00007",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "patientMobile": "9870740740",
+    "doctorId": "DR-007",
+    "doctorName": "Dr. Hegde",
+    "department": "ENT",
+    "slot": {
+      "date": "2026-06-14",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Scheduled",
+    "tokenNumber": "T007",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-14T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00008",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "patientMobile": "9870864196",
+    "doctorId": "DR-008",
+    "doctorName": "Dr. Iyer",
+    "department": "Ophthalmology",
+    "slot": {
+      "date": "2026-06-15",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "Confirmed",
+    "tokenNumber": "T008",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-15T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00009",
+    "uhid": "UH-2024-00009",
+    "patientName": "Rahul Mehta",
+    "patientMobile": "9870987653",
+    "doctorId": "DR-009",
+    "doctorName": "Dr. Joshi",
+    "department": "Neurology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Checked-in",
+    "tokenNumber": "T009",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00010",
+    "uhid": "UH-2024-00010",
+    "patientName": "Deepa Joshi",
+    "patientMobile": "9871111110",
+    "doctorId": "DR-010",
+    "doctorName": "Dr. Kapoor",
+    "department": "Gastroenterology",
+    "slot": {
+      "date": "2026-06-09",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "No-show",
+    "tokenNumber": "T010",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-09T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00011",
+    "uhid": "UH-2024-00011",
+    "patientName": "Arun Menon",
+    "patientMobile": "9871234567",
+    "doctorId": "DR-011",
+    "doctorName": "Dr. Lal",
+    "department": "Pulmonology",
+    "slot": {
+      "date": "2026-06-10",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Cancelled",
+    "tokenNumber": "T011",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00012",
+    "uhid": "UH-2024-00012",
+    "patientName": "Meera Krishnan",
+    "patientMobile": "9871358023",
+    "doctorId": "DR-012",
+    "doctorName": "Dr. Menon",
+    "department": "Urology",
+    "slot": {
+      "date": "2026-06-11",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "Rescheduled",
+    "tokenNumber": "T012",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00013",
+    "uhid": "UH-2024-00013",
+    "patientName": "Sanjay Gupta",
+    "patientMobile": "9871481480",
+    "doctorId": "DR-013",
+    "doctorName": "Dr. Nair",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-12",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Scheduled",
+    "tokenNumber": "T013",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00014",
+    "uhid": "UH-2024-00014",
+    "patientName": "Pooja Agarwal",
+    "patientMobile": "9871604937",
+    "doctorId": "DR-014",
+    "doctorName": "Dr. Patel",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-13",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "Confirmed",
+    "tokenNumber": "T014",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-13T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00015",
+    "uhid": "UH-2024-00015",
+    "patientName": "Kiran Rao",
+    "patientMobile": "9871728393",
+    "doctorId": "DR-015",
+    "doctorName": "Dr. Reddy",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-14",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Checked-in",
+    "tokenNumber": "T015",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-14T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00016",
+    "uhid": "UH-2025-00016",
+    "patientName": "Lakshmi Pillai",
+    "patientMobile": "9871851850",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-15",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "No-show",
+    "tokenNumber": "T016",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-15T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00017",
+    "uhid": "UH-2025-00017",
+    "patientName": "Harish Choudhary",
+    "patientMobile": "9871975307",
+    "doctorId": "DR-002",
+    "doctorName": "Dr. Banerjee",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Cancelled",
+    "tokenNumber": "T017",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00018",
+    "uhid": "UH-2025-00018",
+    "patientName": "Nisha Verma",
+    "patientMobile": "9872098763",
+    "doctorId": "DR-003",
+    "doctorName": "Dr. Chopra",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-09",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "Rescheduled",
+    "tokenNumber": "T018",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-09T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00019",
+    "uhid": "UH-2025-00019",
+    "patientName": "Gopal Das",
+    "patientMobile": "9872222220",
+    "doctorId": "DR-004",
+    "doctorName": "Dr. Desai",
+    "department": "Pediatrics",
+    "slot": {
+      "date": "2026-06-10",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Scheduled",
+    "tokenNumber": "T019",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00020",
+    "uhid": "UH-2025-00020",
+    "patientName": "Rekha Banerjee",
+    "patientMobile": "9872345677",
+    "doctorId": "DR-005",
+    "doctorName": "Dr. Fernandes",
+    "department": "Gynecology",
+    "slot": {
+      "date": "2026-06-11",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "Confirmed",
+    "tokenNumber": "T020",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00021",
+    "uhid": "UH-2025-00021",
+    "patientName": "Mohammed Ali",
+    "patientMobile": "9872469134",
+    "doctorId": "DR-006",
+    "doctorName": "Dr. Gupta",
+    "department": "Dermatology",
+    "slot": {
+      "date": "2026-06-12",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Checked-in",
+    "tokenNumber": "T021",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00022",
+    "uhid": "UH-2025-00022",
+    "patientName": "Fatima Khan",
+    "patientMobile": "9872592590",
+    "doctorId": "DR-007",
+    "doctorName": "Dr. Hegde",
+    "department": "ENT",
+    "slot": {
+      "date": "2026-06-13",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "No-show",
+    "tokenNumber": "T022",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-13T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00023",
+    "uhid": "UH-2025-00023",
+    "patientName": "Ravi Shankar",
+    "patientMobile": "9872716047",
+    "doctorId": "DR-008",
+    "doctorName": "Dr. Iyer",
+    "department": "Ophthalmology",
+    "slot": {
+      "date": "2026-06-14",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Cancelled",
+    "tokenNumber": "T023",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-14T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00024",
+    "uhid": "UH-2025-00024",
+    "patientName": "Geeta Patel",
+    "patientMobile": "9872839504",
+    "doctorId": "DR-009",
+    "doctorName": "Dr. Joshi",
+    "department": "Neurology",
+    "slot": {
+      "date": "2026-06-15",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "Rescheduled",
+    "tokenNumber": "T024",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-15T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00025",
+    "uhid": "UH-2025-00025",
+    "patientName": "Manoj Tiwari",
+    "patientMobile": "9872962960",
+    "doctorId": "DR-010",
+    "doctorName": "Dr. Kapoor",
+    "department": "Gastroenterology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Scheduled",
+    "tokenNumber": "T025",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00026",
+    "uhid": "UH-2025-00026",
+    "patientName": "Shalini Rao",
+    "patientMobile": "9873086417",
+    "doctorId": "DR-011",
+    "doctorName": "Dr. Lal",
+    "department": "Pulmonology",
+    "slot": {
+      "date": "2026-06-09",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "Confirmed",
+    "tokenNumber": "T026",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-09T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00027",
+    "uhid": "UH-2025-00027",
+    "patientName": "Dinesh Kulkarni",
+    "patientMobile": "9873209874",
+    "doctorId": "DR-012",
+    "doctorName": "Dr. Menon",
+    "department": "Urology",
+    "slot": {
+      "date": "2026-06-10",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Checked-in",
+    "tokenNumber": "T027",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00028",
+    "uhid": "UH-2025-00028",
+    "patientName": "Anjali Deshmukh",
+    "patientMobile": "9873333330",
+    "doctorId": "DR-013",
+    "doctorName": "Dr. Nair",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-11",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "No-show",
+    "tokenNumber": "T028",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00029",
+    "uhid": "UH-2025-00029",
+    "patientName": "Prakash Nair",
+    "patientMobile": "9873456787",
+    "doctorId": "DR-014",
+    "doctorName": "Dr. Patel",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-12",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Cancelled",
+    "tokenNumber": "T029",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00030",
+    "uhid": "UH-2025-00030",
+    "patientName": "Sneha Iyer",
+    "patientMobile": "9873580244",
+    "doctorId": "DR-015",
+    "doctorName": "Dr. Reddy",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-13",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "Rescheduled",
+    "tokenNumber": "T030",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-13T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00031",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "patientMobile": "9870000000",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-14",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Scheduled",
+    "tokenNumber": "T031",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-14T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00032",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "patientMobile": "9870123456",
+    "doctorId": "DR-002",
+    "doctorName": "Dr. Banerjee",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-15",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "Confirmed",
+    "tokenNumber": "T032",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-15T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00033",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "patientMobile": "9870246913",
+    "doctorId": "DR-003",
+    "doctorName": "Dr. Chopra",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Checked-in",
+    "tokenNumber": "T033",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00034",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "patientMobile": "9870370370",
+    "doctorId": "DR-004",
+    "doctorName": "Dr. Desai",
+    "department": "Pediatrics",
+    "slot": {
+      "date": "2026-06-09",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "No-show",
+    "tokenNumber": "T034",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-09T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00035",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "patientMobile": "9870493826",
+    "doctorId": "DR-005",
+    "doctorName": "Dr. Fernandes",
+    "department": "Gynecology",
+    "slot": {
+      "date": "2026-06-10",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Cancelled",
+    "tokenNumber": "T035",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00036",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "patientMobile": "9870617283",
+    "doctorId": "DR-006",
+    "doctorName": "Dr. Gupta",
+    "department": "Dermatology",
+    "slot": {
+      "date": "2026-06-11",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "Rescheduled",
+    "tokenNumber": "T036",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00037",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "patientMobile": "9870740740",
+    "doctorId": "DR-007",
+    "doctorName": "Dr. Hegde",
+    "department": "ENT",
+    "slot": {
+      "date": "2026-06-12",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Scheduled",
+    "tokenNumber": "T037",
+    "notes": "",
+    "bookedVia": "Walk-in",
+    "bookedAt": "2026-06-12T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00038",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "patientMobile": "9870864196",
+    "doctorId": "DR-008",
+    "doctorName": "Dr. Iyer",
+    "department": "Ophthalmology",
+    "slot": {
+      "date": "2026-06-13",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "Confirmed",
+    "tokenNumber": "T038",
+    "notes": "",
+    "bookedVia": "Phone",
+    "bookedAt": "2026-06-13T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00039",
+    "uhid": "UH-2024-00009",
+    "patientName": "Rahul Mehta",
+    "patientMobile": "9870987653",
+    "doctorId": "DR-009",
+    "doctorName": "Dr. Joshi",
+    "department": "Neurology",
+    "slot": {
+      "date": "2026-06-14",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Checked-in",
+    "tokenNumber": "T039",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-14T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00040",
+    "uhid": "UH-2024-00010",
+    "patientName": "Deepa Joshi",
+    "patientMobile": "9871111110",
+    "doctorId": "DR-010",
+    "doctorName": "Dr. Kapoor",
+    "department": "Gastroenterology",
+    "slot": {
+      "date": "2026-06-15",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "No-show",
+    "tokenNumber": "T040",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-15T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00041",
+    "uhid": "UH-2024-00011",
+    "patientName": "Arun Menon",
+    "patientMobile": "9871234567",
+    "doctorId": "DR-011",
+    "doctorName": "Dr. Lal",
+    "department": "Pulmonology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00042",
+    "uhid": "UH-2024-00012",
+    "patientName": "Meera Krishnan",
+    "patientMobile": "9871358023",
+    "doctorId": "DR-012",
+    "doctorName": "Dr. Menon",
+    "department": "Urology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "App",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00043",
+    "uhid": "",
+    "patientName": "Isha Malhotra",
+    "patientMobile": "9810000042",
+    "doctorId": "DR-013",
+    "doctorName": "Dr. Nair",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00044",
+    "uhid": "UH-2024-00014",
+    "patientName": "Pooja Agarwal",
+    "patientMobile": "9871604937",
+    "doctorId": "DR-014",
+    "doctorName": "Dr. Patel",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00045",
+    "uhid": "UH-2024-00015",
+    "patientName": "Kiran Rao",
+    "patientMobile": "9871728393",
+    "doctorId": "DR-015",
+    "doctorName": "Dr. Reddy",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "13:00"
+    },
+    "type": "New",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "App",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00046",
+    "uhid": "",
+    "patientName": "Kavya Shah",
+    "patientMobile": "9810000045",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "department": "General Medicine",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "14:30"
+    },
+    "type": "Follow-up",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00047",
+    "uhid": "UH-2025-00017",
+    "patientName": "Harish Choudhary",
+    "patientMobile": "9871975307",
+    "doctorId": "DR-002",
+    "doctorName": "Dr. Banerjee",
+    "department": "Cardiology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "15:00"
+    },
+    "type": "Emergency",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00048",
+    "uhid": "UH-2025-00018",
+    "patientName": "Nisha Verma",
+    "patientMobile": "9872098763",
+    "doctorId": "DR-003",
+    "doctorName": "Dr. Chopra",
+    "department": "Orthopedics",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "16:30"
+    },
+    "type": "Tele",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "App",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00049",
+    "uhid": "",
+    "patientName": "Rohan Verma",
+    "patientMobile": "9810000048",
+    "doctorId": "DR-004",
+    "doctorName": "Dr. Desai",
+    "department": "Pediatrics",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "09:00"
+    },
+    "type": "New",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00050",
+    "uhid": "UH-2025-00020",
+    "patientName": "Rekha Banerjee",
+    "patientMobile": "9872345677",
+    "doctorId": "DR-005",
+    "doctorName": "Dr. Fernandes",
+    "department": "Gynecology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "10:30"
+    },
+    "type": "Follow-up",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Kiosk",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00051",
+    "uhid": "UH-2025-00021",
+    "patientName": "Mohammed Ali",
+    "patientMobile": "9872469134",
+    "doctorId": "DR-006",
+    "doctorName": "Dr. Gupta",
+    "department": "Dermatology",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "11:00"
+    },
+    "type": "Emergency",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "App",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  },
+  {
+    "appointmentId": "APT-2025-00052",
+    "uhid": "",
+    "patientName": "Tarun Bose",
+    "patientMobile": "9810000051",
+    "doctorId": "DR-007",
+    "doctorName": "Dr. Hegde",
+    "department": "ENT",
+    "slot": {
+      "date": "2026-06-08",
+      "time": "12:30"
+    },
+    "type": "Tele",
+    "status": "Pending Confirmation",
+    "tokenNumber": "",
+    "notes": "",
+    "bookedVia": "Online",
+    "bookedAt": "2026-06-08T08:00:00.000Z"
+  }
+]

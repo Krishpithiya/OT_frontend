@@ -1,0 +1,372 @@
+[
+  {
+    "ruleId": "NTF-001",
+    "ruleName": "MFA lockout",
+    "triggerEvent": "CREATE",
+    "moduleName": "OPD",
+    "severity": "Critical",
+    "recipients": [
+      "Manish Patel",
+      "Kavya Mehta"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-006",
+    "cooldownMins": 60,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-002",
+    "ruleName": "Critical lab result",
+    "triggerEvent": "SCHEDULE",
+    "moduleName": "Pharmacy",
+    "severity": "Critical",
+    "recipients": [
+      "Karan Sharma",
+      "Ananya Sharma"
+    ],
+    "channels": [
+      "WhatsApp",
+      "SMS"
+    ],
+    "active": true,
+    "templateName": "TPL-003",
+    "cooldownMins": 15,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-003",
+    "ruleName": "Bed occupancy threshold",
+    "triggerEvent": "CREATE",
+    "moduleName": "Reports",
+    "severity": "Info",
+    "recipients": [
+      "Karan Singh",
+      "Gaurav Agarwal"
+    ],
+    "channels": [
+      "In-App"
+    ],
+    "active": true,
+    "templateName": "TPL-013",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-004",
+    "ruleName": "Integration sync failure",
+    "triggerEvent": "UPDATE",
+    "moduleName": "Radiology",
+    "severity": "Warning",
+    "recipients": [
+      "Kavita Pillai",
+      "Sanjay Mehta"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-002",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-005",
+    "ruleName": "License expiry",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "Pharmacy",
+    "severity": "Info",
+    "recipients": [
+      "Manish Desai",
+      "Deepak Menon"
+    ],
+    "channels": [
+      "WhatsApp",
+      "SMS"
+    ],
+    "active": true,
+    "templateName": "TPL-025",
+    "cooldownMins": 5,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-006",
+    "ruleName": "Failed backup",
+    "triggerEvent": "SCHEDULE",
+    "moduleName": "OPD",
+    "severity": "Warning",
+    "recipients": [
+      "Nisha Nair",
+      "Manish Malhotra"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": false,
+    "templateName": "TPL-018",
+    "cooldownMins": 15,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-007",
+    "ruleName": "Duplicate patient merge",
+    "triggerEvent": "SCHEDULE",
+    "moduleName": "OPD",
+    "severity": "Critical",
+    "recipients": [
+      "Aarav Malhotra",
+      "Ananya Singh"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-003",
+    "cooldownMins": 15,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-008",
+    "ruleName": "Duplicate patient merge",
+    "triggerEvent": "SCHEDULE",
+    "moduleName": "Lab",
+    "severity": "Info",
+    "recipients": [
+      "Swati Kulkarni",
+      "Sneha Mehta"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-025",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-009",
+    "ruleName": "Critical lab result",
+    "triggerEvent": "FAILURE",
+    "moduleName": "Billing",
+    "severity": "Info",
+    "recipients": [
+      "Lakshmi Gupta",
+      "Gaurav Agarwal"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-021",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-010",
+    "ruleName": "Large refund request",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "Radiology",
+    "severity": "Info",
+    "recipients": [
+      "Meera Iyer",
+      "Arjun Chatterjee"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-015",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-011",
+    "ruleName": "Critical lab result",
+    "triggerEvent": "FAILURE",
+    "moduleName": "IPD",
+    "severity": "Info",
+    "recipients": [
+      "Meera Gupta",
+      "Manish Mehta"
+    ],
+    "channels": [
+      "WhatsApp",
+      "SMS"
+    ],
+    "active": true,
+    "templateName": "TPL-012",
+    "cooldownMins": 15,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-012",
+    "ruleName": "Large refund request",
+    "triggerEvent": "FAILURE",
+    "moduleName": "Reception",
+    "severity": "Critical",
+    "recipients": [
+      "Deepak Menon",
+      "Swati Iyer"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": false,
+    "templateName": "TPL-014",
+    "cooldownMins": 15,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-013",
+    "ruleName": "Device offline",
+    "triggerEvent": "UPDATE",
+    "moduleName": "Lab",
+    "severity": "Info",
+    "recipients": [
+      "Ritu Iyer",
+      "Nisha Gupta"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-006",
+    "cooldownMins": 120,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-014",
+    "ruleName": "Integration sync failure",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "Reception",
+    "severity": "Warning",
+    "recipients": [
+      "Nisha Iyer",
+      "Lakshmi Patel"
+    ],
+    "channels": [
+      "In-App"
+    ],
+    "active": true,
+    "templateName": "TPL-010",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-015",
+    "ruleName": "Duplicate patient merge",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "OPD",
+    "severity": "Info",
+    "recipients": [
+      "Nikhil Chatterjee",
+      "Amit Pillai"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-009",
+    "cooldownMins": 120,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-016",
+    "ruleName": "License expiry",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "Pharmacy",
+    "severity": "Info",
+    "recipients": [
+      "Karan Pillai",
+      "Suresh Patel"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-019",
+    "cooldownMins": 60,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-017",
+    "ruleName": "Failed backup",
+    "triggerEvent": "THRESHOLD",
+    "moduleName": "OPD",
+    "severity": "Warning",
+    "recipients": [
+      "Lakshmi Rao",
+      "Rohan Kulkarni"
+    ],
+    "channels": [
+      "Email"
+    ],
+    "active": true,
+    "templateName": "TPL-019",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-018",
+    "ruleName": "Failed backup",
+    "triggerEvent": "CREATE",
+    "moduleName": "Lab",
+    "severity": "Critical",
+    "recipients": [
+      "Manish Chatterjee",
+      "Neha Banerjee"
+    ],
+    "channels": [
+      "SMS",
+      "Email"
+    ],
+    "active": false,
+    "templateName": "TPL-021",
+    "cooldownMins": 30,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-019",
+    "ruleName": "Device offline",
+    "triggerEvent": "FAILURE",
+    "moduleName": "Billing",
+    "severity": "Warning",
+    "recipients": [
+      "Lakshmi Nair",
+      "Neha Nair"
+    ],
+    "channels": [
+      "WhatsApp",
+      "SMS"
+    ],
+    "active": true,
+    "templateName": "TPL-010",
+    "cooldownMins": 120,
+    "notes": ""
+  },
+  {
+    "ruleId": "NTF-020",
+    "ruleName": "Critical lab result",
+    "triggerEvent": "CREATE",
+    "moduleName": "Reports",
+    "severity": "Critical",
+    "recipients": [
+      "Neha Singh",
+      "Meera Reddy"
+    ],
+    "channels": [
+      "In-App"
+    ],
+    "active": true,
+    "templateName": "TPL-016",
+    "cooldownMins": 60,
+    "notes": ""
+  }
+]

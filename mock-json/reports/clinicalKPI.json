@@ -1,0 +1,926 @@
+[
+  {
+    "month": "2025-07",
+    "monthLabel": "Jul 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 0.8,
+    "hospitalAcquiredInfectionRate": 2,
+    "averageLengthOfStay": 5,
+    "bedOccupancyPercent": 87,
+    "caesareanRatePercent": 32,
+    "ventilatorAssociatedPneumoniaRate": 1.1,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 188,
+        "avgLengthOfStay": 7.2,
+        "mortalityRate": 1.7,
+        "infectionRate": 0.6,
+        "unplannedReadmissionRate": 2.5
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 192,
+        "avgLengthOfStay": 6.4,
+        "mortalityRate": 1.3,
+        "infectionRate": 1.1,
+        "unplannedReadmissionRate": 2
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 90,
+        "avgLengthOfStay": 5.9,
+        "mortalityRate": 1.1,
+        "infectionRate": 0.7,
+        "unplannedReadmissionRate": 0.8
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 121,
+        "avgLengthOfStay": 4.5,
+        "mortalityRate": 0.3,
+        "infectionRate": 1,
+        "unplannedReadmissionRate": 1.1
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 113,
+        "avgLengthOfStay": 3.1,
+        "mortalityRate": 0.9,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 1.9
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 68,
+        "avgLengthOfStay": 3.5,
+        "mortalityRate": 0.5,
+        "infectionRate": 1.8,
+        "unplannedReadmissionRate": 1
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 163,
+        "avgLengthOfStay": 3.7,
+        "mortalityRate": 1.3,
+        "infectionRate": 2.4,
+        "unplannedReadmissionRate": 2.2
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 134,
+        "avgLengthOfStay": 6.4,
+        "mortalityRate": 0.4,
+        "infectionRate": 1.8,
+        "unplannedReadmissionRate": 2.7
+      }
+    ]
+  },
+  {
+    "month": "2025-08",
+    "monthLabel": "Aug 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 2.1,
+    "hospitalAcquiredInfectionRate": 2.4,
+    "averageLengthOfStay": 5.7,
+    "bedOccupancyPercent": 87,
+    "caesareanRatePercent": 40,
+    "ventilatorAssociatedPneumoniaRate": 1.5,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 81,
+        "avgLengthOfStay": 6.3,
+        "mortalityRate": 1.1,
+        "infectionRate": 1.3,
+        "unplannedReadmissionRate": 1.1
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 80,
+        "avgLengthOfStay": 7.2,
+        "mortalityRate": 1.4,
+        "infectionRate": 1.1,
+        "unplannedReadmissionRate": 1.4
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 52,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 1.4,
+        "infectionRate": 1.5,
+        "unplannedReadmissionRate": 0.8
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 184,
+        "avgLengthOfStay": 4.3,
+        "mortalityRate": 0.9,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 2.2
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 202,
+        "avgLengthOfStay": 3.6,
+        "mortalityRate": 1.4,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 1.9
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 216,
+        "avgLengthOfStay": 3.5,
+        "mortalityRate": 0.4,
+        "infectionRate": 0.7,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 115,
+        "avgLengthOfStay": 4.6,
+        "mortalityRate": 1.4,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 1.5
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 105,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 0.5,
+        "infectionRate": 1,
+        "unplannedReadmissionRate": 3.1
+      }
+    ]
+  },
+  {
+    "month": "2025-09",
+    "monthLabel": "Sep 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 2.2,
+    "hospitalAcquiredInfectionRate": 1.3,
+    "averageLengthOfStay": 5,
+    "bedOccupancyPercent": 75,
+    "caesareanRatePercent": 30,
+    "ventilatorAssociatedPneumoniaRate": 0.6,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 107,
+        "avgLengthOfStay": 7.2,
+        "mortalityRate": 0.2,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 1
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 52,
+        "avgLengthOfStay": 6.4,
+        "mortalityRate": 0.9,
+        "infectionRate": 1,
+        "unplannedReadmissionRate": 2.2
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 50,
+        "avgLengthOfStay": 4.5,
+        "mortalityRate": 1.7,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 1.3
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 220,
+        "avgLengthOfStay": 4.7,
+        "mortalityRate": 1.6,
+        "infectionRate": 2.3,
+        "unplannedReadmissionRate": 2.9
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 81,
+        "avgLengthOfStay": 2.9,
+        "mortalityRate": 1.3,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 3.5
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 181,
+        "avgLengthOfStay": 6.6,
+        "mortalityRate": 1,
+        "infectionRate": 0.9,
+        "unplannedReadmissionRate": 1.9
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 109,
+        "avgLengthOfStay": 5.2,
+        "mortalityRate": 1.2,
+        "infectionRate": 0.6,
+        "unplannedReadmissionRate": 2.8
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 59,
+        "avgLengthOfStay": 5.7,
+        "mortalityRate": 0.2,
+        "infectionRate": 2.4,
+        "unplannedReadmissionRate": 1.1
+      }
+    ]
+  },
+  {
+    "month": "2025-10",
+    "monthLabel": "Oct 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.5,
+    "hospitalAcquiredInfectionRate": 1.4,
+    "averageLengthOfStay": 3.8,
+    "bedOccupancyPercent": 72,
+    "caesareanRatePercent": 32,
+    "ventilatorAssociatedPneumoniaRate": 1.2,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 174,
+        "avgLengthOfStay": 2.8,
+        "mortalityRate": 0.6,
+        "infectionRate": 1.6,
+        "unplannedReadmissionRate": 1.7
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 112,
+        "avgLengthOfStay": 6.1,
+        "mortalityRate": 0.5,
+        "infectionRate": 0.6,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 158,
+        "avgLengthOfStay": 3.1,
+        "mortalityRate": 1.7,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 1.1
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 186,
+        "avgLengthOfStay": 5.6,
+        "mortalityRate": 1.5,
+        "infectionRate": 1,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 194,
+        "avgLengthOfStay": 7,
+        "mortalityRate": 0.6,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 151,
+        "avgLengthOfStay": 4.1,
+        "mortalityRate": 1.4,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 3.4
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 218,
+        "avgLengthOfStay": 4.5,
+        "mortalityRate": 0.7,
+        "infectionRate": 0.7,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 109,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 1.2,
+        "infectionRate": 1.9,
+        "unplannedReadmissionRate": 0.7
+      }
+    ]
+  },
+  {
+    "month": "2025-11",
+    "monthLabel": "Nov 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.6,
+    "hospitalAcquiredInfectionRate": 1.9,
+    "averageLengthOfStay": 4.4,
+    "bedOccupancyPercent": 92,
+    "caesareanRatePercent": 35,
+    "ventilatorAssociatedPneumoniaRate": 0.4,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 120,
+        "avgLengthOfStay": 2.9,
+        "mortalityRate": 0.8,
+        "infectionRate": 0.9,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 137,
+        "avgLengthOfStay": 7.1,
+        "mortalityRate": 1.3,
+        "infectionRate": 0.9,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 199,
+        "avgLengthOfStay": 4.1,
+        "mortalityRate": 1.2,
+        "infectionRate": 1.5,
+        "unplannedReadmissionRate": 0.8
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 44,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 0.2,
+        "infectionRate": 0.9,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 209,
+        "avgLengthOfStay": 3.7,
+        "mortalityRate": 1.8,
+        "infectionRate": 2.3,
+        "unplannedReadmissionRate": 1.7
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 213,
+        "avgLengthOfStay": 6.1,
+        "mortalityRate": 1.8,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 2.2
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 61,
+        "avgLengthOfStay": 3,
+        "mortalityRate": 1.3,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 2.1
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 93,
+        "avgLengthOfStay": 5.8,
+        "mortalityRate": 1.2,
+        "infectionRate": 1.3,
+        "unplannedReadmissionRate": 2.2
+      }
+    ]
+  },
+  {
+    "month": "2025-12",
+    "monthLabel": "Dec 2025",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 2.2,
+    "hospitalAcquiredInfectionRate": 1.7,
+    "averageLengthOfStay": 4.8,
+    "bedOccupancyPercent": 79,
+    "caesareanRatePercent": 34,
+    "ventilatorAssociatedPneumoniaRate": 1.3,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 163,
+        "avgLengthOfStay": 5.8,
+        "mortalityRate": 1.4,
+        "infectionRate": 2.4,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 101,
+        "avgLengthOfStay": 4.2,
+        "mortalityRate": 1.3,
+        "infectionRate": 1.3,
+        "unplannedReadmissionRate": 2.3
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 134,
+        "avgLengthOfStay": 3.8,
+        "mortalityRate": 0.8,
+        "infectionRate": 0.9,
+        "unplannedReadmissionRate": 1.3
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 101,
+        "avgLengthOfStay": 6.6,
+        "mortalityRate": 0.5,
+        "infectionRate": 1.4,
+        "unplannedReadmissionRate": 3.5
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 213,
+        "avgLengthOfStay": 3.6,
+        "mortalityRate": 1.5,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 2.7
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 192,
+        "avgLengthOfStay": 4.9,
+        "mortalityRate": 1.3,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 2
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 164,
+        "avgLengthOfStay": 4.1,
+        "mortalityRate": 0.6,
+        "infectionRate": 1.9,
+        "unplannedReadmissionRate": 1.2
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 188,
+        "avgLengthOfStay": 5.3,
+        "mortalityRate": 0.4,
+        "infectionRate": 1.2,
+        "unplannedReadmissionRate": 2
+      }
+    ]
+  },
+  {
+    "month": "2026-01",
+    "monthLabel": "Jan 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.3,
+    "hospitalAcquiredInfectionRate": 2,
+    "averageLengthOfStay": 5,
+    "bedOccupancyPercent": 88,
+    "caesareanRatePercent": 28,
+    "ventilatorAssociatedPneumoniaRate": 1.1,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 64,
+        "avgLengthOfStay": 6.9,
+        "mortalityRate": 0.8,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 1
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 189,
+        "avgLengthOfStay": 3.7,
+        "mortalityRate": 0.7,
+        "infectionRate": 1.5,
+        "unplannedReadmissionRate": 2
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 118,
+        "avgLengthOfStay": 7.1,
+        "mortalityRate": 0.5,
+        "infectionRate": 0.4,
+        "unplannedReadmissionRate": 3.5
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 149,
+        "avgLengthOfStay": 6.5,
+        "mortalityRate": 1,
+        "infectionRate": 0.4,
+        "unplannedReadmissionRate": 1.9
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 102,
+        "avgLengthOfStay": 7,
+        "mortalityRate": 1.8,
+        "infectionRate": 0.3,
+        "unplannedReadmissionRate": 3.4
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 139,
+        "avgLengthOfStay": 6.6,
+        "mortalityRate": 0.2,
+        "infectionRate": 1.4,
+        "unplannedReadmissionRate": 1.7
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 152,
+        "avgLengthOfStay": 5.1,
+        "mortalityRate": 0.6,
+        "infectionRate": 1.2,
+        "unplannedReadmissionRate": 2.9
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 41,
+        "avgLengthOfStay": 3.4,
+        "mortalityRate": 0.2,
+        "infectionRate": 0.5,
+        "unplannedReadmissionRate": 1
+      }
+    ]
+  },
+  {
+    "month": "2026-02",
+    "monthLabel": "Feb 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.8,
+    "hospitalAcquiredInfectionRate": 2.8,
+    "averageLengthOfStay": 3.5,
+    "bedOccupancyPercent": 89,
+    "caesareanRatePercent": 41,
+    "ventilatorAssociatedPneumoniaRate": 1.3,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 175,
+        "avgLengthOfStay": 4.6,
+        "mortalityRate": 1.6,
+        "infectionRate": 1.2,
+        "unplannedReadmissionRate": 2.5
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 52,
+        "avgLengthOfStay": 3.6,
+        "mortalityRate": 1.4,
+        "infectionRate": 1.8,
+        "unplannedReadmissionRate": 1.2
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 111,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 1.2,
+        "infectionRate": 0.3,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 187,
+        "avgLengthOfStay": 7.2,
+        "mortalityRate": 1.6,
+        "infectionRate": 0.3,
+        "unplannedReadmissionRate": 1.4
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 168,
+        "avgLengthOfStay": 3.4,
+        "mortalityRate": 1.1,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 2
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 198,
+        "avgLengthOfStay": 3.3,
+        "mortalityRate": 0.6,
+        "infectionRate": 1.1,
+        "unplannedReadmissionRate": 3.4
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 179,
+        "avgLengthOfStay": 6.4,
+        "mortalityRate": 0.4,
+        "infectionRate": 2.2,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 116,
+        "avgLengthOfStay": 4.5,
+        "mortalityRate": 0.9,
+        "infectionRate": 1.2,
+        "unplannedReadmissionRate": 1.4
+      }
+    ]
+  },
+  {
+    "month": "2026-03",
+    "monthLabel": "Mar 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.4,
+    "hospitalAcquiredInfectionRate": 1.9,
+    "averageLengthOfStay": 4.1,
+    "bedOccupancyPercent": 88,
+    "caesareanRatePercent": 35,
+    "ventilatorAssociatedPneumoniaRate": 0.8,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 101,
+        "avgLengthOfStay": 3.5,
+        "mortalityRate": 1.2,
+        "infectionRate": 2.3,
+        "unplannedReadmissionRate": 0.8
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 141,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 1.5,
+        "infectionRate": 0.5,
+        "unplannedReadmissionRate": 3.4
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 52,
+        "avgLengthOfStay": 3.1,
+        "mortalityRate": 0.3,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 1.2
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 55,
+        "avgLengthOfStay": 4.4,
+        "mortalityRate": 0.3,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 74,
+        "avgLengthOfStay": 3.4,
+        "mortalityRate": 1.4,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 84,
+        "avgLengthOfStay": 6.3,
+        "mortalityRate": 0.2,
+        "infectionRate": 1.9,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 163,
+        "avgLengthOfStay": 6.2,
+        "mortalityRate": 1.8,
+        "infectionRate": 2.2,
+        "unplannedReadmissionRate": 3.5
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 57,
+        "avgLengthOfStay": 6.6,
+        "mortalityRate": 1.1,
+        "infectionRate": 1.1,
+        "unplannedReadmissionRate": 1.6
+      }
+    ]
+  },
+  {
+    "month": "2026-04",
+    "monthLabel": "Apr 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.6,
+    "hospitalAcquiredInfectionRate": 1.2,
+    "averageLengthOfStay": 3.5,
+    "bedOccupancyPercent": 87,
+    "caesareanRatePercent": 35,
+    "ventilatorAssociatedPneumoniaRate": 0.6,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 42,
+        "avgLengthOfStay": 4.5,
+        "mortalityRate": 0.3,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 0.8
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 93,
+        "avgLengthOfStay": 3.8,
+        "mortalityRate": 1.8,
+        "infectionRate": 0.5,
+        "unplannedReadmissionRate": 2.8
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 141,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 0.9,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 1.1
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 114,
+        "avgLengthOfStay": 4.1,
+        "mortalityRate": 1.6,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 1.8
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 81,
+        "avgLengthOfStay": 4.3,
+        "mortalityRate": 1.2,
+        "infectionRate": 0.3,
+        "unplannedReadmissionRate": 0.5
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 67,
+        "avgLengthOfStay": 7,
+        "mortalityRate": 1.7,
+        "infectionRate": 1.4,
+        "unplannedReadmissionRate": 1.6
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 85,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 1.2,
+        "infectionRate": 1.2,
+        "unplannedReadmissionRate": 0.6
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 143,
+        "avgLengthOfStay": 3.4,
+        "mortalityRate": 0.5,
+        "infectionRate": 2,
+        "unplannedReadmissionRate": 1.2
+      }
+    ]
+  },
+  {
+    "month": "2026-05",
+    "monthLabel": "May 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.4,
+    "hospitalAcquiredInfectionRate": 1.8,
+    "averageLengthOfStay": 4.2,
+    "bedOccupancyPercent": 93,
+    "caesareanRatePercent": 39,
+    "ventilatorAssociatedPneumoniaRate": 0.5,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 81,
+        "avgLengthOfStay": 4.7,
+        "mortalityRate": 1.6,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 3.3
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 135,
+        "avgLengthOfStay": 4.6,
+        "mortalityRate": 0.7,
+        "infectionRate": 1.6,
+        "unplannedReadmissionRate": 0.7
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 165,
+        "avgLengthOfStay": 5.2,
+        "mortalityRate": 0.5,
+        "infectionRate": 0.5,
+        "unplannedReadmissionRate": 2.1
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 185,
+        "avgLengthOfStay": 3.9,
+        "mortalityRate": 1.8,
+        "infectionRate": 2.3,
+        "unplannedReadmissionRate": 3
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 113,
+        "avgLengthOfStay": 5,
+        "mortalityRate": 1,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 1.2
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 113,
+        "avgLengthOfStay": 4,
+        "mortalityRate": 1,
+        "infectionRate": 1.5,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 197,
+        "avgLengthOfStay": 3.3,
+        "mortalityRate": 0.3,
+        "infectionRate": 1.3,
+        "unplannedReadmissionRate": 2.2
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 69,
+        "avgLengthOfStay": 4.7,
+        "mortalityRate": 1.5,
+        "infectionRate": 0.4,
+        "unplannedReadmissionRate": 2.1
+      }
+    ]
+  },
+  {
+    "month": "2026-06",
+    "monthLabel": "Jun 2026",
+    "hospitalName": "MediCore Multi-Speciality Hospital",
+    "overallMortalityRate": 1.2,
+    "hospitalAcquiredInfectionRate": 2.2,
+    "averageLengthOfStay": 4.6,
+    "bedOccupancyPercent": 91,
+    "caesareanRatePercent": 39,
+    "ventilatorAssociatedPneumoniaRate": 1.4,
+    "specialtyBreakdown": [
+      {
+        "specialty": "Interventional Cardiology",
+        "admissions": 218,
+        "avgLengthOfStay": 5.7,
+        "mortalityRate": 0.6,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 1.4
+      },
+      {
+        "specialty": "Joint Replacement",
+        "admissions": 156,
+        "avgLengthOfStay": 7,
+        "mortalityRate": 0.2,
+        "infectionRate": 2.4,
+        "unplannedReadmissionRate": 0.5
+      },
+      {
+        "specialty": "Internal Medicine",
+        "admissions": 170,
+        "avgLengthOfStay": 6.5,
+        "mortalityRate": 0.5,
+        "infectionRate": 2.1,
+        "unplannedReadmissionRate": 1.7
+      },
+      {
+        "specialty": "Laparoscopic Surgery",
+        "admissions": 102,
+        "avgLengthOfStay": 5.9,
+        "mortalityRate": 1.1,
+        "infectionRate": 2.5,
+        "unplannedReadmissionRate": 2.4
+      },
+      {
+        "specialty": "High-Risk Obstetrics",
+        "admissions": 99,
+        "avgLengthOfStay": 6,
+        "mortalityRate": 0.7,
+        "infectionRate": 1.8,
+        "unplannedReadmissionRate": 3.5
+      },
+      {
+        "specialty": "Neonatology",
+        "admissions": 80,
+        "avgLengthOfStay": 5,
+        "mortalityRate": 0.8,
+        "infectionRate": 1.7,
+        "unplannedReadmissionRate": 2
+      },
+      {
+        "specialty": "Stroke Care",
+        "admissions": 164,
+        "avgLengthOfStay": 6.5,
+        "mortalityRate": 1.1,
+        "infectionRate": 1.9,
+        "unplannedReadmissionRate": 2.1
+      },
+      {
+        "specialty": "Dialysis",
+        "admissions": 173,
+        "avgLengthOfStay": 6.3,
+        "mortalityRate": 1.8,
+        "infectionRate": 0.8,
+        "unplannedReadmissionRate": 3.4
+      }
+    ]
+  }
+]

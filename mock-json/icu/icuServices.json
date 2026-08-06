@@ -1,0 +1,322 @@
+[
+  {
+    "serviceCode": "ICU-BED",
+    "serviceName": "ICU Bed Day",
+    "category": "Bed",
+    "unitRate": 5000,
+    "unit": "per day",
+    "hsnCode": "HSN9000"
+  },
+  {
+    "serviceCode": "HDU-BED",
+    "serviceName": "HDU Bed Day",
+    "category": "Bed",
+    "unitRate": 3000,
+    "unit": "per day",
+    "hsnCode": "HSN9001"
+  },
+  {
+    "serviceCode": "NICU-BED",
+    "serviceName": "NICU Bed Day",
+    "category": "Bed",
+    "unitRate": 4000,
+    "unit": "per day",
+    "hsnCode": "HSN9002"
+  },
+  {
+    "serviceCode": "VENT-DAY",
+    "serviceName": "Ventilator Day",
+    "category": "Device",
+    "unitRate": 3500,
+    "unit": "per day",
+    "hsnCode": "HSN9003"
+  },
+  {
+    "serviceCode": "CL-DAY",
+    "serviceName": "Central Line Day",
+    "category": "Device",
+    "unitRate": 500,
+    "unit": "per day",
+    "hsnCode": "HSN9004"
+  },
+  {
+    "serviceCode": "UC-DAY",
+    "serviceName": "Urinary Catheter Day",
+    "category": "Device",
+    "unitRate": 200,
+    "unit": "per day",
+    "hsnCode": "HSN9005"
+  },
+  {
+    "serviceCode": "AL-DAY",
+    "serviceName": "Arterial Line Day",
+    "category": "Device",
+    "unitRate": 400,
+    "unit": "per day",
+    "hsnCode": "HSN9006"
+  },
+  {
+    "serviceCode": "NOREPI",
+    "serviceName": "Norepinephrine per vial",
+    "category": "Medication",
+    "unitRate": 1800,
+    "unit": "per unit",
+    "hsnCode": "HSN9007"
+  },
+  {
+    "serviceCode": "PROP",
+    "serviceName": "Propofol 200mg per vial",
+    "category": "Medication",
+    "unitRate": 600,
+    "unit": "per unit",
+    "hsnCode": "HSN9008"
+  },
+  {
+    "serviceCode": "PTZ",
+    "serviceName": "Piperacillin-Tazobactam 4.5g",
+    "category": "Medication",
+    "unitRate": 450,
+    "unit": "per unit",
+    "hsnCode": "HSN9009"
+  },
+  {
+    "serviceCode": "MER",
+    "serviceName": "Meropenem 1g per vial",
+    "category": "Medication",
+    "unitRate": 800,
+    "unit": "per unit",
+    "hsnCode": "HSN9010"
+  },
+  {
+    "serviceCode": "CL-INS",
+    "serviceName": "Central Line Insertion",
+    "category": "Procedure",
+    "unitRate": 2500,
+    "unit": "per procedure",
+    "hsnCode": "HSN9011"
+  },
+  {
+    "serviceCode": "ETT",
+    "serviceName": "Endotracheal Intubation",
+    "category": "Procedure",
+    "unitRate": 3000,
+    "unit": "per procedure",
+    "hsnCode": "HSN9012"
+  },
+  {
+    "serviceCode": "CT-INS",
+    "serviceName": "Chest Tube Insertion",
+    "category": "Procedure",
+    "unitRate": 3500,
+    "unit": "per procedure",
+    "hsnCode": "HSN9013"
+  },
+  {
+    "serviceCode": "BRONCH",
+    "serviceName": "Bronchoscopy",
+    "category": "Procedure",
+    "unitRate": 8000,
+    "unit": "per procedure",
+    "hsnCode": "HSN9014"
+  },
+  {
+    "serviceCode": "TRACH",
+    "serviceName": "Tracheostomy",
+    "category": "Procedure",
+    "unitRate": 12000,
+    "unit": "per procedure",
+    "hsnCode": "HSN9015"
+  },
+  {
+    "serviceCode": "AL-INS",
+    "serviceName": "Arterial Line Insertion",
+    "category": "Procedure",
+    "unitRate": 1500,
+    "unit": "per procedure",
+    "hsnCode": "HSN9016"
+  },
+  {
+    "serviceCode": "PARA",
+    "serviceName": "Paracentesis",
+    "category": "Procedure",
+    "unitRate": 2500,
+    "unit": "per procedure",
+    "hsnCode": "HSN9017"
+  },
+  {
+    "serviceCode": "PRBC",
+    "serviceName": "pRBC Transfusion",
+    "category": "Blood Product",
+    "unitRate": 1500,
+    "unit": "per unit",
+    "hsnCode": "HSN9018"
+  },
+  {
+    "serviceCode": "FFP",
+    "serviceName": "FFP Transfusion",
+    "category": "Blood Product",
+    "unitRate": 800,
+    "unit": "per unit",
+    "hsnCode": "HSN9019"
+  },
+  {
+    "serviceCode": "PC",
+    "serviceName": "Platelet Concentrate",
+    "category": "Blood Product",
+    "unitRate": 2200,
+    "unit": "per unit",
+    "hsnCode": "HSN9020"
+  },
+  {
+    "serviceCode": "NURS",
+    "serviceName": "ICU Nursing Care per day",
+    "category": "Consumable",
+    "unitRate": 1500,
+    "unit": "per unit",
+    "hsnCode": "HSN9021"
+  },
+  {
+    "serviceCode": "PHYSIO",
+    "serviceName": "Physiotherapy session",
+    "category": "Consumable",
+    "unitRate": 500,
+    "unit": "per unit",
+    "hsnCode": "HSN9022"
+  },
+  {
+    "serviceCode": "DIET",
+    "serviceName": "Dietitian consultation",
+    "category": "Consumable",
+    "unitRate": 300,
+    "unit": "per unit",
+    "hsnCode": "HSN9023"
+  },
+  {
+    "serviceCode": "SVC-025",
+    "serviceName": "ICU Service 25",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9124"
+  },
+  {
+    "serviceCode": "SVC-026",
+    "serviceName": "ICU Service 26",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9125"
+  },
+  {
+    "serviceCode": "SVC-027",
+    "serviceName": "ICU Service 27",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9126"
+  },
+  {
+    "serviceCode": "SVC-028",
+    "serviceName": "ICU Service 28",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9127"
+  },
+  {
+    "serviceCode": "SVC-029",
+    "serviceName": "ICU Service 29",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9128"
+  },
+  {
+    "serviceCode": "SVC-030",
+    "serviceName": "ICU Service 30",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9129"
+  },
+  {
+    "serviceCode": "SVC-031",
+    "serviceName": "ICU Service 31",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9130"
+  },
+  {
+    "serviceCode": "SVC-032",
+    "serviceName": "ICU Service 32",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9131"
+  },
+  {
+    "serviceCode": "SVC-033",
+    "serviceName": "ICU Service 33",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9132"
+  },
+  {
+    "serviceCode": "SVC-034",
+    "serviceName": "ICU Service 34",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9133"
+  },
+  {
+    "serviceCode": "SVC-035",
+    "serviceName": "ICU Service 35",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9134"
+  },
+  {
+    "serviceCode": "SVC-036",
+    "serviceName": "ICU Service 36",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9135"
+  },
+  {
+    "serviceCode": "SVC-037",
+    "serviceName": "ICU Service 37",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9136"
+  },
+  {
+    "serviceCode": "SVC-038",
+    "serviceName": "ICU Service 38",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9137"
+  },
+  {
+    "serviceCode": "SVC-039",
+    "serviceName": "ICU Service 39",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9138"
+  },
+  {
+    "serviceCode": "SVC-040",
+    "serviceName": "ICU Service 40",
+    "category": "Consumable",
+    "unitRate": 200,
+    "unit": "per unit",
+    "hsnCode": "HSN9139"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "proneId": "PRONE-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "proneStartTime": "2026-06-24T01:41:51.211Z",
+    "proneEndTime": "2026-06-24T05:41:51.211Z",
+    "durationMins": 240,
+    "teamLead": "Dr. Nair",
+    "nursePerforming": "Nurse Mehta",
+    "staffCount": 5,
+    "safetyChecklistComplete": true,
+    "preProneVitals": {
+      "hr": 90,
+      "bp": "110/65",
+      "spo2": 92
+    },
+    "postProneVitals": {
+      "hr": 88,
+      "bp": "112/68",
+      "spo2": 95
+    },
+    "prePronePFRatio": 120,
+    "postPronePFRatio": 150,
+    "pfImprovement_percent": 25,
+    "responseClassification": "Responder",
+    "complications": "None",
+    "notes": ""
+  },
+  {
+    "proneId": "PRONE-002",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "proneStartTime": "2026-06-23T17:41:51.211Z",
+    "proneEndTime": "2026-06-23T21:41:51.211Z",
+    "durationMins": 240,
+    "teamLead": "Dr. Gupta",
+    "nursePerforming": "Nurse Rao",
+    "staffCount": 5,
+    "safetyChecklistComplete": true,
+    "preProneVitals": {
+      "hr": 90,
+      "bp": "110/65",
+      "spo2": 92
+    },
+    "postProneVitals": {
+      "hr": 88,
+      "bp": "112/68",
+      "spo2": 95
+    },
+    "prePronePFRatio": 120,
+    "postPronePFRatio": 150,
+    "pfImprovement_percent": 25,
+    "responseClassification": "Responder",
+    "complications": "None",
+    "notes": ""
+  },
+  {
+    "proneId": "PRONE-003",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "proneStartTime": "2026-06-23T09:41:51.211Z",
+    "proneEndTime": "2026-06-23T13:41:51.211Z",
+    "durationMins": 240,
+    "teamLead": "Dr. Nair",
+    "nursePerforming": "Nurse Rao",
+    "staffCount": 5,
+    "safetyChecklistComplete": true,
+    "preProneVitals": {
+      "hr": 90,
+      "bp": "110/65",
+      "spo2": 92
+    },
+    "postProneVitals": {
+      "hr": 88,
+      "bp": "112/68",
+      "spo2": 95
+    },
+    "prePronePFRatio": 120,
+    "postPronePFRatio": 125,
+    "pfImprovement_percent": 4,
+    "responseClassification": "Non-Responder",
+    "complications": "None",
+    "notes": ""
+  },
+  {
+    "proneId": "PRONE-004",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "proneStartTime": "2026-06-23T01:41:51.211Z",
+    "proneEndTime": "2026-06-23T05:41:51.211Z",
+    "durationMins": 240,
+    "teamLead": "Dr. Patel",
+    "nursePerforming": "Nurse Mehta",
+    "staffCount": 5,
+    "safetyChecklistComplete": true,
+    "preProneVitals": {
+      "hr": 90,
+      "bp": "110/65",
+      "spo2": 92
+    },
+    "postProneVitals": {
+      "hr": 88,
+      "bp": "112/68",
+      "spo2": 95
+    },
+    "prePronePFRatio": 120,
+    "postPronePFRatio": 125,
+    "pfImprovement_percent": 4,
+    "responseClassification": "Non-Responder",
+    "complications": "None",
+    "notes": ""
+  },
+  {
+    "proneId": "PRONE-005",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "proneStartTime": "2026-06-22T17:41:51.211Z",
+    "proneEndTime": "2026-06-22T21:41:51.211Z",
+    "durationMins": 240,
+    "teamLead": "Dr. Iyer",
+    "nursePerforming": "Nurse Joshi",
+    "staffCount": 5,
+    "safetyChecklistComplete": true,
+    "preProneVitals": {
+      "hr": 90,
+      "bp": "110/65",
+      "spo2": 92
+    },
+    "postProneVitals": {
+      "hr": 88,
+      "bp": "112/68",
+      "spo2": 95
+    },
+    "prePronePFRatio": 120,
+    "postPronePFRatio": 125,
+    "pfImprovement_percent": 4,
+    "responseClassification": "Non-Responder",
+    "complications": "ETT dislodgement — repositioned",
+    "notes": ""
+  }
+]

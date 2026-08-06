@@ -1,0 +1,572 @@
+[
+  {
+    "doctorId": "DR-001",
+    "name": "Dr. Agarwal",
+    "designation": "Senior Consultant",
+    "department": "General Medicine",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "G-101",
+    "avgConsultationMins": 12,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-GEN-M",
+      "W-GEN-F"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 12,
+    "onCallToday": true,
+    "onCallPhone": "9871000000"
+  },
+  {
+    "doctorId": "DR-002",
+    "name": "Dr. Banerjee",
+    "designation": "Senior Consultant",
+    "department": "Cardiology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "C-201",
+    "avgConsultationMins": 13,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-GEN-F",
+      "W-SEMI"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 13,
+    "onCallToday": true,
+    "onCallPhone": "9871000001"
+  },
+  {
+    "doctorId": "DR-003",
+    "name": "Dr. Chopra",
+    "designation": "Senior Consultant",
+    "department": "Orthopedics",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "O-301",
+    "avgConsultationMins": 14,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-SEMI",
+      "W-PRIV"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 14,
+    "onCallToday": true,
+    "onCallPhone": "9871000002"
+  },
+  {
+    "doctorId": "DR-004",
+    "name": "Dr. Desai",
+    "designation": "Senior Consultant",
+    "department": "Pediatrics",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "P-401",
+    "avgConsultationMins": 15,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-PRIV",
+      "W-ICU"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 15,
+    "onCallToday": true,
+    "onCallPhone": "9871000003"
+  },
+  {
+    "doctorId": "DR-005",
+    "name": "Dr. Fernandes",
+    "designation": "Senior Consultant",
+    "department": "Gynecology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "GY-501",
+    "avgConsultationMins": 16,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-ICU",
+      "W-HDU"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 16,
+    "onCallToday": false,
+    "onCallPhone": "9871000004"
+  },
+  {
+    "doctorId": "DR-006",
+    "name": "Dr. Gupta",
+    "designation": "Consultant",
+    "department": "Dermatology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "D-601",
+    "avgConsultationMins": 17,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-HDU",
+      "W-PAED"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 17,
+    "onCallToday": false,
+    "onCallPhone": "9871000005"
+  },
+  {
+    "doctorId": "DR-007",
+    "name": "Dr. Hegde",
+    "designation": "Consultant",
+    "department": "ENT",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "E-701",
+    "avgConsultationMins": 18,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-PAED",
+      "W-MAT"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 18,
+    "onCallToday": false,
+    "onCallPhone": "9871000006"
+  },
+  {
+    "doctorId": "DR-008",
+    "name": "Dr. Iyer",
+    "designation": "Consultant",
+    "department": "Ophthalmology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "OP-801",
+    "avgConsultationMins": 19,
+    "isAvailableToday": false,
+    "ipdWardAssignment": [
+      "W-MAT",
+      "W-GEN-M"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 19,
+    "onCallToday": false,
+    "onCallPhone": "9871000007"
+  },
+  {
+    "doctorId": "DR-009",
+    "name": "Dr. Joshi",
+    "designation": "Consultant",
+    "department": "Neurology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "N-901",
+    "avgConsultationMins": 12,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-GEN-M",
+      "W-GEN-F"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 12,
+    "onCallToday": false,
+    "onCallPhone": "9871000008"
+  },
+  {
+    "doctorId": "DR-010",
+    "name": "Dr. Kapoor",
+    "designation": "Consultant",
+    "department": "Gastroenterology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "GA-1001",
+    "avgConsultationMins": 13,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-GEN-F",
+      "W-SEMI"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 13,
+    "onCallToday": false,
+    "onCallPhone": "9871000009"
+  },
+  {
+    "doctorId": "DR-011",
+    "name": "Dr. Lal",
+    "designation": "Consultant",
+    "department": "Pulmonology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "PU-1101",
+    "avgConsultationMins": 14,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-SEMI",
+      "W-PRIV"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 14,
+    "onCallToday": false,
+    "onCallPhone": "9871000010"
+  },
+  {
+    "doctorId": "DR-012",
+    "name": "Dr. Menon",
+    "designation": "Consultant",
+    "department": "Urology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "U-1201",
+    "avgConsultationMins": 15,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-PRIV",
+      "W-ICU"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 15,
+    "onCallToday": false,
+    "onCallPhone": "9871000011"
+  },
+  {
+    "doctorId": "DR-013",
+    "name": "Dr. Nair",
+    "designation": "Consultant",
+    "department": "General Medicine",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "G-101",
+    "avgConsultationMins": 16,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-ICU",
+      "W-HDU"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 16,
+    "onCallToday": false,
+    "onCallPhone": "9871000012"
+  },
+  {
+    "doctorId": "DR-014",
+    "name": "Dr. Patel",
+    "designation": "Consultant",
+    "department": "Cardiology",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "C-201",
+    "avgConsultationMins": 17,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-HDU",
+      "W-PAED"
+    ],
+    "ipdVisitSchedule": "Morning",
+    "avgRoundDurationMins": 17,
+    "onCallToday": false,
+    "onCallPhone": "9871000013"
+  },
+  {
+    "doctorId": "DR-015",
+    "name": "Dr. Reddy",
+    "designation": "Consultant",
+    "department": "Orthopedics",
+    "qualifications": "MBBS, MD",
+    "availableDays": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "slots": [
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00"
+    ],
+    "currentOpdRoom": "O-301",
+    "avgConsultationMins": 18,
+    "isAvailableToday": true,
+    "ipdWardAssignment": [
+      "W-PAED",
+      "W-MAT"
+    ],
+    "ipdVisitSchedule": "Both",
+    "avgRoundDurationMins": 18,
+    "onCallToday": false,
+    "onCallPhone": "9871000014"
+  }
+]

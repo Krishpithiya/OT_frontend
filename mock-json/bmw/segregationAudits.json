@@ -1,0 +1,32 @@
+[
+  {
+    "auditId": "AUD-001",
+    "auditDate": "2026-06-22",
+    "ward": "Ward A",
+    "auditor": "Dr. Mehta (IPC)",
+    "checklist": [
+      { "item": "4-colour bins present", "pass": true },
+      { "item": "Labels legible", "pass": true },
+      { "item": "Lids closed", "pass": true },
+      { "item": "No mixed waste", "pass": true }
+    ],
+    "score": 100,
+    "photoEvidence": "audit-ward-a-0622.jpg",
+    "status": "Pass"
+  },
+  {
+    "auditId": "AUD-002",
+    "auditDate": "2026-06-20",
+    "ward": "Lab",
+    "auditor": "QM Officer",
+    "checklist": [
+      { "item": "4-colour bins present", "pass": true },
+      { "item": "Labels legible", "pass": false },
+      { "item": "Lids closed", "pass": true },
+      { "item": "No mixed waste", "pass": false }
+    ],
+    "score": 50,
+    "photoEvidence": "audit-lab-0620.jpg",
+    "status": "Fail"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "manifestId": "MAN-001",
+    "createdAt": "2026-06-18T09:00:00",
+    "vehicleNo": "MH-12-AB-4521",
+    "operatorName": "Rajesh Kumar",
+    "lineItems": [
+      { "bagId": "BAG-090", "category": "Yellow", "ward": "Ward A", "weightKg": 10.2 },
+      { "bagId": "BAG-091", "category": "Red", "ward": "OT-1", "weightKg": 2.8 }
+    ],
+    "authorizedBy": "Store Keeper Singh",
+    "status": "Disposed"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "anaesthetistId": "ANA-001",
+    "name": "Dr. Sanjay Gupta",
+    "shift": "Morning",
+    "available": true
+  },
+  {
+    "anaesthetistId": "ANA-002",
+    "name": "Dr. Meera Joshi",
+    "shift": "Morning",
+    "available": true
+  },
+  {
+    "anaesthetistId": "ANA-003",
+    "name": "Dr. Rahul Sharma",
+    "shift": "Afternoon",
+    "available": true
+  },
+  {
+    "anaesthetistId": "ANA-004",
+    "name": "Dr. Deepa Menon",
+    "shift": "Afternoon",
+    "available": false
+  },
+  {
+    "anaesthetistId": "ANA-005",
+    "name": "Dr. Kiran Nambiar",
+    "shift": "Night",
+    "available": true
+  },
+  {
+    "anaesthetistId": "ANA-006",
+    "name": "Dr. Pooja Agarwal",
+    "shift": "Morning",
+    "available": true
+  }
+]

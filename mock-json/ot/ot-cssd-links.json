@@ -1,0 +1,47 @@
+[
+  {
+    "linkId": "CSSD-L-001",
+    "trayId": "TRAY-001",
+    "caseId": "CASE-001",
+    "cycleId": "CYCLE-2026-0142",
+    "dispatchedAt": "2026-06-27T06:30:00.000Z",
+    "returnedAt": null,
+    "indicatorVerified": true
+  },
+  {
+    "linkId": "CSSD-L-002",
+    "trayId": "TRAY-003",
+    "caseId": "CASE-001",
+    "cycleId": "CYCLE-2026-0143",
+    "dispatchedAt": "2026-06-27T06:35:00.000Z",
+    "returnedAt": null,
+    "indicatorVerified": true
+  },
+  {
+    "linkId": "CSSD-L-003",
+    "trayId": "TRAY-002",
+    "caseId": "CASE-002",
+    "cycleId": "CYCLE-2026-0144",
+    "dispatchedAt": "2026-06-27T07:00:00.000Z",
+    "returnedAt": null,
+    "indicatorVerified": true
+  },
+  {
+    "linkId": "CSSD-L-004",
+    "trayId": "TRAY-007",
+    "caseId": "CASE-003",
+    "cycleId": "CYCLE-2026-0145",
+    "dispatchedAt": "2026-06-27T07:30:00.000Z",
+    "returnedAt": null,
+    "indicatorVerified": true
+  },
+  {
+    "linkId": "CSSD-L-005",
+    "trayId": "TRAY-005",
+    "caseId": "CASE-004",
+    "cycleId": "CYCLE-2026-0146",
+    "dispatchedAt": "2026-06-27T08:00:00.000Z",
+    "returnedAt": "2026-06-27T10:00:00.000Z",
+    "indicatorVerified": true
+  }
+]

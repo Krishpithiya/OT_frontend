@@ -1,0 +1,22 @@
+[
+  {
+    "storageId": "SS-001",
+    "trayId": "TR-002",
+    "trayName": "Orthopaedic Drill Set",
+    "batchId": "STB-010",
+    "location": "Rack A-3",
+    "expiryDate": "2026-06-25T12:00:00",
+    "quantity": 1,
+    "available": true
+  },
+  {
+    "storageId": "SS-002",
+    "trayId": "TR-005",
+    "trayName": "ENT Micro Set",
+    "batchId": "STB-008",
+    "location": "Rack B-1",
+    "expiryDate": "2026-06-24T18:00:00",
+    "quantity": 1,
+    "available": true
+  }
+]

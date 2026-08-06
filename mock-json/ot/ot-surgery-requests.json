@@ -1,0 +1,91 @@
+[
+  {
+    "requestId": "SR-001",
+    "uhid": "UHID-2024-00142",
+    "encounterId": "IPD-8842",
+    "encounterType": "IPD",
+    "patientName": "Rajesh Kumar",
+    "age": 54,
+    "gender": "Male",
+    "admittingDiagnosis": "Symptomatic cholelithiasis",
+    "plannedProcedures": [
+      {
+        "name": "Laparoscopic Cholecystectomy",
+        "code": "47562",
+        "laterality": "NA"
+      }
+    ],
+    "specialty": "General Surgery",
+    "urgency": "Elective",
+    "pathway": "ipd",
+    "status": "Scheduled",
+    "requestedBy": "DOC-001",
+    "requestedByName": "Dr. Sharma",
+    "implantAnticipated": false,
+    "icuRequired": false,
+    "bloodRequired": false,
+    "notes": "Routine lap chole",
+    "caseId": "CASE-001",
+    "createdAt": "2026-06-20T08:00:00.000Z",
+    "updatedAt": "2026-06-22T10:00:00.000Z"
+  },
+  {
+    "requestId": "SR-002",
+    "uhid": "UHID-2024-00289",
+    "encounterId": "OPD-5521",
+    "encounterType": "OPD",
+    "patientName": "Priya Menon",
+    "age": 38,
+    "gender": "Female",
+    "admittingDiagnosis": "Inguinal hernia",
+    "plannedProcedures": [
+      {
+        "name": "Inguinal Hernia Repair",
+        "code": "49505",
+        "laterality": "Right"
+      }
+    ],
+    "specialty": "General Surgery",
+    "urgency": "Elective",
+    "pathway": "daycare",
+    "status": "Approved",
+    "requestedBy": "DOC-002",
+    "requestedByName": "Dr. Patel",
+    "implantAnticipated": false,
+    "icuRequired": false,
+    "bloodRequired": false,
+    "notes": "Day-care hernia repair",
+    "caseId": null,
+    "createdAt": "2026-06-25T09:00:00.000Z",
+    "updatedAt": "2026-06-25T09:00:00.000Z"
+  },
+  {
+    "requestId": "SR-003",
+    "uhid": "UHID-2024-00901",
+    "encounterId": "ER-1102",
+    "encounterType": "ER",
+    "patientName": "Unknown Trauma",
+    "age": 28,
+    "gender": "Male",
+    "admittingDiagnosis": "Penetrating abdominal trauma",
+    "plannedProcedures": [
+      {
+        "name": "Emergency Exploratory Laparotomy",
+        "code": "49000"
+      }
+    ],
+    "specialty": "Emergency",
+    "urgency": "Emergency",
+    "pathway": "er",
+    "status": "Scheduled",
+    "requestedBy": "DOC-003",
+    "requestedByName": "Dr. Khan",
+    "implantAnticipated": false,
+    "icuRequired": true,
+    "bloodRequired": true,
+    "notes": "Emergency trauma lap",
+    "caseId": "CASE-012",
+    "createdAt": "2026-06-27T06:30:00.000Z",
+    "updatedAt": "2026-06-27T06:45:00.000Z"
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "reviewId": "MORT-001",
+    "meetingDate": "2026-06-05",
+    "chairedBy": "Dr. Mehta",
+    "casesReviewed": [
+      {
+        "patientRef": "UH-2026-00012",
+        "diagnosis": "Septic shock",
+        "preventable": false,
+        "learning": "Earlier sepsis bundle activation discussed"
+      },
+      {
+        "patientRef": "UH-2026-00034",
+        "diagnosis": "Post-op bleed",
+        "preventable": true,
+        "learning": "Anticoagulation hold protocol to be revised"
+      }
+    ],
+    "actions": [
+      "Update anticoagulation SOP",
+      "Sepsis drill in ER"
+    ],
+    "attendees": [
+      "Dr. Mehta",
+      "Dr. Nair",
+      "Quality Manager",
+      "ICU Lead"
+    ]
+  }
+]

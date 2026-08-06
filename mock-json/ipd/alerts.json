@@ -1,0 +1,322 @@
+[
+  {
+    "alertId": "ALT-IPD-0001",
+    "type": "Critical Vitals",
+    "severity": "Critical",
+    "message": "Critical Vitals for Rajesh Kumar",
+    "relatedUhid": "UH-2024-00001",
+    "relatedPatientName": "Rajesh Kumar",
+    "relatedBedNumber": "GEN-B-01",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T09:34:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00001"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0002",
+    "type": "Missed MAR Dose",
+    "severity": "Info",
+    "message": "Missed MAR Dose for Priya Sharma",
+    "relatedUhid": "UH-2024-00002",
+    "relatedPatientName": "Priya Sharma",
+    "relatedBedNumber": "GEN-C-02",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T09:24:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00002"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0003",
+    "type": "MAR Allergy Match",
+    "severity": "Info",
+    "message": "MAR Allergy Match for Amit Patel",
+    "relatedUhid": "UH-2024-00003",
+    "relatedPatientName": "Amit Patel",
+    "relatedBedNumber": "GEN-D-03",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T09:14:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00003"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0004",
+    "type": "Discharge Delay",
+    "severity": "Warning",
+    "message": "Discharge Delay for Sunita Reddy",
+    "relatedUhid": "UH-2024-00004",
+    "relatedPatientName": "Sunita Reddy",
+    "relatedBedNumber": "GEN-E-04",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T09:04:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00004"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0005",
+    "type": "Long Stay Flag",
+    "severity": "Info",
+    "message": "Long Stay Flag for Vikram Singh",
+    "relatedUhid": "UH-2024-00005",
+    "relatedPatientName": "Vikram Singh",
+    "relatedBedNumber": "GEN-F-05",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T08:54:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00005"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0006",
+    "type": "Admission Request Pending",
+    "severity": "Critical",
+    "message": "Admission Request Pending for Anita Desai",
+    "relatedUhid": "UH-2024-00006",
+    "relatedPatientName": "Anita Desai",
+    "relatedBedNumber": "GEN-G-06",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T08:44:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00006"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0007",
+    "type": "Waitlist Escalation",
+    "severity": "Warning",
+    "message": "Waitlist Escalation for Suresh Iyer",
+    "relatedUhid": "UH-2024-00007",
+    "relatedPatientName": "Suresh Iyer",
+    "relatedBedNumber": "GEN-H-07",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T08:34:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00007"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0008",
+    "type": "Critical Vitals",
+    "severity": "Info",
+    "message": "Critical Vitals for Kavita Nair",
+    "relatedUhid": "UH-2024-00008",
+    "relatedPatientName": "Kavita Nair",
+    "relatedBedNumber": "GEN-I-08",
+    "relatedWardName": "General Male",
+    "timestamp": "2026-06-08T08:24:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00008"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0009",
+    "type": "Missed MAR Dose",
+    "severity": "Info",
+    "message": "Missed MAR Dose for Rahul Mehta",
+    "relatedUhid": "UH-2024-00009",
+    "relatedPatientName": "Rahul Mehta",
+    "relatedBedNumber": "GEN-B-01",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T08:14:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00009"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0010",
+    "type": "MAR Allergy Match",
+    "severity": "Warning",
+    "message": "MAR Allergy Match for Deepa Joshi",
+    "relatedUhid": "UH-2024-00010",
+    "relatedPatientName": "Deepa Joshi",
+    "relatedBedNumber": "GEN-C-02",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T08:04:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00010"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0011",
+    "type": "Discharge Delay",
+    "severity": "Critical",
+    "message": "Discharge Delay for Arun Menon",
+    "relatedUhid": "UH-2024-00011",
+    "relatedPatientName": "Arun Menon",
+    "relatedBedNumber": "GEN-D-03",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:54:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00011"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0012",
+    "type": "Long Stay Flag",
+    "severity": "Info",
+    "message": "Long Stay Flag for Meera Krishnan",
+    "relatedUhid": "UH-2024-00012",
+    "relatedPatientName": "Meera Krishnan",
+    "relatedBedNumber": "GEN-E-04",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:44:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00012"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0013",
+    "type": "Admission Request Pending",
+    "severity": "Warning",
+    "message": "Admission Request Pending for Sanjay Gupta",
+    "relatedUhid": "UH-2024-00013",
+    "relatedPatientName": "Sanjay Gupta",
+    "relatedBedNumber": "GEN-F-05",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:34:19.336Z",
+    "isRead": false,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00013"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0014",
+    "type": "Waitlist Escalation",
+    "severity": "Info",
+    "message": "Waitlist Escalation for Pooja Agarwal",
+    "relatedUhid": "UH-2024-00014",
+    "relatedPatientName": "Pooja Agarwal",
+    "relatedBedNumber": "GEN-G-06",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:24:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00014"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0015",
+    "type": "Critical Vitals",
+    "severity": "Info",
+    "message": "Critical Vitals for Kiran Rao",
+    "relatedUhid": "UH-2024-00015",
+    "relatedPatientName": "Kiran Rao",
+    "relatedBedNumber": "GEN-H-07",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:14:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00015"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0016",
+    "type": "Missed MAR Dose",
+    "severity": "Critical",
+    "message": "Missed MAR Dose for Lakshmi Pillai",
+    "relatedUhid": "UH-2025-00016",
+    "relatedPatientName": "Lakshmi Pillai",
+    "relatedBedNumber": "GEN-I-08",
+    "relatedWardName": "General Female",
+    "timestamp": "2026-06-08T07:04:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00016"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0017",
+    "type": "MAR Allergy Match",
+    "severity": "Info",
+    "message": "MAR Allergy Match for Harish Choudhary",
+    "relatedUhid": "UH-2025-00017",
+    "relatedPatientName": "Harish Choudhary",
+    "relatedBedNumber": "SEMI-B-01",
+    "relatedWardName": "Semi-Private",
+    "timestamp": "2026-06-08T06:54:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00017"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0018",
+    "type": "Discharge Delay",
+    "severity": "Info",
+    "message": "Discharge Delay for Nisha Verma",
+    "relatedUhid": "UH-2025-00018",
+    "relatedPatientName": "Nisha Verma",
+    "relatedBedNumber": "SEMI-C-02",
+    "relatedWardName": "Semi-Private",
+    "timestamp": "2026-06-08T06:44:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00018"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0019",
+    "type": "Long Stay Flag",
+    "severity": "Warning",
+    "message": "Long Stay Flag for Gopal Das",
+    "relatedUhid": "UH-2025-00019",
+    "relatedPatientName": "Gopal Das",
+    "relatedBedNumber": "SEMI-D-03",
+    "relatedWardName": "Semi-Private",
+    "timestamp": "2026-06-08T06:34:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00019"
+    }
+  },
+  {
+    "alertId": "ALT-IPD-0020",
+    "type": "Admission Request Pending",
+    "severity": "Info",
+    "message": "Admission Request Pending for Rekha Banerjee",
+    "relatedUhid": "UH-2025-00020",
+    "relatedPatientName": "Rekha Banerjee",
+    "relatedBedNumber": "SEMI-E-04",
+    "relatedWardName": "Semi-Private",
+    "timestamp": "2026-06-08T06:24:19.336Z",
+    "isRead": true,
+    "actionRequired": "Review patient chart",
+    "contextData": {
+      "admissionId": "ADM-2026-00020"
+    }
+  }
+]

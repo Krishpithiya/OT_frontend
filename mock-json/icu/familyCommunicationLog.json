@@ -1,0 +1,338 @@
+[
+  {
+    "commId": "FC-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "communicatedAt": "2026-06-24T13:41:51.207Z",
+    "communicatedBy": "Nurse Desai",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": true,
+    "codeStatusDiscussed": true,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": true,
+    "consentFor": "Procedure",
+    "familyEmotionalState": "Anxious",
+    "nextCommunicationAt": "2026-06-25T13:41:51.207Z"
+  },
+  {
+    "commId": "FC-002",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "communicatedAt": "2026-06-24T03:41:51.207Z",
+    "communicatedBy": "Nurse Rao",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": true,
+    "codeStatusDiscussed": true,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Distressed",
+    "nextCommunicationAt": "2026-06-25T13:41:51.207Z"
+  },
+  {
+    "commId": "FC-003",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "communicatedAt": "2026-06-23T17:41:51.207Z",
+    "communicatedBy": "Nurse Joshi",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Video Call",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": true,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Distressed",
+    "nextCommunicationAt": "2026-06-25T13:41:51.207Z"
+  },
+  {
+    "commId": "FC-004",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "communicatedAt": "2026-06-23T07:41:51.207Z",
+    "communicatedBy": "Nurse Rao",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Video Call",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": true,
+    "consentFor": "Procedure",
+    "familyEmotionalState": "Anxious",
+    "nextCommunicationAt": "2026-06-25T13:41:51.207Z"
+  },
+  {
+    "commId": "FC-005",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "communicatedAt": "2026-06-22T21:41:51.207Z",
+    "communicatedBy": "Nurse Desai",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "In Person",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Calm and understanding",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-006",
+    "icuEncounterId": "ENC-006",
+    "uhid": "UH-2025-00006",
+    "communicatedAt": "2026-06-22T11:41:51.208Z",
+    "communicatedBy": "Nurse Joshi",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Anxious",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-007",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "communicatedAt": "2026-06-22T01:41:51.208Z",
+    "communicatedBy": "Nurse Rao",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": true,
+    "consentFor": "Procedure",
+    "familyEmotionalState": "Anxious",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-008",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "communicatedAt": "2026-06-21T15:41:51.208Z",
+    "communicatedBy": "Nurse Reddy",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Distressed",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-009",
+    "icuEncounterId": "ENC-003",
+    "uhid": "UH-2025-00003",
+    "communicatedAt": "2026-06-21T05:41:51.208Z",
+    "communicatedBy": "Nurse Desai",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "In Person",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Calm and understanding",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-010",
+    "icuEncounterId": "ENC-004",
+    "uhid": "UH-2025-00004",
+    "communicatedAt": "2026-06-20T19:41:51.208Z",
+    "communicatedBy": "Nurse Reddy",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": true,
+    "consentFor": "Procedure",
+    "familyEmotionalState": "Calm and understanding",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-011",
+    "icuEncounterId": "ENC-005",
+    "uhid": "UH-2025-00005",
+    "communicatedAt": "2026-06-20T09:41:51.208Z",
+    "communicatedBy": "Nurse Rao",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Anxious",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  },
+  {
+    "commId": "FC-012",
+    "icuEncounterId": "ENC-006",
+    "uhid": "UH-2025-00006",
+    "communicatedAt": "2026-06-19T23:41:51.208Z",
+    "communicatedBy": "Nurse Joshi",
+    "communicatedByRole": "ICU Nurse",
+    "mode": "Phone",
+    "familyMembers": [
+      {
+        "name": "Family Member",
+        "relationship": "Spouse",
+        "contact": "9876543210"
+      }
+    ],
+    "conditionUpdate": "Patient remains critically ill but stable",
+    "questionsRaised": "When can we visit?",
+    "responsesGiven": "Visiting hours explained",
+    "goalsOfCareDiscussed": false,
+    "codeStatusDiscussed": null,
+    "codeStatusChangeRequested": false,
+    "palliativeCareDiscussed": false,
+    "spiritualSupportRequested": false,
+    "consentObtained": false,
+    "consentFor": null,
+    "familyEmotionalState": "Distressed",
+    "nextCommunicationAt": "2026-06-25T13:41:51.208Z"
+  }
+]

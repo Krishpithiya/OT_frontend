@@ -1,0 +1,54 @@
+[
+  {
+    "transportId": "TR-001",
+    "caseId": "CASE-001",
+    "fromLocation": "Ward 3A / Bed 12",
+    "toLocation": "OT Holding Bay",
+    "status": "Completed",
+    "requestedBy": "Ward Nurse",
+    "requestedAt": "2026-06-27T06:45:00.000Z",
+    "startedAt": "2026-06-27T07:00:00.000Z",
+    "arrivedAt": "2026-06-27T07:15:00.000Z",
+    "completedAt": "2026-06-27T07:20:00.000Z",
+    "delayReason": null
+  },
+  {
+    "transportId": "TR-002",
+    "caseId": "CASE-002",
+    "fromLocation": "Ward 5B / Bed 4",
+    "toLocation": "OT Holding Bay",
+    "status": "Arrived",
+    "requestedBy": "Ward Nurse",
+    "requestedAt": "2026-06-27T07:30:00.000Z",
+    "startedAt": "2026-06-27T07:45:00.000Z",
+    "arrivedAt": "2026-06-27T08:00:00.000Z",
+    "completedAt": null,
+    "delayReason": null
+  },
+  {
+    "transportId": "TR-003",
+    "caseId": "CASE-008",
+    "fromLocation": "Ward 3B / Bed 9",
+    "toLocation": "OT Holding Bay",
+    "status": "Requested",
+    "requestedBy": "Ward Nurse",
+    "requestedAt": "2026-06-27T08:30:00.000Z",
+    "startedAt": null,
+    "arrivedAt": null,
+    "completedAt": null,
+    "delayReason": "Patient not NPO confirmed"
+  },
+  {
+    "transportId": "TR-004",
+    "caseId": "CASE-009",
+    "fromLocation": "ER / Bed 1",
+    "toLocation": "Emergency OT",
+    "status": "InTransit",
+    "requestedBy": "ER Nurse",
+    "requestedAt": "2026-06-27T11:00:00.000Z",
+    "startedAt": "2026-06-27T11:05:00.000Z",
+    "arrivedAt": null,
+    "completedAt": null,
+    "delayReason": null
+  }
+]

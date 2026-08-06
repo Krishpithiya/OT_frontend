@@ -1,0 +1,7 @@
+[
+  { "id": "STF-001", "name": "Priya Sharma", "role": "Receptionist" },
+  { "id": "STF-002", "name": "Rahul Mehta", "role": "Receptionist" },
+  { "id": "STF-003", "name": "Anita Desai", "role": "Senior Receptionist" },
+  { "id": "STF-004", "name": "Vikram Singh", "role": "Night Shift Reception" },
+  { "id": "STF-005", "name": "Kavita Nair", "role": "Reception Supervisor" }
+]

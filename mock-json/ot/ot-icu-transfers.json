@@ -1,0 +1,22 @@
+[
+  {
+    "transferId": "ICU-001",
+    "caseId": "CASE-003",
+    "destination": "ICU",
+    "bedId": "ICU-12",
+    "handoverNotes": "Post CABG — ventilated, on inotropes",
+    "acceptedBy": "ICU Nurse Priya",
+    "acceptedAt": "2026-06-27T14:00:00.000Z",
+    "transferredAt": "2026-06-27T13:45:00.000Z"
+  },
+  {
+    "transferId": "ICU-002",
+    "caseId": "CASE-005",
+    "destination": "ICU",
+    "bedId": "ICU-08",
+    "handoverNotes": "Post craniotomy — neuro obs",
+    "acceptedBy": null,
+    "acceptedAt": null,
+    "transferredAt": "2026-06-27T12:00:00.000Z"
+  }
+]

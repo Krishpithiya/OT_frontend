@@ -1,0 +1,47 @@
+[
+  {
+    "id": "notif-001",
+    "type": "PREAUTH_QUERY",
+    "title": "Pre-auth query — Priya Sharma",
+    "subtitle": "PA-GJ-2026-11002",
+    "caseId": "PMC-2024-10002",
+    "createdAt": "2026-06-22T12:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "notif-002",
+    "type": "PREAUTH_APPROVED",
+    "title": "Pre-auth approved — Ramesh Kumar",
+    "subtitle": "₹45,200",
+    "caseId": "PMC-2024-10001",
+    "createdAt": "2026-06-21T10:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "notif-003",
+    "type": "CLAIM_UPDATED",
+    "title": "Claim queried — Sunita Verma",
+    "subtitle": "CLM-GJ-2026-22008",
+    "caseId": "PMC-2024-10008",
+    "createdAt": "2026-06-25T09:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "notif-004",
+    "type": "BIS_VERIFIED",
+    "title": "BIS verified — Mohammed Khan",
+    "subtitle": "GJ-WB-120399-001",
+    "caseId": "PMC-2024-10006",
+    "createdAt": "2026-06-18T08:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "notif-005",
+    "type": "CASE_STATUS_CHANGED",
+    "title": "Case PMC-2024-10007 → discharge prep",
+    "subtitle": "Lakshmi Devi",
+    "caseId": "PMC-2024-10007",
+    "createdAt": "2026-06-25T06:00:00.000Z",
+    "read": false
+  }
+]

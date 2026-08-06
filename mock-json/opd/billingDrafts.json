@@ -1,0 +1,392 @@
+[
+  {
+    "billId": "BILL-00001",
+    "uhid": "UH-2024-00001",
+    "appointmentId": "APT-20260608-00001",
+    "consultationId": "CON-00001",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 300,
+        "discountPercent": 0,
+        "finalAmount": 300
+      }
+    ],
+    "subtotal": 300,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 300,
+    "paymentMode": "Cash",
+    "paymentStatus": "Draft",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00002",
+    "uhid": "UH-2024-00002",
+    "appointmentId": "APT-20260608-00002",
+    "consultationId": "CON-00002",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 350,
+        "discountPercent": 0,
+        "finalAmount": 350
+      }
+    ],
+    "subtotal": 350,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 350,
+    "paymentMode": "Card",
+    "paymentStatus": "Collected",
+    "insuranceClaim": null,
+    "collectedAt": "2026-06-08T08:34:02.137Z",
+    "receiptNumber": "RCT-20260608-00002"
+  },
+  {
+    "billId": "BILL-00003",
+    "uhid": "UH-2024-00003",
+    "appointmentId": "APT-20260608-00003",
+    "consultationId": "CON-00003",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 400,
+        "discountPercent": 0,
+        "finalAmount": 400
+      }
+    ],
+    "subtotal": 400,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 400,
+    "paymentMode": "UPI",
+    "paymentStatus": "Insurance Pending",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00004",
+    "uhid": "UH-2024-00004",
+    "appointmentId": "APT-20260608-00004",
+    "consultationId": "CON-00004",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 450,
+        "discountPercent": 0,
+        "finalAmount": 450
+      }
+    ],
+    "subtotal": 450,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 450,
+    "paymentMode": "Insurance",
+    "paymentStatus": "Waived",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00005",
+    "uhid": "UH-2024-00005",
+    "appointmentId": "APT-20260608-00005",
+    "consultationId": "CON-00005",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 500,
+        "discountPercent": 0,
+        "finalAmount": 500
+      }
+    ],
+    "subtotal": 500,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 500,
+    "paymentMode": "Corporate",
+    "paymentStatus": "Draft",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00006",
+    "uhid": "UH-2024-00006",
+    "appointmentId": "APT-20260608-00006",
+    "consultationId": "CON-00006",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 550,
+        "discountPercent": 0,
+        "finalAmount": 550
+      }
+    ],
+    "subtotal": 550,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 550,
+    "paymentMode": "Cash",
+    "paymentStatus": "Collected",
+    "insuranceClaim": null,
+    "collectedAt": "2026-06-08T08:34:02.138Z",
+    "receiptNumber": "RCT-20260608-00006"
+  },
+  {
+    "billId": "BILL-00007",
+    "uhid": "UH-2024-00007",
+    "appointmentId": "APT-20260608-00007",
+    "consultationId": "CON-00007",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 600,
+        "discountPercent": 0,
+        "finalAmount": 600
+      }
+    ],
+    "subtotal": 600,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 600,
+    "paymentMode": "Card",
+    "paymentStatus": "Insurance Pending",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00008",
+    "uhid": "UH-2024-00008",
+    "appointmentId": "APT-20260608-00008",
+    "consultationId": "CON-00008",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 650,
+        "discountPercent": 0,
+        "finalAmount": 650
+      }
+    ],
+    "subtotal": 650,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 650,
+    "paymentMode": "UPI",
+    "paymentStatus": "Waived",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00009",
+    "uhid": "UH-2024-00009",
+    "appointmentId": "APT-20260608-00009",
+    "consultationId": "CON-00009",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 700,
+        "discountPercent": 0,
+        "finalAmount": 700
+      }
+    ],
+    "subtotal": 700,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 700,
+    "paymentMode": "Insurance",
+    "paymentStatus": "Draft",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00010",
+    "uhid": "UH-2024-00010",
+    "appointmentId": "APT-20260608-00010",
+    "consultationId": "CON-00010",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 750,
+        "discountPercent": 0,
+        "finalAmount": 750
+      }
+    ],
+    "subtotal": 750,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 750,
+    "paymentMode": "Corporate",
+    "paymentStatus": "Collected",
+    "insuranceClaim": null,
+    "collectedAt": "2026-06-08T08:34:02.138Z",
+    "receiptNumber": "RCT-20260608-00010"
+  },
+  {
+    "billId": "BILL-00011",
+    "uhid": "UH-2024-00011",
+    "appointmentId": "APT-20260608-00011",
+    "consultationId": "CON-00011",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 800,
+        "discountPercent": 0,
+        "finalAmount": 800
+      }
+    ],
+    "subtotal": 800,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 800,
+    "paymentMode": "Cash",
+    "paymentStatus": "Insurance Pending",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00012",
+    "uhid": "UH-2024-00012",
+    "appointmentId": "APT-20260608-00012",
+    "consultationId": "CON-00012",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 850,
+        "discountPercent": 0,
+        "finalAmount": 850
+      }
+    ],
+    "subtotal": 850,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 850,
+    "paymentMode": "Card",
+    "paymentStatus": "Waived",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00013",
+    "uhid": "UH-2024-00013",
+    "appointmentId": "APT-20260608-00013",
+    "consultationId": "CON-00013",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 900,
+        "discountPercent": 0,
+        "finalAmount": 900
+      }
+    ],
+    "subtotal": 900,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 900,
+    "paymentMode": "UPI",
+    "paymentStatus": "Draft",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  },
+  {
+    "billId": "BILL-00014",
+    "uhid": "UH-2024-00014",
+    "appointmentId": "APT-20260608-00014",
+    "consultationId": "CON-00014",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 950,
+        "discountPercent": 0,
+        "finalAmount": 950
+      }
+    ],
+    "subtotal": 950,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 950,
+    "paymentMode": "Insurance",
+    "paymentStatus": "Collected",
+    "insuranceClaim": null,
+    "collectedAt": "2026-06-08T08:34:02.138Z",
+    "receiptNumber": "RCT-20260608-00014"
+  },
+  {
+    "billId": "BILL-00015",
+    "uhid": "UH-2024-00015",
+    "appointmentId": "APT-20260608-00015",
+    "consultationId": "CON-00015",
+    "lineItems": [
+      {
+        "itemCode": "CONS-GEN",
+        "itemName": "Consultation",
+        "category": "Consultation",
+        "quantity": 1,
+        "unitRate": 1000,
+        "discountPercent": 0,
+        "finalAmount": 1000
+      }
+    ],
+    "subtotal": 1000,
+    "discountTotal": 0,
+    "taxTotal": 0,
+    "grandTotal": 1000,
+    "paymentMode": "Corporate",
+    "paymentStatus": "Insurance Pending",
+    "insuranceClaim": null,
+    "collectedAt": null,
+    "receiptNumber": null
+  }
+]

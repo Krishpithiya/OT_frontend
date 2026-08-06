@@ -1,0 +1,20 @@
+[
+  {
+    "partnerId": "CBW-001",
+    "name": "EcoWaste Treatment Pvt Ltd",
+    "licenceNo": "CPCB/MH/2019/4521",
+    "expiry": "2027-03-31",
+    "contact": "+91 98765 43210",
+    "route": "Main Gate → NH-48 → Treatment Plant",
+    "status": "Valid"
+  },
+  {
+    "partnerId": "CBW-002",
+    "name": "GreenBio Disposal Services",
+    "licenceNo": "CPCB/MH/2020/1187",
+    "expiry": "2026-08-15",
+    "contact": "+91 91234 56789",
+    "route": "Service Road → Industrial Zone",
+    "status": "Expiring Soon"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "assessmentId": "NASS-001",
+    "icuEncounterId": "ENC-012",
+    "uhid": "UH-2025-00012",
+    "assessedAt": "2026-06-23T13:41:51.242Z",
+    "gestationalAgeWeeks": 32,
+    "birthWeightGrams": 1200,
+    "apgar1": 6,
+    "apgar5": 8,
+    "riskScore": "Moderate",
+    "notes": ""
+  },
+  {
+    "assessmentId": "NASS-002",
+    "icuEncounterId": "ENC-013",
+    "uhid": "UH-2025-00013",
+    "assessedAt": "2026-06-23T13:41:51.242Z",
+    "gestationalAgeWeeks": 33,
+    "birthWeightGrams": 1300,
+    "apgar1": 7,
+    "apgar5": 9,
+    "riskScore": "Moderate",
+    "notes": ""
+  },
+  {
+    "assessmentId": "NASS-003",
+    "icuEncounterId": "ENC-014",
+    "uhid": "UH-2025-00014",
+    "assessedAt": "2026-06-23T13:41:51.242Z",
+    "gestationalAgeWeeks": 34,
+    "birthWeightGrams": 1400,
+    "apgar1": 8,
+    "apgar5": 10,
+    "riskScore": "Moderate",
+    "notes": ""
+  },
+  {
+    "assessmentId": "NASS-004",
+    "icuEncounterId": "ENC-015",
+    "uhid": "UH-2025-00015",
+    "assessedAt": "2026-06-23T13:41:51.242Z",
+    "gestationalAgeWeeks": 35,
+    "birthWeightGrams": 1500,
+    "apgar1": 9,
+    "apgar5": 11,
+    "riskScore": "Moderate",
+    "notes": ""
+  }
+]

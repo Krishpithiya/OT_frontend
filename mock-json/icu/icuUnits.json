@@ -1,0 +1,37 @@
+[
+  {
+    "unitId": "UNIT-ICU",
+    "unitName": "Medical ICU",
+    "unitType": "ICU",
+    "totalBeds": 12,
+    "occupiedBeds": 8
+  },
+  {
+    "unitId": "UNIT-HDU",
+    "unitName": "High Dependency Unit",
+    "unitType": "HDU",
+    "totalBeds": 8,
+    "occupiedBeds": 4
+  },
+  {
+    "unitId": "UNIT-NICU",
+    "unitName": "Neonatal ICU",
+    "unitType": "NICU",
+    "totalBeds": 10,
+    "occupiedBeds": 4
+  },
+  {
+    "unitId": "UNIT-CCU",
+    "unitName": "Cardiac Care Unit",
+    "unitType": "CCU",
+    "totalBeds": 6,
+    "occupiedBeds": 2
+  },
+  {
+    "unitId": "UNIT-PICU",
+    "unitName": "Paediatric ICU",
+    "unitType": "PICU",
+    "totalBeds": 8,
+    "occupiedBeds": 3
+  }
+]

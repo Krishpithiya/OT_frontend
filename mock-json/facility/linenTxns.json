@@ -1,0 +1,47 @@
+[
+  {
+    "txnId": "LIN-001",
+    "ward": "HDU Ward 1",
+    "date": "2026-06-25",
+    "issued": 120,
+    "returned": 110,
+    "condemned": 0,
+    "recordedBy": "Laundry Manager"
+  },
+  {
+    "txnId": "LIN-002",
+    "ward": "Maternity Ward 2",
+    "date": "2026-06-25",
+    "issued": 130,
+    "returned": 118,
+    "condemned": 1,
+    "recordedBy": "Laundry Manager"
+  },
+  {
+    "txnId": "LIN-003",
+    "ward": "HDU Ward 3",
+    "date": "2026-06-25",
+    "issued": 140,
+    "returned": 126,
+    "condemned": 0,
+    "recordedBy": "Laundry Manager"
+  },
+  {
+    "txnId": "LIN-004",
+    "ward": "Isolation Ward 4",
+    "date": "2026-06-25",
+    "issued": 150,
+    "returned": 134,
+    "condemned": 1,
+    "recordedBy": "Laundry Manager"
+  },
+  {
+    "txnId": "LIN-005",
+    "ward": "Maternity Ward 5",
+    "date": "2026-06-25",
+    "issued": 160,
+    "returned": 142,
+    "condemned": 0,
+    "recordedBy": "Laundry Manager"
+  }
+]

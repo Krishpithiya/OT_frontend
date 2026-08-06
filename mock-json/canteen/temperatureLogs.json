@@ -1,0 +1,32 @@
+[
+  {
+    "logId": "TL-001",
+    "stage": "Cooking",
+    "ward": "Central Kitchen",
+    "item": "Lunch batch A",
+    "tempC": 72,
+    "recordedAt": "2026-06-24T11:30:00",
+    "recordedBy": "Kitchen Staff",
+    "iotSensor": true
+  },
+  {
+    "logId": "TL-002",
+    "stage": "Dispatch",
+    "ward": "General Ward A",
+    "item": "Trolley GW-A",
+    "tempC": 58,
+    "recordedAt": "2026-06-24T12:00:00",
+    "recordedBy": "Dispatch Team",
+    "iotSensor": false
+  },
+  {
+    "logId": "TL-003",
+    "stage": "Bedside",
+    "ward": "ICU",
+    "item": "Tray ICU-3",
+    "tempC": 55,
+    "recordedAt": "2026-06-24T12:15:00",
+    "recordedBy": "Nurse Meera",
+    "iotSensor": false
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "bedId": "BED-001",
+    "bedNumber": "G1",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-002",
+    "bedNumber": "G2",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-003",
+    "bedNumber": "G3",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-004",
+    "bedNumber": "G4",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-005",
+    "bedNumber": "G5",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00006",
+    "patientName": "Anita Desai"
+  },
+  {
+    "bedId": "BED-006",
+    "bedNumber": "G6",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-007",
+    "bedNumber": "G7",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-008",
+    "bedNumber": "G8",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-009",
+    "bedNumber": "G9",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-010",
+    "bedNumber": "G10",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00011",
+    "patientName": "Arun Menon"
+  },
+  {
+    "bedId": "BED-011",
+    "bedNumber": "G11",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Reserved",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-012",
+    "bedNumber": "G12",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-013",
+    "bedNumber": "G13",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-014",
+    "bedNumber": "G14",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-015",
+    "bedNumber": "G15",
+    "ward": "General Ward A",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00016",
+    "patientName": "Lakshmi Pillai"
+  },
+  {
+    "bedId": "BED-016",
+    "bedNumber": "G1",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-017",
+    "bedNumber": "G2",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-018",
+    "bedNumber": "G3",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-019",
+    "bedNumber": "G4",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-020",
+    "bedNumber": "G5",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00021",
+    "patientName": "Mohammed Ali"
+  },
+  {
+    "bedId": "BED-021",
+    "bedNumber": "G6",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-022",
+    "bedNumber": "G7",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Reserved",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-023",
+    "bedNumber": "G8",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-024",
+    "bedNumber": "G9",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-025",
+    "bedNumber": "G10",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00026",
+    "patientName": "Shalini Rao"
+  },
+  {
+    "bedId": "BED-026",
+    "bedNumber": "G11",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-027",
+    "bedNumber": "G12",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-028",
+    "bedNumber": "G13",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-029",
+    "bedNumber": "G14",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-030",
+    "bedNumber": "G15",
+    "ward": "General Ward B",
+    "category": "General",
+    "ratePerDay": 1500,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar"
+  },
+  {
+    "bedId": "BED-031",
+    "bedNumber": "S1",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-032",
+    "bedNumber": "S2",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-033",
+    "bedNumber": "S3",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Reserved",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-034",
+    "bedNumber": "S4",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-035",
+    "bedNumber": "S5",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00006",
+    "patientName": "Anita Desai"
+  },
+  {
+    "bedId": "BED-036",
+    "bedNumber": "S6",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-037",
+    "bedNumber": "S7",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-038",
+    "bedNumber": "S8",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-039",
+    "bedNumber": "S9",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-040",
+    "bedNumber": "S10",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00011",
+    "patientName": "Arun Menon"
+  },
+  {
+    "bedId": "BED-041",
+    "bedNumber": "S11",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-042",
+    "bedNumber": "S12",
+    "ward": "Semi-Private",
+    "category": "Semi-Private",
+    "ratePerDay": 3500,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-043",
+    "bedNumber": "P1",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-044",
+    "bedNumber": "P2",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Reserved",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-045",
+    "bedNumber": "P3",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00016",
+    "patientName": "Lakshmi Pillai"
+  },
+  {
+    "bedId": "BED-046",
+    "bedNumber": "P4",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-047",
+    "bedNumber": "P5",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-048",
+    "bedNumber": "P6",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-049",
+    "bedNumber": "P7",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-050",
+    "bedNumber": "P8",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00021",
+    "patientName": "Mohammed Ali"
+  },
+  {
+    "bedId": "BED-051",
+    "bedNumber": "P9",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-052",
+    "bedNumber": "P10",
+    "ward": "Private",
+    "category": "Private",
+    "ratePerDay": 6000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-053",
+    "bedNumber": "I1",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-054",
+    "bedNumber": "I2",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-055",
+    "bedNumber": "I3",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Occupied",
+    "patientUhid": "UH-2025-00026",
+    "patientName": "Shalini Rao"
+  },
+  {
+    "bedId": "BED-056",
+    "bedNumber": "I4",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Under Cleaning",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-057",
+    "bedNumber": "I5",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-058",
+    "bedNumber": "I6",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-059",
+    "bedNumber": "I7",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Available",
+    "patientUhid": null,
+    "patientName": null
+  },
+  {
+    "bedId": "BED-060",
+    "bedNumber": "I8",
+    "ward": "ICU",
+    "category": "ICU",
+    "ratePerDay": 12000,
+    "status": "Occupied",
+    "patientUhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar"
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "invoiceId": "CORP-INV-2026-00001",
+    "clientId": "CORP-001",
+    "companyName": "TCS Ltd",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Rajesh Kumar",
+        "uhid": "UH-2024-00001",
+        "visitDate": "2026-05-30",
+        "services": "OPD + Diagnostics",
+        "amount": 16360,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Priya Sharma",
+        "uhid": "UH-2024-00002",
+        "visitDate": "2026-06-05",
+        "services": "OPD + Diagnostics",
+        "amount": 17350,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Amit Patel",
+        "uhid": "UH-2024-00003",
+        "visitDate": "2026-05-30",
+        "services": "OPD + Diagnostics",
+        "amount": 19247,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 713838,
+    "discount": 35692,
+    "gstAmount": 35692,
+    "totalAmount": 713838,
+    "paidAmount": 713838,
+    "outstanding": 0,
+    "status": "Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00002",
+    "clientId": "CORP-002",
+    "companyName": "Infosys",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Priya Sharma",
+        "uhid": "UH-2024-00002",
+        "visitDate": "2026-06-01",
+        "services": "OPD + Diagnostics",
+        "amount": 8228,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Amit Patel",
+        "uhid": "UH-2024-00003",
+        "visitDate": "2026-05-26",
+        "services": "OPD + Diagnostics",
+        "amount": 15301,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Sunita Reddy",
+        "uhid": "UH-2024-00004",
+        "visitDate": "2026-06-05",
+        "services": "OPD + Diagnostics",
+        "amount": 6782,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 672305,
+    "discount": 33615,
+    "gstAmount": 33615,
+    "totalAmount": 672305,
+    "paidAmount": 336153,
+    "outstanding": 336152,
+    "status": "Partially Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00003",
+    "clientId": "CORP-003",
+    "companyName": "Wipro",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Amit Patel",
+        "uhid": "UH-2024-00003",
+        "visitDate": "2026-06-04",
+        "services": "OPD + Diagnostics",
+        "amount": 18523,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Sunita Reddy",
+        "uhid": "UH-2024-00004",
+        "visitDate": "2026-05-21",
+        "services": "OPD + Diagnostics",
+        "amount": 10461,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Vikram Singh",
+        "uhid": "UH-2024-00005",
+        "visitDate": "2026-06-07",
+        "services": "OPD + Diagnostics",
+        "amount": 23969,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 329370,
+    "discount": 16469,
+    "gstAmount": 16469,
+    "totalAmount": 329370,
+    "paidAmount": 0,
+    "outstanding": 329370,
+    "status": "Sent",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00004",
+    "clientId": "CORP-004",
+    "companyName": "Reliance Industries",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Sunita Reddy",
+        "uhid": "UH-2024-00004",
+        "visitDate": "2026-05-26",
+        "services": "OPD + Diagnostics",
+        "amount": 20292,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Vikram Singh",
+        "uhid": "UH-2024-00005",
+        "visitDate": "2026-05-27",
+        "services": "OPD + Diagnostics",
+        "amount": 13964,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Anita Desai",
+        "uhid": "UH-2024-00006",
+        "visitDate": "2026-06-03",
+        "services": "OPD + Diagnostics",
+        "amount": 17359,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 382212,
+    "discount": 19111,
+    "gstAmount": 19111,
+    "totalAmount": 382212,
+    "paidAmount": 382212,
+    "outstanding": 0,
+    "status": "Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00005",
+    "clientId": "CORP-005",
+    "companyName": "HDFC Bank",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Vikram Singh",
+        "uhid": "UH-2024-00005",
+        "visitDate": "2026-06-06",
+        "services": "OPD + Diagnostics",
+        "amount": 16313,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Anita Desai",
+        "uhid": "UH-2024-00006",
+        "visitDate": "2026-05-22",
+        "services": "OPD + Diagnostics",
+        "amount": 9065,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Suresh Iyer",
+        "uhid": "UH-2024-00007",
+        "visitDate": "2026-05-19",
+        "services": "OPD + Diagnostics",
+        "amount": 18561,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 396910,
+    "discount": 19846,
+    "gstAmount": 19846,
+    "totalAmount": 396910,
+    "paidAmount": 198455,
+    "outstanding": 198455,
+    "status": "Partially Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00006",
+    "clientId": "CORP-006",
+    "companyName": "ICICI Bank",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Anita Desai",
+        "uhid": "UH-2024-00006",
+        "visitDate": "2026-05-30",
+        "services": "OPD + Diagnostics",
+        "amount": 22626,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Suresh Iyer",
+        "uhid": "UH-2024-00007",
+        "visitDate": "2026-06-07",
+        "services": "OPD + Diagnostics",
+        "amount": 9508,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Kavita Nair",
+        "uhid": "UH-2024-00008",
+        "visitDate": "2026-05-21",
+        "services": "OPD + Diagnostics",
+        "amount": 11736,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 217935,
+    "discount": 10897,
+    "gstAmount": 10897,
+    "totalAmount": 217935,
+    "paidAmount": 0,
+    "outstanding": 217935,
+    "status": "Sent",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00007",
+    "clientId": "CORP-007",
+    "companyName": "Adani Group",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Suresh Iyer",
+        "uhid": "UH-2024-00007",
+        "visitDate": "2026-06-02",
+        "services": "OPD + Diagnostics",
+        "amount": 20619,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Kavita Nair",
+        "uhid": "UH-2024-00008",
+        "visitDate": "2026-05-27",
+        "services": "OPD + Diagnostics",
+        "amount": 15845,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Rahul Mehta",
+        "uhid": "UH-2024-00009",
+        "visitDate": "2026-06-04",
+        "services": "OPD + Diagnostics",
+        "amount": 13623,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 205907,
+    "discount": 10295,
+    "gstAmount": 10295,
+    "totalAmount": 205907,
+    "paidAmount": 205907,
+    "outstanding": 0,
+    "status": "Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  },
+  {
+    "invoiceId": "CORP-INV-2026-00008",
+    "clientId": "CORP-008",
+    "companyName": "L&T",
+    "invoicePeriodFrom": "2026-05-09",
+    "invoicePeriodTo": "2026-06-08",
+    "invoiceDate": "2026-06-03",
+    "dueDate": "2026-07-03",
+    "lineItems": [
+      {
+        "patientName": "Kavita Nair",
+        "uhid": "UH-2024-00008",
+        "visitDate": "2026-06-01",
+        "services": "OPD + Diagnostics",
+        "amount": 8277,
+        "employeeId": "EMP-2000"
+      },
+      {
+        "patientName": "Rahul Mehta",
+        "uhid": "UH-2024-00009",
+        "visitDate": "2026-05-24",
+        "services": "OPD + Diagnostics",
+        "amount": 23752,
+        "employeeId": "EMP-2001"
+      },
+      {
+        "patientName": "Deepa Joshi",
+        "uhid": "UH-2024-00010",
+        "visitDate": "2026-06-06",
+        "services": "OPD + Diagnostics",
+        "amount": 6123,
+        "employeeId": "EMP-2002"
+      }
+    ],
+    "subtotal": 693542,
+    "discount": 34677,
+    "gstAmount": 34677,
+    "totalAmount": 693542,
+    "paidAmount": 346771,
+    "outstanding": 346771,
+    "status": "Partially Paid",
+    "paymentTerms": "30 days",
+    "notes": ""
+  }
+]

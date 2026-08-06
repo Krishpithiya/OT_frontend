@@ -1,0 +1,482 @@
+[
+  {
+    "serviceCode": "CONS-GEN-001",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 300,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-002",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 650,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-003",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 250,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-004",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 250,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-005",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 700,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "INJ-IM-006",
+    "serviceName": "IM Injection",
+    "category": "Injection",
+    "baseRate": 80,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CBC-007",
+    "serviceName": "Complete Blood Count",
+    "category": "Investigation",
+    "baseRate": 400,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "LFT-008",
+    "serviceName": "Liver Function Test",
+    "category": "Investigation",
+    "baseRate": 550,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "RFT-009",
+    "serviceName": "Renal Function Test",
+    "category": "Investigation",
+    "baseRate": 550,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "XRAY-010",
+    "serviceName": "X-Ray Chest PA",
+    "category": "Investigation",
+    "baseRate": 600,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "USG-ABD-011",
+    "serviceName": "USG Abdomen",
+    "category": "Investigation",
+    "baseRate": 800,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-GEN-012",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 350,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-013",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 700,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-014",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 300,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-015",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 300,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-016",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "INJ-IM-017",
+    "serviceName": "IM Injection",
+    "category": "Injection",
+    "baseRate": 130,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CBC-018",
+    "serviceName": "Complete Blood Count",
+    "category": "Investigation",
+    "baseRate": 450,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "LFT-019",
+    "serviceName": "Liver Function Test",
+    "category": "Investigation",
+    "baseRate": 600,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "RFT-020",
+    "serviceName": "Renal Function Test",
+    "category": "Investigation",
+    "baseRate": 600,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "XRAY-021",
+    "serviceName": "X-Ray Chest PA",
+    "category": "Investigation",
+    "baseRate": 400,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "USG-ABD-022",
+    "serviceName": "USG Abdomen",
+    "category": "Investigation",
+    "baseRate": 850,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-GEN-023",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 400,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-024",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 750,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-025",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 350,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-026",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 100,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-027",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 550,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "INJ-IM-028",
+    "serviceName": "IM Injection",
+    "category": "Injection",
+    "baseRate": 180,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CBC-029",
+    "serviceName": "Complete Blood Count",
+    "category": "Investigation",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "LFT-030",
+    "serviceName": "Liver Function Test",
+    "category": "Investigation",
+    "baseRate": 650,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "RFT-031",
+    "serviceName": "Renal Function Test",
+    "category": "Investigation",
+    "baseRate": 400,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "XRAY-032",
+    "serviceName": "X-Ray Chest PA",
+    "category": "Investigation",
+    "baseRate": 450,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "USG-ABD-033",
+    "serviceName": "USG Abdomen",
+    "category": "Investigation",
+    "baseRate": 900,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-GEN-034",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 450,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-035",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 800,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-036",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 150,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-037",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 150,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-038",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 600,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "INJ-IM-039",
+    "serviceName": "IM Injection",
+    "category": "Injection",
+    "baseRate": 230,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CBC-040",
+    "serviceName": "Complete Blood Count",
+    "category": "Investigation",
+    "baseRate": 550,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "LFT-041",
+    "serviceName": "Liver Function Test",
+    "category": "Investigation",
+    "baseRate": 450,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "RFT-042",
+    "serviceName": "Renal Function Test",
+    "category": "Investigation",
+    "baseRate": 450,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "XRAY-043",
+    "serviceName": "X-Ray Chest PA",
+    "category": "Investigation",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "USG-ABD-044",
+    "serviceName": "USG Abdomen",
+    "category": "Investigation",
+    "baseRate": 950,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-GEN-045",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-046",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 600,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-047",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 200,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-048",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 200,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-049",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 650,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "INJ-IM-050",
+    "serviceName": "IM Injection",
+    "category": "Injection",
+    "baseRate": 280,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CBC-051",
+    "serviceName": "Complete Blood Count",
+    "category": "Investigation",
+    "baseRate": 350,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "LFT-052",
+    "serviceName": "Liver Function Test",
+    "category": "Investigation",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "RFT-053",
+    "serviceName": "Renal Function Test",
+    "category": "Investigation",
+    "baseRate": 500,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "XRAY-054",
+    "serviceName": "X-Ray Chest PA",
+    "category": "Investigation",
+    "baseRate": 550,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "USG-ABD-055",
+    "serviceName": "USG Abdomen",
+    "category": "Investigation",
+    "baseRate": 1000,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-GEN-056",
+    "serviceName": "General Consultation",
+    "category": "Consultation",
+    "baseRate": 300,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "CONS-SPEC-057",
+    "serviceName": "Specialist Consultation",
+    "category": "Consultation",
+    "baseRate": 650,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "ECG-058",
+    "serviceName": "ECG",
+    "category": "ECG",
+    "baseRate": 250,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-S-059",
+    "serviceName": "Small Dressing",
+    "category": "Dressing",
+    "baseRate": 250,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  },
+  {
+    "serviceCode": "DRESS-L-060",
+    "serviceName": "Large Dressing",
+    "category": "Dressing",
+    "baseRate": 700,
+    "hsnCode": "9993",
+    "taxPercent": 0
+  }
+]

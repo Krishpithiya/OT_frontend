@@ -1,0 +1,41 @@
+[
+  {
+    "complaintId": "CMP-001",
+    "receivedOn": "2026-06-20",
+    "patientName": "Rajesh Kumar",
+    "uhid": "UH-2026-00142",
+    "category": "Wait time",
+    "description": "Long wait in OPD queue",
+    "stage": "Acknowledged",
+    "assignedTo": "Front Desk Lead",
+    "acknowledgedOn": "2026-06-20",
+    "resolvedOn": null,
+    "satisfactionScore": null
+  },
+  {
+    "complaintId": "CMP-002",
+    "receivedOn": "2026-06-18",
+    "patientName": "Priya Sharma",
+    "uhid": "UH-2026-00089",
+    "category": "Billing",
+    "description": "Discharge bill discrepancy",
+    "stage": "In Progress",
+    "assignedTo": "Quality Officer",
+    "acknowledgedOn": "2026-06-18",
+    "resolvedOn": null,
+    "satisfactionScore": null
+  },
+  {
+    "complaintId": "CMP-003",
+    "receivedOn": "2026-06-10",
+    "patientName": "Amit Patel",
+    "uhid": "UH-2026-00055",
+    "category": "Nursing care",
+    "description": "Delayed medication administration",
+    "stage": "Resolved",
+    "assignedTo": "Nurse Manager",
+    "acknowledgedOn": "2026-06-10",
+    "resolvedOn": "2026-06-14",
+    "satisfactionScore": 4
+  }
+]

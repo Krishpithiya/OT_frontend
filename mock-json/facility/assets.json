@@ -1,0 +1,167 @@
+[
+  {
+    "assetId": "AST-0001",
+    "name": "MRI Scanner 1.5T",
+    "category": "Biomedical",
+    "location": "Radiology Block",
+    "serialNo": "SN-2020-1000",
+    "amcVendorId": "VND-001",
+    "status": "Active",
+    "purchaseDate": "2020-01-15",
+    "isRadiationEquipment": true
+  },
+  {
+    "assetId": "AST-0002",
+    "name": "CT Scanner 128-slice",
+    "category": "Biomedical",
+    "location": "Radiology Block",
+    "serialNo": "SN-2021-1001",
+    "amcVendorId": "VND-002",
+    "status": "Active",
+    "purchaseDate": "2021-02-15",
+    "isRadiationEquipment": true
+  },
+  {
+    "assetId": "AST-0003",
+    "name": "Ventilator ICU-01",
+    "category": "Biomedical",
+    "location": "ICU",
+    "serialNo": "SN-2022-1002",
+    "amcVendorId": "VND-003",
+    "status": "Active",
+    "purchaseDate": "2022-03-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0004",
+    "name": "Patient Monitor Ward-A",
+    "category": "Biomedical",
+    "location": "General Ward A",
+    "serialNo": "SN-2023-1003",
+    "amcVendorId": "VND-004",
+    "status": "Active",
+    "purchaseDate": "2023-04-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0005",
+    "name": "Defibrillator ER",
+    "category": "Biomedical",
+    "location": "ER",
+    "serialNo": "SN-2024-1004",
+    "amcVendorId": "VND-001",
+    "status": "Active",
+    "purchaseDate": "2020-05-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0006",
+    "name": "X-Ray Machine",
+    "category": "Radiation",
+    "location": "Radiology",
+    "serialNo": "SN-2020-1005",
+    "amcVendorId": "VND-002",
+    "status": "Active",
+    "purchaseDate": "2021-06-15",
+    "isRadiationEquipment": true
+  },
+  {
+    "assetId": "AST-0007",
+    "name": "C-Arm OT-1",
+    "category": "Radiation",
+    "location": "OT Complex",
+    "serialNo": "SN-2021-1006",
+    "amcVendorId": "VND-003",
+    "status": "Breakdown",
+    "purchaseDate": "2022-07-15",
+    "isRadiationEquipment": true
+  },
+  {
+    "assetId": "AST-0008",
+    "name": "Central AC Plant",
+    "category": "Equipment",
+    "location": "Basement Plant",
+    "serialNo": "SN-2022-1007",
+    "amcVendorId": "VND-004",
+    "status": "Active",
+    "purchaseDate": "2023-08-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0009",
+    "name": "Diesel Generator 500kVA",
+    "category": "Equipment",
+    "location": "Power House",
+    "serialNo": "SN-2023-1008",
+    "amcVendorId": "VND-001",
+    "status": "Under Maintenance",
+    "purchaseDate": "2020-09-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0010",
+    "name": "Oxygen Manifold",
+    "category": "Equipment",
+    "location": "Oxygen Plant",
+    "serialNo": "SN-2024-1009",
+    "amcVendorId": "VND-002",
+    "status": "Active",
+    "purchaseDate": "2021-01-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0011",
+    "name": "Ambulance A-01",
+    "category": "Vehicle",
+    "location": "Ambulance Bay",
+    "serialNo": "SN-2020-1010",
+    "amcVendorId": null,
+    "status": "Active",
+    "purchaseDate": "2022-02-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0012",
+    "name": "Housekeeping Trolley",
+    "category": "Furniture",
+    "location": "HK Store",
+    "serialNo": "SN-2021-1011",
+    "amcVendorId": null,
+    "status": "Active",
+    "purchaseDate": "2023-03-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0013",
+    "name": "Nurse Station Desk",
+    "category": "Furniture",
+    "location": "Ward B",
+    "serialNo": "SN-2022-1012",
+    "amcVendorId": null,
+    "status": "Active",
+    "purchaseDate": "2020-04-15",
+    "isRadiationEquipment": false
+  },
+  {
+    "assetId": "AST-0014",
+    "name": "Linac Simulator",
+    "category": "Radiation",
+    "location": "Radiation Oncology",
+    "serialNo": "SN-2023-1013",
+    "amcVendorId": null,
+    "status": "Active",
+    "purchaseDate": "2021-05-15",
+    "isRadiationEquipment": true
+  },
+  {
+    "assetId": "AST-0015",
+    "name": "Dialysis Machine",
+    "category": "Biomedical",
+    "location": "Nephrology",
+    "serialNo": "SN-2024-1014",
+    "amcVendorId": null,
+    "status": "Active",
+    "purchaseDate": "2022-06-15",
+    "isRadiationEquipment": false
+  }
+]

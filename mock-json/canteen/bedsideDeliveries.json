@@ -1,0 +1,13 @@
+[
+  {
+    "deliveryId": "BD-001",
+    "orderId": "DO-002",
+    "uhid": "UHID-10089",
+    "patientName": "Sunita Devi",
+    "ward": "ICU",
+    "intakePercent": 45,
+    "wasteNotes": "Half portion refused, nausea",
+    "deliveredAt": "2026-06-24T12:20:00",
+    "deliveredBy": "Nurse Meera"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "logId": "LOG-001",
+    "logDate": "2026-06-24",
+    "ward": "Ward A",
+    "shift": "Morning",
+    "weights": { "Yellow": 12.5, "Red": 2.1, "Blue": 0.8, "White": 4.2 },
+    "recordedBy": "Nurse Priya",
+    "recordedAt": "2026-06-24T08:30:00"
+  },
+  {
+    "logId": "LOG-002",
+    "logDate": "2026-06-24",
+    "ward": "Ward B",
+    "shift": "Morning",
+    "weights": { "Yellow": 9.8, "Red": 1.5, "Blue": 0.5, "White": 3.1 },
+    "recordedBy": "HK Staff Ravi",
+    "recordedAt": "2026-06-24T09:00:00"
+  },
+  {
+    "logId": "LOG-003",
+    "logDate": "2026-06-23",
+    "ward": "OT-1",
+    "shift": "Afternoon",
+    "weights": { "Yellow": 6.2, "Red": 3.4, "Blue": 0.2, "White": 1.8 },
+    "recordedBy": "Nurse Anjali",
+    "recordedAt": "2026-06-23T14:15:00"
+  }
+]

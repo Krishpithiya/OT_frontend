@@ -1,0 +1,14 @@
+[
+  {
+    "checklistId": "FS-001",
+    "auditDate": "2026-06-24",
+    "auditor": "Kitchen Supervisor Anita",
+    "premisesScore": 88,
+    "items": [
+      { "itemId": "F1", "category": "Premises", "description": "Floors clean and dry", "status": "Pass", "notes": "" },
+      { "itemId": "F2", "category": "Handlers", "description": "Hair nets and gloves worn", "status": "Pass", "notes": "" },
+      { "itemId": "F3", "category": "Pest Control", "description": "No signs of infestation", "status": "Pass", "notes": "" },
+      { "itemId": "F4", "category": "Water Quality", "description": "RO water TDS within limit", "status": "Fail", "notes": "Retest scheduled" }
+    ]
+  }
+]

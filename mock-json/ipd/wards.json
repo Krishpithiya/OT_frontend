@@ -1,0 +1,170 @@
+[
+  {
+    "wardId": "W-GEN-M",
+    "wardName": "General Male",
+    "wardType": "General",
+    "totalBeds": 12,
+    "occupiedBeds": 6,
+    "cleaningBeds": 0,
+    "reservedBeds": 1,
+    "blockedBeds": 0,
+    "floorNumber": 2,
+    "wingName": "East",
+    "chargePerDay": 1500,
+    "headNurseId": "NRS-IPD-001",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 50
+  },
+  {
+    "wardId": "W-GEN-F",
+    "wardName": "General Female",
+    "wardType": "General",
+    "totalBeds": 12,
+    "occupiedBeds": 7,
+    "cleaningBeds": 1,
+    "reservedBeds": 0,
+    "blockedBeds": 0,
+    "floorNumber": 2,
+    "wingName": "West",
+    "chargePerDay": 1500,
+    "headNurseId": "NRS-IPD-002",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 58
+  },
+  {
+    "wardId": "W-SEMI",
+    "wardName": "Semi-Private",
+    "wardType": "Semi-Private",
+    "totalBeds": 10,
+    "occupiedBeds": 7,
+    "cleaningBeds": 0,
+    "reservedBeds": 0,
+    "blockedBeds": 0,
+    "floorNumber": 3,
+    "wingName": "North",
+    "chargePerDay": 3500,
+    "headNurseId": "NRS-IPD-003",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 70
+  },
+  {
+    "wardId": "W-PRIV",
+    "wardName": "Private",
+    "wardType": "Private",
+    "totalBeds": 8,
+    "occupiedBeds": 4,
+    "cleaningBeds": 1,
+    "reservedBeds": 1,
+    "blockedBeds": 0,
+    "floorNumber": 4,
+    "wingName": "South",
+    "chargePerDay": 6000,
+    "headNurseId": "NRS-IPD-004",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 50
+  },
+  {
+    "wardId": "W-ICU",
+    "wardName": "ICU",
+    "wardType": "ICU",
+    "totalBeds": 10,
+    "occupiedBeds": 6,
+    "cleaningBeds": 0,
+    "reservedBeds": 0,
+    "blockedBeds": 0,
+    "floorNumber": 5,
+    "wingName": "Critical",
+    "chargePerDay": 12000,
+    "headNurseId": "NRS-IPD-005",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 60
+  },
+  {
+    "wardId": "W-HDU",
+    "wardName": "HDU",
+    "wardType": "HDU",
+    "totalBeds": 8,
+    "occupiedBeds": 5,
+    "cleaningBeds": 1,
+    "reservedBeds": 0,
+    "blockedBeds": 0,
+    "floorNumber": 5,
+    "wingName": "Critical",
+    "chargePerDay": 8000,
+    "headNurseId": "NRS-IPD-006",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 63
+  },
+  {
+    "wardId": "W-PAED",
+    "wardName": "Paediatric",
+    "wardType": "Paediatric",
+    "totalBeds": 10,
+    "occupiedBeds": 5,
+    "cleaningBeds": 0,
+    "reservedBeds": 1,
+    "blockedBeds": 0,
+    "floorNumber": 3,
+    "wingName": "East",
+    "chargePerDay": 2000,
+    "headNurseId": "NRS-IPD-007",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 50
+  },
+  {
+    "wardId": "W-MAT",
+    "wardName": "Maternity",
+    "wardType": "Maternity",
+    "totalBeds": 10,
+    "occupiedBeds": 6,
+    "cleaningBeds": 1,
+    "reservedBeds": 0,
+    "blockedBeds": 0,
+    "floorNumber": 4,
+    "wingName": "East",
+    "chargePerDay": 2500,
+    "headNurseId": "NRS-IPD-008",
+    "assignedDoctorIds": [
+      "DR-001",
+      "DR-002",
+      "DR-003"
+    ],
+    "status": "Active",
+    "currentLoad": 60
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "capaId": "CAPA-001",
+    "title": "Revise handoff checklist",
+    "description": "Update SBAR template for ward transfers",
+    "owner": "Kavita Pillai",
+    "dueDate": "2026-07-02",
+    "priority": "High",
+    "status": "In Progress",
+    "linkedIncidentId": "QI-00002",
+    "linkedNcrId": null,
+    "linkedRcaId": "RCA-002",
+    "evidenceNote": "",
+    "closedOn": null
+  },
+  {
+    "capaId": "CAPA-002",
+    "title": "Alarm management training",
+    "description": "Mandatory session for ICU nurses",
+    "owner": "Dr. Nair",
+    "dueDate": "2026-06-22",
+    "priority": "High",
+    "status": "Overdue",
+    "linkedIncidentId": "QI-00005",
+    "linkedNcrId": null,
+    "linkedRcaId": null,
+    "evidenceNote": "",
+    "closedOn": null
+  },
+  {
+    "capaId": "CAPA-003",
+    "title": "Visitor policy signage",
+    "description": "Install signage at all entry points",
+    "owner": "Security Head",
+    "dueDate": "2026-07-09",
+    "priority": "Medium",
+    "status": "Open",
+    "linkedIncidentId": null,
+    "linkedNcrId": "NCR-001",
+    "linkedRcaId": null,
+    "evidenceNote": "",
+    "closedOn": null
+  },
+  {
+    "capaId": "CAPA-004",
+    "title": "Medication barcode audit",
+    "description": "Weekly spot checks IPSG Goal 3",
+    "owner": "Chief Pharmacist",
+    "dueDate": "2026-06-30",
+    "priority": "Medium",
+    "status": "In Progress",
+    "linkedIncidentId": null,
+    "linkedNcrId": null,
+    "linkedRcaId": null,
+    "evidenceNote": "Pilot started in Ward A",
+    "closedOn": null
+  }
+]

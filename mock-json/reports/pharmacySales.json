@@ -1,0 +1,134 @@
+[
+  {
+    "month": "2025-07",
+    "monthLabel": "Jul 2025",
+    "opdPharmacySales": 4018153,
+    "ipdPharmacySales": 3374385,
+    "retailCounterSales": 1108112,
+    "totalSales": 8500650,
+    "grossMarginPercent": 21,
+    "genericSubstitutionPercent": 55,
+    "highValueDrugSales": 726787
+  },
+  {
+    "month": "2025-08",
+    "monthLabel": "Aug 2025",
+    "opdPharmacySales": 4406201,
+    "ipdPharmacySales": 4074183,
+    "retailCounterSales": 2080921,
+    "totalSales": 10561305,
+    "grossMarginPercent": 17.7,
+    "genericSubstitutionPercent": 55,
+    "highValueDrugSales": 470449
+  },
+  {
+    "month": "2025-09",
+    "monthLabel": "Sep 2025",
+    "opdPharmacySales": 3639617,
+    "ipdPharmacySales": 4551906,
+    "retailCounterSales": 1336800,
+    "totalSales": 9528323,
+    "grossMarginPercent": 18.4,
+    "genericSubstitutionPercent": 48,
+    "highValueDrugSales": 1415019
+  },
+  {
+    "month": "2025-10",
+    "monthLabel": "Oct 2025",
+    "opdPharmacySales": 4610278,
+    "ipdPharmacySales": 5137630,
+    "retailCounterSales": 1903871,
+    "totalSales": 11651779,
+    "grossMarginPercent": 13,
+    "genericSubstitutionPercent": 39,
+    "highValueDrugSales": 659887
+  },
+  {
+    "month": "2025-11",
+    "monthLabel": "Nov 2025",
+    "opdPharmacySales": 3999064,
+    "ipdPharmacySales": 4255307,
+    "retailCounterSales": 1299658,
+    "totalSales": 9554029,
+    "grossMarginPercent": 19.8,
+    "genericSubstitutionPercent": 47,
+    "highValueDrugSales": 1684944
+  },
+  {
+    "month": "2025-12",
+    "monthLabel": "Dec 2025",
+    "opdPharmacySales": 3030235,
+    "ipdPharmacySales": 3857948,
+    "retailCounterSales": 1612670,
+    "totalSales": 8500853,
+    "grossMarginPercent": 22,
+    "genericSubstitutionPercent": 56,
+    "highValueDrugSales": 493402
+  },
+  {
+    "month": "2026-01",
+    "monthLabel": "Jan 2026",
+    "opdPharmacySales": 4224826,
+    "ipdPharmacySales": 3972558,
+    "retailCounterSales": 1263459,
+    "totalSales": 9460843,
+    "grossMarginPercent": 12.7,
+    "genericSubstitutionPercent": 52,
+    "highValueDrugSales": 1239604
+  },
+  {
+    "month": "2026-02",
+    "monthLabel": "Feb 2026",
+    "opdPharmacySales": 4712233,
+    "ipdPharmacySales": 3332698,
+    "retailCounterSales": 1815086,
+    "totalSales": 9860017,
+    "grossMarginPercent": 14.4,
+    "genericSubstitutionPercent": 59,
+    "highValueDrugSales": 1362693
+  },
+  {
+    "month": "2026-03",
+    "monthLabel": "Mar 2026",
+    "opdPharmacySales": 2921983,
+    "ipdPharmacySales": 4612452,
+    "retailCounterSales": 930499,
+    "totalSales": 8464934,
+    "grossMarginPercent": 18.7,
+    "genericSubstitutionPercent": 54,
+    "highValueDrugSales": 1223444
+  },
+  {
+    "month": "2026-04",
+    "monthLabel": "Apr 2026",
+    "opdPharmacySales": 4176555,
+    "ipdPharmacySales": 3409761,
+    "retailCounterSales": 1605299,
+    "totalSales": 9191615,
+    "grossMarginPercent": 17.6,
+    "genericSubstitutionPercent": 40,
+    "highValueDrugSales": 1460572
+  },
+  {
+    "month": "2026-05",
+    "monthLabel": "May 2026",
+    "opdPharmacySales": 2840308,
+    "ipdPharmacySales": 4691843,
+    "retailCounterSales": 1650404,
+    "totalSales": 9182555,
+    "grossMarginPercent": 19,
+    "genericSubstitutionPercent": 39,
+    "highValueDrugSales": 1719098
+  },
+  {
+    "month": "2026-06",
+    "monthLabel": "Jun 2026",
+    "opdPharmacySales": 4051773,
+    "ipdPharmacySales": 5021507,
+    "retailCounterSales": 1008545,
+    "totalSales": 10081825,
+    "grossMarginPercent": 15.6,
+    "genericSubstitutionPercent": 37,
+    "highValueDrugSales": 680838
+  }
+]

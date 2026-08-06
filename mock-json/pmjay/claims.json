@@ -1,0 +1,85 @@
+[
+  {
+    "claimId": "CLM-GJ-2026-22008",
+    "caseId": "PMC-2024-10008",
+    "beneficiaryId": "GJ-WB-120400-001",
+    "patientName": "Sunita Verma",
+    "uhid": "UH-2024-00010",
+    "preAuthId": "PA-GJ-2026-11008",
+    "hbpCode": "HBP2008",
+    "packageName": "Cataract Surgery",
+    "claimAmount": 15000,
+    "approvedAmount": null,
+    "status": "QUERIED",
+    "submittedAt": "2026-06-24T16:00:00.000Z",
+    "timeline": [
+      {
+        "status": "SUBMITTED",
+        "at": "2026-06-24T16:00:00.000Z"
+      },
+      {
+        "status": "UNDER_REVIEW",
+        "at": "2026-06-24T18:00:00.000Z"
+      },
+      {
+        "status": "QUERIED",
+        "at": "2026-06-25T09:00:00.000Z"
+      }
+    ],
+    "queryReason": "Discharge summary page 2 missing"
+  },
+  {
+    "claimId": "CLM-GJ-2026-22010",
+    "caseId": "PMC-2024-10010",
+    "beneficiaryId": "GJ-WB-120402-001",
+    "patientName": "Geeta Patel",
+    "uhid": "UH-2024-00012",
+    "preAuthId": "PA-GJ-2026-11010",
+    "hbpCode": "HBP2003",
+    "packageName": "Laparoscopic Appendectomy",
+    "claimAmount": 45200,
+    "approvedAmount": 45200,
+    "status": "SETTLED",
+    "submittedAt": "2026-06-15T10:00:00.000Z",
+    "timeline": [
+      {
+        "status": "SUBMITTED",
+        "at": "2026-06-15T10:00:00.000Z"
+      },
+      {
+        "status": "APPROVED",
+        "at": "2026-06-16T10:00:00.000Z"
+      },
+      {
+        "status": "SETTLED",
+        "at": "2026-06-18T14:00:00.000Z"
+      }
+    ],
+    "queryReason": null
+  },
+  {
+    "claimId": "CLM-GJ-2026-22013",
+    "caseId": "PMC-2024-10013",
+    "beneficiaryId": "GJ-WB-120397-001",
+    "patientName": "Harish Joshi",
+    "uhid": "UH-2024-00015",
+    "preAuthId": "PA-GJ-2026-11013",
+    "hbpCode": "HBP2001",
+    "packageName": "Coronary Angiography",
+    "claimAmount": 18500,
+    "approvedAmount": null,
+    "status": "UNDER_REVIEW",
+    "submittedAt": "2026-06-25T08:00:00.000Z",
+    "timeline": [
+      {
+        "status": "SUBMITTED",
+        "at": "2026-06-25T08:00:00.000Z"
+      },
+      {
+        "status": "UNDER_REVIEW",
+        "at": "2026-06-25T09:30:00.000Z"
+      }
+    ],
+    "queryReason": null
+  }
+]

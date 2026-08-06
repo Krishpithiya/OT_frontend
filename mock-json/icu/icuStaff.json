@@ -1,0 +1,124 @@
+[
+  {
+    "staffId": "DOC-001",
+    "name": "Dr. Sharma",
+    "role": "Neonatologist",
+    "unitAssignment": [
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "DOC-002",
+    "name": "Dr. Patel",
+    "role": "Neonatologist",
+    "unitAssignment": [
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "DOC-003",
+    "name": "Dr. Iyer",
+    "role": "ICU Doctor",
+    "unitAssignment": [
+      "ICU",
+      "HDU"
+    ]
+  },
+  {
+    "staffId": "DOC-004",
+    "name": "Dr. Nair",
+    "role": "ICU Doctor",
+    "unitAssignment": [
+      "ICU",
+      "HDU"
+    ]
+  },
+  {
+    "staffId": "DOC-005",
+    "name": "Dr. Gupta",
+    "role": "ICU Doctor",
+    "unitAssignment": [
+      "ICU",
+      "HDU"
+    ]
+  },
+  {
+    "staffId": "NRS-001",
+    "name": "Nurse Desai",
+    "role": "Charge Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "NRS-002",
+    "name": "Nurse Reddy",
+    "role": "ICU Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "NRS-003",
+    "name": "Nurse Joshi",
+    "role": "ICU Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "NRS-004",
+    "name": "Nurse Mehta",
+    "role": "ICU Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "NRS-005",
+    "name": "Nurse Agarwal",
+    "role": "ICU Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "NRS-006",
+    "name": "Nurse Rao",
+    "role": "ICU Nurse",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  },
+  {
+    "staffId": "RT-001",
+    "name": "RT Kumar",
+    "role": "Respiratory Therapist",
+    "unitAssignment": [
+      "ICU",
+      "HDU"
+    ]
+  },
+  {
+    "staffId": "BIL-001",
+    "name": "Billing Coordinator Singh",
+    "role": "Billing Coordinator",
+    "unitAssignment": [
+      "ICU",
+      "HDU",
+      "NICU"
+    ]
+  }
+]

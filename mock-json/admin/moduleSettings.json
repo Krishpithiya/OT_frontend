@@ -1,0 +1,347 @@
+[
+  {
+    "moduleId": "MOD-REC",
+    "moduleName": "Reception",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "System Admin",
+      "IT Admin",
+      "Security Officer",
+      "Super Admin"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/reception",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-OPD",
+    "moduleName": "OPD",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "IT Admin",
+      "Security Officer",
+      "Super Admin",
+      "Support Desk"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/opd",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-IPD",
+    "moduleName": "IPD",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Security Officer",
+      "Super Admin",
+      "Support Desk",
+      "Hospital Administrator"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/ipd",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-LAB",
+    "moduleName": "Lab",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Super Admin",
+      "Support Desk",
+      "Hospital Administrator",
+      "Medical Director"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/lab",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-RAD",
+    "moduleName": "Radiology",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Support Desk",
+      "Hospital Administrator",
+      "Medical Director",
+      "Nursing Superintendent"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/radiology",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-PHR",
+    "moduleName": "Pharmacy",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Hospital Administrator",
+      "Medical Director",
+      "Nursing Superintendent",
+      "HOD Clinical"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/pharmacy",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-BIL",
+    "moduleName": "Billing",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Medical Director",
+      "Nursing Superintendent",
+      "HOD Clinical",
+      "Reception Supervisor"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/billing",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-RPT",
+    "moduleName": "Reports",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Nursing Superintendent",
+      "HOD Clinical",
+      "Reception Supervisor",
+      "Billing Manager"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/reports",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-ADM",
+    "moduleName": "Sysadmin",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "HOD Clinical",
+      "Reception Supervisor",
+      "Billing Manager",
+      "Lab Incharge"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/admin",
+    "printEnabled": false,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-ABDM",
+    "moduleName": "ABDM",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "System Admin",
+      "IT Admin",
+      "Super Admin"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/abdm/dashboard",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-PMJAY",
+    "moduleName": "PM-JAY",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "System Admin",
+      "Billing Manager",
+      "Reception Supervisor"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/pmjay/dashboard",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-QLT",
+    "moduleName": "Quality",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Super Admin",
+      "Hospital Administrator",
+      "Medical Director"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/quality",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-HR",
+    "moduleName": "HR",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Super Admin",
+      "Hospital Administrator"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/hr",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-FAC",
+    "moduleName": "Facility",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Hospital Administrator",
+      "IT Admin"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/facility",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-ICU",
+    "moduleName": "ICU / NICU",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Medical Director",
+      "Nursing Superintendent",
+      "HOD Clinical"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/icu/dashboard",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-OT",
+    "moduleName": "OT",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Medical Director",
+      "HOD Clinical",
+      "Nursing Superintendent"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/ot",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-BMW",
+    "moduleName": "BMW Waste",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Hospital Administrator",
+      "Nursing Superintendent"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/bmw",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-CRM",
+    "moduleName": "CRM",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Reception Supervisor",
+      "Billing Manager",
+      "HOD Clinical"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/crm",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-CAN",
+    "moduleName": "Canteen & Diet",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Nursing Superintendent",
+      "HOD Clinical"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/canteen",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  },
+  {
+    "moduleId": "MOD-CSS",
+    "moduleName": "CSSD",
+    "enabled": true,
+    "visibleInLauncher": true,
+    "defaultRoleVisibility": [
+      "Nursing Superintendent",
+      "HOD Clinical",
+      "Lab Incharge"
+    ],
+    "colorTheme": "#0e3293",
+    "routePrefix": "/cssd",
+    "printEnabled": true,
+    "alertsEnabled": true,
+    "auditEnabled": true,
+    "notes": ""
+  }
+]

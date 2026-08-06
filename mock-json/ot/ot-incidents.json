@@ -1,0 +1,54 @@
+[
+  {
+    "incidentId": "INC-001",
+    "caseId": "CASE-005",
+    "category": "Count mismatch",
+    "severity": "High",
+    "description": "Closing needle count short by 1 — resolved after cavity search",
+    "loggedBy": "Scrub Nurse",
+    "loggedAt": "2026-06-27T10:45:00.000Z",
+    "reviewedBy": "OT Manager",
+    "reviewedAt": "2026-06-27T11:00:00.000Z",
+    "blocksClosure": false,
+    "capaTaskId": null
+  },
+  {
+    "incidentId": "INC-002",
+    "caseId": "CASE-008",
+    "category": "Delayed antibiotic",
+    "severity": "Medium",
+    "description": "Antibiotic prophylaxis given 65 min before incision",
+    "loggedBy": "Anaesthetist",
+    "loggedAt": "2026-06-27T09:00:00.000Z",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "blocksClosure": false,
+    "capaTaskId": null
+  },
+  {
+    "incidentId": "INC-003",
+    "caseId": "CASE-009",
+    "category": "Emergency bypass",
+    "severity": "Low",
+    "description": "Emergency case — compressed pre-op documentation",
+    "loggedBy": "OT Coordinator",
+    "loggedAt": "2026-06-27T11:00:00.000Z",
+    "reviewedBy": "OT Manager",
+    "reviewedAt": "2026-06-27T12:00:00.000Z",
+    "blocksClosure": false,
+    "capaTaskId": null
+  },
+  {
+    "incidentId": "INC-004",
+    "caseId": "CASE-003",
+    "category": "Equipment failure",
+    "severity": "High",
+    "description": "Cell saver malfunction — backup unit deployed",
+    "loggedBy": "OT Technician",
+    "loggedAt": "2026-06-27T09:30:00.000Z",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "blocksClosure": true,
+    "capaTaskId": "CAPA-001"
+  }
+]

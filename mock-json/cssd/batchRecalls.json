@@ -1,0 +1,12 @@
+[
+  {
+    "recallId": "RC-001",
+    "batchId": "STB-009",
+    "reason": "BI fail — positive spore growth",
+    "trayCount": 3,
+    "otNotified": true,
+    "initiatedAt": "2026-06-24T16:00:00",
+    "initiatedBy": "CSSD Manager Anita",
+    "status": "Open"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "doctorId": "REF-001",
+    "doctorName": "Dr. Sharma",
+    "specialty": "Cardiology",
+    "monthlyCount": 12,
+    "referrals": [
+      {
+        "referralId": "RF-101",
+        "patientName": "Patient A",
+        "referredOn": "2026-06-20",
+        "specialty": "Cardiology",
+        "status": "Treated",
+        "outcome": "Angioplasty completed"
+      },
+      {
+        "referralId": "RF-102",
+        "patientName": "Patient B",
+        "referredOn": "2026-06-22",
+        "specialty": "Cardiology",
+        "status": "Pending",
+        "outcome": null
+      }
+    ]
+  },
+  {
+    "doctorId": "REF-002",
+    "doctorName": "Dr. Gupta",
+    "specialty": "Orthopaedics",
+    "monthlyCount": 8,
+    "referrals": [
+      {
+        "referralId": "RF-201",
+        "patientName": "Patient C",
+        "referredOn": "2026-06-18",
+        "specialty": "Orthopaedics",
+        "status": "Admitted",
+        "outcome": "Knee replacement scheduled"
+      }
+    ]
+  }
+]

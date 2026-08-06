@@ -1,0 +1,142 @@
+[
+  {
+    "policyId": "DRP-01",
+    "policyName": "Audit Logs",
+    "dataType": "AuditLog",
+    "retentionDays": 2555,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": true,
+    "appliesToModules": [
+      "Reception",
+      "OPD",
+      "IPD"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-02",
+    "policyName": "Session Logs",
+    "dataType": "SessionLog",
+    "retentionDays": 365,
+    "purgeMode": "Purge",
+    "legalHoldEnabled": true,
+    "appliesToModules": [
+      "OPD",
+      "IPD",
+      "Lab"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-03",
+    "policyName": "Patient Documents",
+    "dataType": "ClinicalDocument",
+    "retentionDays": 3650,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": true,
+    "appliesToModules": [
+      "IPD",
+      "Lab",
+      "Radiology"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-04",
+    "policyName": "Billing Records",
+    "dataType": "FinancialRecord",
+    "retentionDays": 2555,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": true,
+    "appliesToModules": [
+      "Lab",
+      "Radiology",
+      "Pharmacy"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-05",
+    "policyName": "Lab Results",
+    "dataType": "LabResult",
+    "retentionDays": 1825,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "Reception",
+      "OPD",
+      "IPD"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-06",
+    "policyName": "Radiology Images",
+    "dataType": "DicomStudy",
+    "retentionDays": 3650,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "OPD",
+      "IPD",
+      "Lab"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-07",
+    "policyName": "Helpdesk Tickets",
+    "dataType": "SupportTicket",
+    "retentionDays": 730,
+    "purgeMode": "Purge",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "IPD",
+      "Lab",
+      "Radiology"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-08",
+    "policyName": "Notification Logs",
+    "dataType": "NotificationLog",
+    "retentionDays": 180,
+    "purgeMode": "Purge",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "Lab",
+      "Radiology",
+      "Pharmacy"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-09",
+    "policyName": "Backup Metadata",
+    "dataType": "BackupIndex",
+    "retentionDays": 1095,
+    "purgeMode": "Archive",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "Reception",
+      "OPD",
+      "IPD"
+    ],
+    "notes": ""
+  },
+  {
+    "policyId": "DRP-10",
+    "policyName": "Access Requests",
+    "dataType": "AccessRequest",
+    "retentionDays": 730,
+    "purgeMode": "Purge",
+    "legalHoldEnabled": false,
+    "appliesToModules": [
+      "OPD",
+      "IPD",
+      "Lab"
+    ],
+    "notes": ""
+  }
+]

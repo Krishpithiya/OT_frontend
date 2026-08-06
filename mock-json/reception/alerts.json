@@ -1,0 +1,152 @@
+[
+  {
+    "alertId": "ALT-0001",
+    "type": "Duplicate",
+    "severity": "Info",
+    "message": "Duplicate alert for Rajesh Kumar",
+    "relatedUhid": "UH-2024-00001",
+    "relatedName": "Rajesh Kumar",
+    "timestamp": "2026-06-08T07:43:15.523Z",
+    "isRead": false
+  },
+  {
+    "alertId": "ALT-0002",
+    "type": "Insurance Expiry",
+    "severity": "Warning",
+    "message": "Insurance Expiry alert for Priya Sharma",
+    "relatedUhid": "UH-2024-00002",
+    "relatedName": "Priya Sharma",
+    "timestamp": "2026-06-08T06:43:15.523Z",
+    "isRead": false
+  },
+  {
+    "alertId": "ALT-0003",
+    "type": "No-show",
+    "severity": "Critical",
+    "message": "No-show alert for Amit Patel",
+    "relatedUhid": "UH-2024-00003",
+    "relatedName": "Amit Patel",
+    "timestamp": "2026-06-08T05:43:15.523Z",
+    "isRead": false
+  },
+  {
+    "alertId": "ALT-0004",
+    "type": "Overstay Visitor",
+    "severity": "Info",
+    "message": "Overstay Visitor alert for Sunita Reddy",
+    "relatedUhid": "UH-2024-00004",
+    "relatedName": "Sunita Reddy",
+    "timestamp": "2026-06-08T04:43:15.523Z",
+    "isRead": false
+  },
+  {
+    "alertId": "ALT-0005",
+    "type": "Bed Request",
+    "severity": "Warning",
+    "message": "Bed Request alert for Vikram Singh",
+    "relatedUhid": "UH-2024-00005",
+    "relatedName": "Vikram Singh",
+    "timestamp": "2026-06-08T03:43:15.523Z",
+    "isRead": false
+  },
+  {
+    "alertId": "ALT-0006",
+    "type": "Emergency Walk-in",
+    "severity": "Critical",
+    "message": "Emergency Walk-in alert for Anita Desai",
+    "relatedUhid": "UH-2024-00006",
+    "relatedName": "Anita Desai",
+    "timestamp": "2026-06-08T02:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0007",
+    "type": "Duplicate",
+    "severity": "Info",
+    "message": "Duplicate alert for Suresh Iyer",
+    "relatedUhid": "UH-2024-00007",
+    "relatedName": "Suresh Iyer",
+    "timestamp": "2026-06-08T01:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0008",
+    "type": "Insurance Expiry",
+    "severity": "Warning",
+    "message": "Insurance Expiry alert for Kavita Nair",
+    "relatedUhid": "UH-2024-00008",
+    "relatedName": "Kavita Nair",
+    "timestamp": "2026-06-08T00:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0009",
+    "type": "No-show",
+    "severity": "Critical",
+    "message": "No-show alert for Rahul Mehta",
+    "relatedUhid": "UH-2024-00009",
+    "relatedName": "Rahul Mehta",
+    "timestamp": "2026-06-07T23:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0010",
+    "type": "Overstay Visitor",
+    "severity": "Info",
+    "message": "Overstay Visitor alert for Deepa Joshi",
+    "relatedUhid": "UH-2024-00010",
+    "relatedName": "Deepa Joshi",
+    "timestamp": "2026-06-07T22:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0011",
+    "type": "Bed Request",
+    "severity": "Warning",
+    "message": "Bed Request alert for Arun Menon",
+    "relatedUhid": "UH-2024-00011",
+    "relatedName": "Arun Menon",
+    "timestamp": "2026-06-07T21:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0012",
+    "type": "Emergency Walk-in",
+    "severity": "Critical",
+    "message": "Emergency Walk-in alert for Meera Krishnan",
+    "relatedUhid": "UH-2024-00012",
+    "relatedName": "Meera Krishnan",
+    "timestamp": "2026-06-07T20:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0013",
+    "type": "Duplicate",
+    "severity": "Info",
+    "message": "Duplicate alert for Sanjay Gupta",
+    "relatedUhid": "UH-2024-00013",
+    "relatedName": "Sanjay Gupta",
+    "timestamp": "2026-06-07T19:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0014",
+    "type": "Insurance Expiry",
+    "severity": "Warning",
+    "message": "Insurance Expiry alert for Pooja Agarwal",
+    "relatedUhid": "UH-2024-00014",
+    "relatedName": "Pooja Agarwal",
+    "timestamp": "2026-06-07T18:43:15.523Z",
+    "isRead": true
+  },
+  {
+    "alertId": "ALT-0015",
+    "type": "No-show",
+    "severity": "Critical",
+    "message": "No-show alert for Kiran Rao",
+    "relatedUhid": "UH-2024-00015",
+    "relatedName": "Kiran Rao",
+    "timestamp": "2026-06-07T17:43:15.523Z",
+    "isRead": true
+  }
+]

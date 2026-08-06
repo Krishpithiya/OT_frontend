@@ -1,0 +1,67 @@
+[
+  {
+    "leadId": "LD-001",
+    "name": "Anita Desai",
+    "phone": "+91 98765 11101",
+    "email": "anita@email.com",
+    "source": "Google Ads",
+    "utmSource": "google",
+    "utmCampaign": "cardiac-june",
+    "channel": "Web",
+    "stage": "Awareness",
+    "capturedAt": "2026-06-24T10:30:00",
+    "capturedBy": "System"
+  },
+  {
+    "leadId": "LD-002",
+    "name": "Rohit Mehta",
+    "phone": "+91 91234 22202",
+    "email": null,
+    "source": "WhatsApp",
+    "utmSource": null,
+    "utmCampaign": null,
+    "channel": "WhatsApp",
+    "stage": "Consideration",
+    "capturedAt": "2026-06-23T14:00:00",
+    "capturedBy": "Front Desk"
+  },
+  {
+    "leadId": "LD-003",
+    "name": "Priya Nair",
+    "phone": "+91 99887 33303",
+    "email": "priya.n@email.com",
+    "source": "Walk-in enquiry",
+    "utmSource": null,
+    "utmCampaign": null,
+    "channel": "Walk-in",
+    "stage": "Conversion",
+    "capturedAt": "2026-06-22T09:15:00",
+    "capturedBy": "Reception"
+  },
+  {
+    "leadId": "LD-004",
+    "name": "Vikram Singh",
+    "phone": "+91 97654 44404",
+    "email": "vikram@email.com",
+    "source": "Health camp",
+    "utmSource": "offline",
+    "utmCampaign": "camp-may",
+    "channel": "Walk-in",
+    "stage": "Engagement",
+    "capturedAt": "2026-06-18T11:00:00",
+    "capturedBy": "CRM"
+  },
+  {
+    "leadId": "LD-005",
+    "name": "Sneha Kapoor",
+    "phone": "+91 96543 55505",
+    "email": "sneha@email.com",
+    "source": "Referral",
+    "utmSource": "doctor",
+    "utmCampaign": "dr-sharma",
+    "channel": "Web",
+    "stage": "Retention",
+    "capturedAt": "2026-06-10T16:45:00",
+    "capturedBy": "System"
+  }
+]

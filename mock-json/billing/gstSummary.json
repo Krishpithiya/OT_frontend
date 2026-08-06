@@ -1,0 +1,224 @@
+[
+  {
+    "month": "2026-01",
+    "totalTaxableRevenue": 1000824,
+    "totalExemptRevenue": 4240363,
+    "totalGstCollected": 50041,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1000824,
+        "cgst": 25020.5,
+        "sgst": 25020.5
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 4240363,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1000824,
+        "tax": 50041
+      }
+    ],
+    "invoiceCount": 470,
+    "creditNoteCount": 11,
+    "notes": ""
+  },
+  {
+    "month": "2026-02",
+    "totalTaxableRevenue": 1086351,
+    "totalExemptRevenue": 4571385,
+    "totalGstCollected": 54318,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1086351,
+        "cgst": 27159,
+        "sgst": 27159
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 4571385,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1086351,
+        "tax": 54318
+      }
+    ],
+    "invoiceCount": 166,
+    "creditNoteCount": 11,
+    "notes": ""
+  },
+  {
+    "month": "2026-03",
+    "totalTaxableRevenue": 1527156,
+    "totalExemptRevenue": 5135613,
+    "totalGstCollected": 76358,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1527156,
+        "cgst": 38179,
+        "sgst": 38179
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 5135613,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1527156,
+        "tax": 76358
+      }
+    ],
+    "invoiceCount": 378,
+    "creditNoteCount": 8,
+    "notes": ""
+  },
+  {
+    "month": "2026-04",
+    "totalTaxableRevenue": 1946923,
+    "totalExemptRevenue": 5267300,
+    "totalGstCollected": 97346,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1946923,
+        "cgst": 48673,
+        "sgst": 48673
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 5267300,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1946923,
+        "tax": 97346
+      }
+    ],
+    "invoiceCount": 273,
+    "creditNoteCount": 3,
+    "notes": ""
+  },
+  {
+    "month": "2026-05",
+    "totalTaxableRevenue": 1843575,
+    "totalExemptRevenue": 3484964,
+    "totalGstCollected": 92179,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1843575,
+        "cgst": 46089.5,
+        "sgst": 46089.5
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 3484964,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1843575,
+        "tax": 92179
+      }
+    ],
+    "invoiceCount": 348,
+    "creditNoteCount": 12,
+    "notes": ""
+  },
+  {
+    "month": "2026-06",
+    "totalTaxableRevenue": 1300214,
+    "totalExemptRevenue": 4788776,
+    "totalGstCollected": 65011,
+    "byGstRate": [
+      {
+        "rate": 5,
+        "taxableBase": 1300214,
+        "cgst": 32505.5,
+        "sgst": 32505.5
+      },
+      {
+        "rate": 18,
+        "taxableBase": 0,
+        "cgst": 0,
+        "sgst": 0
+      }
+    ],
+    "byHsnSac": [
+      {
+        "code": "999311",
+        "description": "Healthcare services",
+        "taxableBase": 4788776,
+        "tax": 0
+      },
+      {
+        "code": "3004",
+        "description": "Medicaments",
+        "taxableBase": 1300214,
+        "tax": 65011
+      }
+    ],
+    "invoiceCount": 240,
+    "creditNoteCount": 12,
+    "notes": ""
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "sessionId": "CRRT-001",
+    "icuEncounterId": "ENC-002",
+    "uhid": "UH-2025-00002",
+    "startedAt": "2026-06-22T06:00:00.000Z",
+    "mode": "CVVHDF",
+    "bloodFlowMlMin": 150,
+    "dialysateFlowMlHr": 1000,
+    "ufRateMlHr": 100,
+    "anticoagulation": "Citrate",
+    "filterChangeDate": null,
+    "complications": "",
+    "active": true
+  }
+]

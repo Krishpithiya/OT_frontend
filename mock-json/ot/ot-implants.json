@@ -1,0 +1,90 @@
+[
+  {
+    "implantId": "IMP-001",
+    "name": "Total Knee Prosthesis - Zimmer",
+    "manufacturer": "Zimmer Biomet",
+    "batchNo": "ZK2026-4412",
+    "udi": "00812345678901",
+    "size": "Size 3 Right",
+    "expiryDate": "2028-06-15",
+    "cost": 185000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-002",
+    "name": "Hip Hemiarthroplasty Stem",
+    "manufacturer": "Stryker",
+    "batchNo": "ST2026-8821",
+    "udi": "00898765432109",
+    "size": "Size 2",
+    "expiryDate": "2029-03-20",
+    "cost": 95000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-003",
+    "name": "Coronary Stent DES",
+    "manufacturer": "Abbott",
+    "batchNo": "AB2026-1102",
+    "udi": "00811223344556",
+    "size": "3.5x18mm",
+    "expiryDate": "2027-12-01",
+    "cost": 65000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-004",
+    "name": "Spinal Fusion Cage",
+    "manufacturer": "Medtronic",
+    "batchNo": "MD2025-9901",
+    "udi": "00855667788990",
+    "size": "12mm PEEK",
+    "expiryDate": "2026-04-01",
+    "cost": 120000,
+    "recallWarning": true
+  },
+  {
+    "implantId": "IMP-005",
+    "name": "Mesh Hernia Repair",
+    "manufacturer": "Ethicon",
+    "batchNo": "ET2026-3300",
+    "udi": "00833445566778",
+    "size": "15x20cm",
+    "expiryDate": "2028-01-10",
+    "cost": 22000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-006",
+    "name": "ACL Graft Hamstring",
+    "manufacturer": "Arthrex",
+    "batchNo": "AR2026-7712",
+    "udi": "00899887766554",
+    "size": "8mm",
+    "expiryDate": "2027-08-25",
+    "cost": 45000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-007",
+    "name": "IOL Acrysof",
+    "manufacturer": "Alcon",
+    "batchNo": "AL2026-5523",
+    "udi": "00822334455667",
+    "size": "+21.0D",
+    "expiryDate": "2030-05-15",
+    "cost": 18000,
+    "recallWarning": false
+  },
+  {
+    "implantId": "IMP-008",
+    "name": "Prostate Stent",
+    "manufacturer": "Boston Scientific",
+    "batchNo": "BS2026-1199",
+    "udi": "00866778899001",
+    "size": "30Fr",
+    "expiryDate": "2027-11-30",
+    "cost": 35000,
+    "recallWarning": false
+  }
+]

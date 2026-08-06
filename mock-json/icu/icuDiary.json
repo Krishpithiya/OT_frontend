@@ -1,0 +1,11 @@
+[
+  {
+    "entryId": "DIARY-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "entryDate": "2026-06-24",
+    "summary": "Today the breathing machine settings were reduced. Patient opened eyes when family spoke. Still on sedation.",
+    "writtenBy": "Nurse Joshi",
+    "familyVisible": true
+  }
+]

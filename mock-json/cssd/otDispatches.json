@@ -1,0 +1,42 @@
+[
+  {
+    "dispatchId": "OD-001",
+    "trayId": "TR-002",
+    "trayName": "Orthopaedic Drill Set",
+    "otRoom": "OT-1",
+    "requisitionId": "OTR-4421",
+    "dispatchedAt": "2026-06-24T08:30:00",
+    "dispatchedBy": "CSSD Tech Ravi",
+    "tatMinutes": 45
+  },
+  {
+    "dispatchId": "OD-002",
+    "trayId": "TR-005",
+    "trayName": "ENT Micro Set",
+    "otRoom": "OT-2",
+    "requisitionId": "OTR-4422",
+    "dispatchedAt": "2026-06-25T10:15:00",
+    "dispatchedBy": "CSSD Tech Priya",
+    "tatMinutes": 38
+  },
+  {
+    "dispatchId": "OD-003",
+    "trayId": "TR-001",
+    "trayName": "General Surgery Set A",
+    "otRoom": "OT-1",
+    "requisitionId": "OTR-4423",
+    "dispatchedAt": "2026-06-26T07:45:00",
+    "dispatchedBy": "CSSD Tech Ravi",
+    "tatMinutes": 52
+  },
+  {
+    "dispatchId": "OD-004",
+    "trayId": "TR-003",
+    "trayName": "Laparoscopic Set B",
+    "otRoom": "OT-3",
+    "requisitionId": "OTR-4424",
+    "dispatchedAt": "2026-06-27T09:00:00",
+    "dispatchedBy": "CSSD Tech Priya",
+    "tatMinutes": 41
+  }
+]

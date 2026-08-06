@@ -1,0 +1,182 @@
+[
+  {
+    "code": "CONS-001",
+    "name": "OPD Consultation",
+    "rate": 500,
+    "hsnCode": "999311"
+  },
+  {
+    "code": "ECG-002",
+    "name": "12-Lead ECG",
+    "rate": 400,
+    "hsnCode": "999312"
+  },
+  {
+    "code": "XRAY-003",
+    "name": "Chest X-Ray",
+    "rate": 550,
+    "hsnCode": "999313"
+  },
+  {
+    "code": "DRESS-004",
+    "name": "Wound Dressing",
+    "rate": 350,
+    "hsnCode": "999314"
+  },
+  {
+    "code": "LAB-005",
+    "name": "CBC Panel",
+    "rate": 500,
+    "hsnCode": "999315"
+  },
+  {
+    "code": "LAB-002",
+    "name": "Lipid Profile",
+    "rate": 650,
+    "hsnCode": "999316"
+  },
+  {
+    "code": "USG-007",
+    "name": "Abdominal USG",
+    "rate": 1250,
+    "hsnCode": "999317"
+  },
+  {
+    "code": "INJ-008",
+    "name": "Injection Administration",
+    "rate": 250,
+    "hsnCode": "999318"
+  },
+  {
+    "code": "NEB-009",
+    "name": "Nebulization",
+    "rate": 400,
+    "hsnCode": "999319"
+  },
+  {
+    "code": "IV-010",
+    "name": "IV Cannulation",
+    "rate": 500,
+    "hsnCode": "999320"
+  },
+  {
+    "code": "CONS-011",
+    "name": "OPD Consultation",
+    "rate": 500,
+    "hsnCode": "999311"
+  },
+  {
+    "code": "ECG-012",
+    "name": "12-Lead ECG",
+    "rate": 400,
+    "hsnCode": "999312"
+  },
+  {
+    "code": "XRAY-013",
+    "name": "Chest X-Ray",
+    "rate": 550,
+    "hsnCode": "999313"
+  },
+  {
+    "code": "DRESS-014",
+    "name": "Wound Dressing",
+    "rate": 350,
+    "hsnCode": "999314"
+  },
+  {
+    "code": "LAB-015",
+    "name": "CBC Panel",
+    "rate": 500,
+    "hsnCode": "999315"
+  },
+  {
+    "code": "LAB-002",
+    "name": "Lipid Profile",
+    "rate": 650,
+    "hsnCode": "999316"
+  },
+  {
+    "code": "USG-017",
+    "name": "Abdominal USG",
+    "rate": 1250,
+    "hsnCode": "999317"
+  },
+  {
+    "code": "INJ-018",
+    "name": "Injection Administration",
+    "rate": 250,
+    "hsnCode": "999318"
+  },
+  {
+    "code": "NEB-019",
+    "name": "Nebulization",
+    "rate": 400,
+    "hsnCode": "999319"
+  },
+  {
+    "code": "IV-020",
+    "name": "IV Cannulation",
+    "rate": 500,
+    "hsnCode": "999320"
+  },
+  {
+    "code": "CONS-021",
+    "name": "OPD Consultation",
+    "rate": 500,
+    "hsnCode": "999311"
+  },
+  {
+    "code": "ECG-022",
+    "name": "12-Lead ECG",
+    "rate": 400,
+    "hsnCode": "999312"
+  },
+  {
+    "code": "XRAY-023",
+    "name": "Chest X-Ray",
+    "rate": 550,
+    "hsnCode": "999313"
+  },
+  {
+    "code": "DRESS-024",
+    "name": "Wound Dressing",
+    "rate": 350,
+    "hsnCode": "999314"
+  },
+  {
+    "code": "LAB-025",
+    "name": "CBC Panel",
+    "rate": 500,
+    "hsnCode": "999315"
+  },
+  {
+    "code": "LAB-002",
+    "name": "Lipid Profile",
+    "rate": 650,
+    "hsnCode": "999316"
+  },
+  {
+    "code": "USG-027",
+    "name": "Abdominal USG",
+    "rate": 1250,
+    "hsnCode": "999317"
+  },
+  {
+    "code": "INJ-028",
+    "name": "Injection Administration",
+    "rate": 250,
+    "hsnCode": "999318"
+  },
+  {
+    "code": "NEB-029",
+    "name": "Nebulization",
+    "rate": 400,
+    "hsnCode": "999319"
+  },
+  {
+    "code": "IV-030",
+    "name": "IV Cannulation",
+    "rate": 500,
+    "hsnCode": "999320"
+  }
+]

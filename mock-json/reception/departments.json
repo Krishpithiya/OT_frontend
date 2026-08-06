@@ -1,0 +1,14 @@
+[
+  { "deptId": "DEPT-001", "name": "General Medicine", "opdRooms": ["G-101", "G-102"], "currentLoad": 8, "doctorIds": ["DR-001", "DR-002"] },
+  { "deptId": "DEPT-002", "name": "Cardiology", "opdRooms": ["C-201"], "currentLoad": 5, "doctorIds": ["DR-003"] },
+  { "deptId": "DEPT-003", "name": "Orthopedics", "opdRooms": ["O-301", "O-302"], "currentLoad": 6, "doctorIds": ["DR-004", "DR-005"] },
+  { "deptId": "DEPT-004", "name": "Pediatrics", "opdRooms": ["P-401"], "currentLoad": 4, "doctorIds": ["DR-006"] },
+  { "deptId": "DEPT-005", "name": "Gynecology", "opdRooms": ["GY-501"], "currentLoad": 7, "doctorIds": ["DR-007"] },
+  { "deptId": "DEPT-006", "name": "Dermatology", "opdRooms": ["D-601"], "currentLoad": 3, "doctorIds": ["DR-008"] },
+  { "deptId": "DEPT-007", "name": "ENT", "opdRooms": ["E-701"], "currentLoad": 2, "doctorIds": ["DR-009"] },
+  { "deptId": "DEPT-008", "name": "Ophthalmology", "opdRooms": ["OP-801"], "currentLoad": 4, "doctorIds": ["DR-010"] },
+  { "deptId": "DEPT-009", "name": "Neurology", "opdRooms": ["N-901"], "currentLoad": 3, "doctorIds": ["DR-011"] },
+  { "deptId": "DEPT-010", "name": "Gastroenterology", "opdRooms": ["GA-1001"], "currentLoad": 5, "doctorIds": ["DR-012"] },
+  { "deptId": "DEPT-011", "name": "Pulmonology", "opdRooms": ["PU-1101"], "currentLoad": 2, "doctorIds": ["DR-013"] },
+  { "deptId": "DEPT-012", "name": "Urology", "opdRooms": ["U-1201"], "currentLoad": 3, "doctorIds": ["DR-014", "DR-015"] }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "checklistId": "IPSG-1",
+    "ward": "ICU",
+    "date": "2026-06-25",
+    "completedBy": "Charge Nurse",
+    "items": [
+      {
+        "goal": 1,
+        "label": "Identify patients correctly",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 2,
+        "label": "Improve effective communication",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 3,
+        "label": "Improve safety of high-alert medications",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 4,
+        "label": "Ensure correct-site surgery",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 5,
+        "label": "Reduce risk of HAI",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 6,
+        "label": "Reduce patient fall risk",
+        "result": "Pass",
+        "notes": ""
+      }
+    ],
+    "compliancePercent": 100
+  },
+  {
+    "checklistId": "IPSG-2",
+    "ward": "General Ward A",
+    "date": "2026-06-25",
+    "completedBy": "Charge Nurse",
+    "items": [
+      {
+        "goal": 1,
+        "label": "Identify patients correctly",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 2,
+        "label": "Improve effective communication",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 3,
+        "label": "Improve safety of high-alert medications",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 4,
+        "label": "Ensure correct-site surgery",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 5,
+        "label": "Reduce risk of HAI",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 6,
+        "label": "Reduce patient fall risk",
+        "result": "Pass",
+        "notes": ""
+      }
+    ],
+    "compliancePercent": 100
+  },
+  {
+    "checklistId": "IPSG-3",
+    "ward": "General Ward B",
+    "date": "2026-06-25",
+    "completedBy": "Charge Nurse",
+    "items": [
+      {
+        "goal": 1,
+        "label": "Identify patients correctly",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 2,
+        "label": "Improve effective communication",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 3,
+        "label": "Improve safety of high-alert medications",
+        "result": "Fail",
+        "notes": "Barcode scanner offline"
+      },
+      {
+        "goal": 4,
+        "label": "Ensure correct-site surgery",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 5,
+        "label": "Reduce risk of HAI",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 6,
+        "label": "Reduce patient fall risk",
+        "result": "Pass",
+        "notes": ""
+      }
+    ],
+    "compliancePercent": 83
+  },
+  {
+    "checklistId": "IPSG-4",
+    "ward": "NICU",
+    "date": "2026-06-25",
+    "completedBy": "Charge Nurse",
+    "items": [
+      {
+        "goal": 1,
+        "label": "Identify patients correctly",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 2,
+        "label": "Improve effective communication",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 3,
+        "label": "Improve safety of high-alert medications",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 4,
+        "label": "Ensure correct-site surgery",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 5,
+        "label": "Reduce risk of HAI",
+        "result": "Pass",
+        "notes": ""
+      },
+      {
+        "goal": 6,
+        "label": "Reduce patient fall risk",
+        "result": "Pass",
+        "notes": ""
+      }
+    ],
+    "compliancePercent": 100
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "dischargeId": "DIS-001",
+    "icuEncounterId": "ENC-010",
+    "uhid": "UH-2025-00010",
+    "dischargeType": "Step-Down",
+    "dischargeDate": "2026-06-22T13:41:51.249Z",
+    "notes": "Transferred to ward"
+  }
+]

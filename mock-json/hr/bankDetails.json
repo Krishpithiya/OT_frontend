@@ -1,0 +1,98 @@
+[
+  {
+    "employeeId": "EMP-001",
+    "accountNumber": "50100100000",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000000",
+    "esicNumber": "ESIC10000"
+  },
+  {
+    "employeeId": "EMP-002",
+    "accountNumber": "50100100001",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000001",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-003",
+    "accountNumber": "50100100002",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000002",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-004",
+    "accountNumber": "50100100003",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000003",
+    "esicNumber": "ESIC10003"
+  },
+  {
+    "employeeId": "EMP-005",
+    "accountNumber": "50100100004",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000004",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-006",
+    "accountNumber": "50100100005",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000005",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-007",
+    "accountNumber": "50100100006",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000006",
+    "esicNumber": "ESIC10006"
+  },
+  {
+    "employeeId": "EMP-008",
+    "accountNumber": "50100100007",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000007",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-009",
+    "accountNumber": "50100100008",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000008",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-010",
+    "accountNumber": "50100100009",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000009",
+    "esicNumber": "ESIC10009"
+  },
+  {
+    "employeeId": "EMP-011",
+    "accountNumber": "50100100010",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000010",
+    "esicNumber": ""
+  },
+  {
+    "employeeId": "EMP-012",
+    "accountNumber": "50100100011",
+    "ifsc": "HDFC0001234",
+    "bankName": "HDFC Bank",
+    "uan": "100010000011",
+    "esicNumber": ""
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "caseId": "EXIT-001",
+    "employeeId": "EMP-008",
+    "employeeName": "Ms. Rekha Nair",
+    "resignationDate": "2025-05-20",
+    "noticePeriodDays": 30,
+    "lastWorkingDay": "2025-06-19",
+    "clearance": [
+      {
+        "key": "dept",
+        "label": "Department Head",
+        "cleared": true,
+        "clearedBy": "Mr. Vikram Rao"
+      },
+      {
+        "key": "it",
+        "label": "IT & Assets",
+        "cleared": true,
+        "clearedBy": "Mr. Vikram Rao"
+      },
+      {
+        "key": "hr",
+        "label": "HR",
+        "cleared": false,
+        "clearedBy": null
+      },
+      {
+        "key": "finance",
+        "label": "Finance / F&F",
+        "cleared": false,
+        "clearedBy": null
+      },
+      {
+        "key": "library",
+        "label": "Library / Records",
+        "cleared": false,
+        "clearedBy": null
+      }
+    ],
+    "ffAmount": 45000,
+    "nocStatus": "Pending",
+    "exitInterview": "Relocating to Pune.",
+    "status": "Open"
+  }
+]

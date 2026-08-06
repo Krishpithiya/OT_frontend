@@ -1,0 +1,252 @@
+[
+  {
+    "code": "CC001",
+    "label": "Fever",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC002",
+    "label": "Cough",
+    "bodySystem": "Respiratory"
+  },
+  {
+    "code": "CC003",
+    "label": "Cold",
+    "bodySystem": "ENT"
+  },
+  {
+    "code": "CC004",
+    "label": "Headache",
+    "bodySystem": "Neurology"
+  },
+  {
+    "code": "CC005",
+    "label": "Chest Pain",
+    "bodySystem": "Cardiology"
+  },
+  {
+    "code": "CC006",
+    "label": "Abdominal Pain",
+    "bodySystem": "GI"
+  },
+  {
+    "code": "CC007",
+    "label": "Nausea/Vomiting",
+    "bodySystem": "GI"
+  },
+  {
+    "code": "CC008",
+    "label": "Diarrhoea",
+    "bodySystem": "GI"
+  },
+  {
+    "code": "CC009",
+    "label": "Back Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC010",
+    "label": "Joint Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC011",
+    "label": "Breathlessness",
+    "bodySystem": "Respiratory"
+  },
+  {
+    "code": "CC012",
+    "label": "Dizziness",
+    "bodySystem": "Neurology"
+  },
+  {
+    "code": "CC013",
+    "label": "Fatigue",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC014",
+    "label": "Skin Rash",
+    "bodySystem": "Dermatology"
+  },
+  {
+    "code": "CC015",
+    "label": "Eye Complaints",
+    "bodySystem": "Ophthalmology"
+  },
+  {
+    "code": "CC016",
+    "label": "Ear Pain",
+    "bodySystem": "ENT"
+  },
+  {
+    "code": "CC017",
+    "label": "Throat Pain",
+    "bodySystem": "ENT"
+  },
+  {
+    "code": "CC018",
+    "label": "Urinary Complaints",
+    "bodySystem": "Urology"
+  },
+  {
+    "code": "CC019",
+    "label": "Menstrual Complaints",
+    "bodySystem": "Gynecology"
+  },
+  {
+    "code": "CC020",
+    "label": "Follow-up",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC021",
+    "label": "Weakness",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC022",
+    "label": "Palpitations",
+    "bodySystem": "Cardiology"
+  },
+  {
+    "code": "CC023",
+    "label": "Swelling",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC024",
+    "label": "Constipation",
+    "bodySystem": "GI"
+  },
+  {
+    "code": "CC025",
+    "label": "Burning Urination",
+    "bodySystem": "Urology"
+  },
+  {
+    "code": "CC026",
+    "label": "Weight Loss",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC027",
+    "label": "Weight Gain",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC028",
+    "label": "Insomnia",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC029",
+    "label": "Anxiety",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC030",
+    "label": "Depression",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC031",
+    "label": "Leg Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC032",
+    "label": "Neck Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC033",
+    "label": "Dental Pain",
+    "bodySystem": "Dental"
+  },
+  {
+    "code": "CC034",
+    "label": "Allergy",
+    "bodySystem": "Allergy"
+  },
+  {
+    "code": "CC035",
+    "label": "Wound Check",
+    "bodySystem": "Surgery"
+  },
+  {
+    "code": "CC036",
+    "label": "Weakness",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC037",
+    "label": "Palpitations",
+    "bodySystem": "Cardiology"
+  },
+  {
+    "code": "CC038",
+    "label": "Swelling",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC039",
+    "label": "Constipation",
+    "bodySystem": "GI"
+  },
+  {
+    "code": "CC040",
+    "label": "Burning Urination",
+    "bodySystem": "Urology"
+  },
+  {
+    "code": "CC041",
+    "label": "Weight Loss",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC042",
+    "label": "Weight Gain",
+    "bodySystem": "General"
+  },
+  {
+    "code": "CC043",
+    "label": "Insomnia",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC044",
+    "label": "Anxiety",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC045",
+    "label": "Depression",
+    "bodySystem": "Psychiatry"
+  },
+  {
+    "code": "CC046",
+    "label": "Leg Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC047",
+    "label": "Neck Pain",
+    "bodySystem": "MSK"
+  },
+  {
+    "code": "CC048",
+    "label": "Dental Pain",
+    "bodySystem": "Dental"
+  },
+  {
+    "code": "CC049",
+    "label": "Allergy",
+    "bodySystem": "Allergy"
+  },
+  {
+    "code": "CC050",
+    "label": "Wound Check",
+    "bodySystem": "Surgery"
+  }
+]

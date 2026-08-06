@@ -1,0 +1,114 @@
+[
+  {
+    "auditId": "AUD-000001",
+    "entityType": "surgery_request",
+    "entityId": "SR-001",
+    "action": "ot.surgery_request.created",
+    "actorId": "DOC-001",
+    "actorName": "Dr. Sharma",
+    "beforeJson": null,
+    "afterJson": "{\"requestId\":\"SR-001\"}",
+    "timestamp": "2026-06-20T08:00:00.000Z"
+  },
+  {
+    "auditId": "AUD-000002",
+    "entityType": "ot_checklist",
+    "entityId": "CASE-002",
+    "action": "ot.checklist.sign_in.completed",
+    "actorId": "ANA-002",
+    "actorName": "Dr. Meera Joshi",
+    "beforeJson": null,
+    "afterJson": "{\"type\":\"SignIn\"}",
+    "timestamp": "2026-06-27T07:55:00.000Z"
+  },
+  {
+    "auditId": "AUD-000003",
+    "entityType": "ot_checklist",
+    "entityId": "CASE-003",
+    "action": "ot.checklist.time_out.completed",
+    "actorId": "SUR-003",
+    "actorName": "Dr. Vikram Singh",
+    "beforeJson": null,
+    "afterJson": "{\"type\":\"TimeOut\"}",
+    "timestamp": "2026-06-27T08:50:00.000Z"
+  },
+  {
+    "auditId": "AUD-000004",
+    "entityType": "ot_case",
+    "entityId": "CASE-004",
+    "action": "ot.incision.logged",
+    "actorId": "SUR-004",
+    "actorName": "Dr. Anjali Desai",
+    "beforeJson": null,
+    "afterJson": "{\"description\":\"Pfannenstiel incision\"}",
+    "timestamp": "2026-06-27T09:05:00.000Z"
+  },
+  {
+    "auditId": "AUD-000005",
+    "entityType": "ot_note",
+    "entityId": "CASE-007",
+    "action": "ot.note.ai_generated",
+    "actorId": "SUR-001",
+    "actorName": "Dr. Rajesh Mehta",
+    "beforeJson": null,
+    "afterJson": "{\"version\":1}",
+    "timestamp": "2026-06-26T16:30:00.000Z"
+  },
+  {
+    "auditId": "AUD-000006",
+    "entityType": "ot_note",
+    "entityId": "CASE-007",
+    "action": "ot.note.finalized",
+    "actorId": "SUR-001",
+    "actorName": "Dr. Rajesh Mehta",
+    "beforeJson": null,
+    "afterJson": "{\"noteId\":\"ON-003\"}",
+    "timestamp": "2026-06-26T17:00:00.000Z"
+  },
+  {
+    "auditId": "AUD-000007",
+    "entityType": "ot_case",
+    "entityId": "CASE-006",
+    "action": "ot.pacu.admitted",
+    "actorId": "ANA-006",
+    "actorName": "Dr. Pooja Agarwal",
+    "beforeJson": null,
+    "afterJson": "{}",
+    "timestamp": "2026-06-27T13:00:00.000Z"
+  },
+  {
+    "auditId": "AUD-000008",
+    "entityType": "ot_billing",
+    "entityId": "CASE-007",
+    "action": "ot.billing.posted",
+    "actorId": "BILL-001",
+    "actorName": "Billing User",
+    "beforeJson": null,
+    "afterJson": "{\"reference\":\"BILL-OT-CASE-007\"}",
+    "timestamp": "2026-06-26T18:00:00.000Z"
+  },
+  {
+    "auditId": "AUD-000009",
+    "entityType": "ot_checklist",
+    "entityId": "CASE-005",
+    "action": "ot.checklist.override",
+    "actorId": "MGR-001",
+    "actorName": "OT Manager",
+    "beforeJson": null,
+    "afterJson": "{\"reason\":\"Count verified by surgeon\"}",
+    "timestamp": "2026-06-27T11:00:00.000Z",
+    "reason": "Count verified by surgeon in cavity"
+  },
+  {
+    "auditId": "AUD-000010",
+    "entityType": "ot_case",
+    "entityId": "CASE-011",
+    "action": "ot.case.cancelled",
+    "actorId": "COORD",
+    "actorName": "OT Coordinator",
+    "beforeJson": null,
+    "afterJson": "{\"status\":\"Cancelled\"}",
+    "timestamp": "2026-06-23T07:00:00.000Z",
+    "reason": "Patient unfit"
+  }
+]

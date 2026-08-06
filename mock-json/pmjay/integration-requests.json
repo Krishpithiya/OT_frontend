@@ -1,0 +1,12 @@
+[
+  {
+    "id": "integ-001",
+    "system": "BIS",
+    "operation": "verify_beneficiary",
+    "caseId": "PMC-2024-10011",
+    "status": "failed",
+    "attempts": 3,
+    "lastAttemptAt": "2026-06-25T10:30:00.000Z",
+    "error": "BIS gateway timeout"
+  }
+]

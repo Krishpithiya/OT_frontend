@@ -1,0 +1,46 @@
+[
+  {
+    "specimenId": "SPEC-001",
+    "caseId": "CASE-005",
+    "label": "Brain tumour — formalin",
+    "containerType": "Formalin jar 500ml",
+    "collectedBy": "Circulating Nurse",
+    "collectedAt": "2026-06-27T10:30:00.000Z",
+    "status": "Dispatched",
+    "dispatchedAt": "2026-06-27T10:45:00.000Z",
+    "pathologyAckAt": "2026-06-27T11:00:00.000Z"
+  },
+  {
+    "specimenId": "SPEC-002",
+    "caseId": "CASE-004",
+    "label": "Placenta — histopathology",
+    "containerType": "Formalin jar",
+    "collectedBy": "Scrub Nurse",
+    "collectedAt": "2026-06-27T09:15:00.000Z",
+    "status": "Dispatched",
+    "dispatchedAt": "2026-06-27T09:30:00.000Z",
+    "pathologyAckAt": null
+  },
+  {
+    "specimenId": "SPEC-003",
+    "caseId": "CASE-007",
+    "label": "Appendix",
+    "containerType": "Formalin jar",
+    "collectedBy": "Circulating Nurse",
+    "collectedAt": "2026-06-26T16:00:00.000Z",
+    "status": "Received",
+    "dispatchedAt": "2026-06-26T16:15:00.000Z",
+    "pathologyAckAt": "2026-06-26T17:00:00.000Z"
+  },
+  {
+    "specimenId": "SPEC-004",
+    "caseId": "CASE-009",
+    "label": "Omentum biopsy",
+    "containerType": "Formalin jar",
+    "collectedBy": "Circulating Nurse",
+    "collectedAt": "2026-06-27T12:00:00.000Z",
+    "status": "Collected",
+    "dispatchedAt": null,
+    "pathologyAckAt": null
+  }
+]

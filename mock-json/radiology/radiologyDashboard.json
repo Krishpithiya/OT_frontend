@@ -1,0 +1,163 @@
+{
+  "date": "2026-06-08",
+  "ordersToday": 50,
+  "scheduledToday": 18,
+  "inWorklist": 29,
+  "inProgress": 6,
+  "completedToday": 5,
+  "reportedToday": 8,
+  "releasedToday": 8,
+  "criticalFindings": 13,
+  "noShows": 0,
+  "avgTATMins": 62,
+  "pendingReports": 10,
+  "modalityLoad": [
+    {
+      "modality": "CT",
+      "count": 14,
+      "loadPercent": 64
+    },
+    {
+      "modality": "MRI",
+      "count": 5,
+      "loadPercent": 46
+    },
+    {
+      "modality": "X-Ray",
+      "count": 5,
+      "loadPercent": 72
+    },
+    {
+      "modality": "USG",
+      "count": 3,
+      "loadPercent": 90
+    },
+    {
+      "modality": "Mammography",
+      "count": 3,
+      "loadPercent": 88
+    },
+    {
+      "modality": "Fluoroscopy",
+      "count": 2,
+      "loadPercent": 85
+    },
+    {
+      "modality": "DEXA",
+      "count": 2,
+      "loadPercent": 69
+    }
+  ],
+  "radiologistLoad": [
+    {
+      "radiologistId": "RAD-001",
+      "count": 6
+    },
+    {
+      "radiologistId": "RAD-002",
+      "count": 11
+    },
+    {
+      "radiologistId": "RAD-003",
+      "count": 9
+    },
+    {
+      "radiologistId": "RAD-004",
+      "count": 9
+    },
+    {
+      "radiologistId": "RAD-005",
+      "count": 3
+    },
+    {
+      "radiologistId": "RAD-006",
+      "count": 8
+    },
+    {
+      "radiologistId": "RAD-007",
+      "count": 11
+    },
+    {
+      "radiologistId": "RAD-008",
+      "count": 4
+    },
+    {
+      "radiologistId": "RAD-009",
+      "count": 2
+    },
+    {
+      "radiologistId": "RAD-010",
+      "count": 9
+    },
+    {
+      "radiologistId": "RAD-011",
+      "count": 11
+    },
+    {
+      "radiologistId": "RAD-012",
+      "count": 4
+    }
+  ],
+  "technicianLoad": [
+    {
+      "technicianId": "TECH-001",
+      "count": 3
+    },
+    {
+      "technicianId": "TECH-002",
+      "count": 1
+    },
+    {
+      "technicianId": "TECH-003",
+      "count": 5
+    },
+    {
+      "technicianId": "TECH-004",
+      "count": 5
+    },
+    {
+      "technicianId": "TECH-005",
+      "count": 8
+    },
+    {
+      "technicianId": "TECH-006",
+      "count": 5
+    },
+    {
+      "technicianId": "TECH-007",
+      "count": 6
+    },
+    {
+      "technicianId": "TECH-008",
+      "count": 5
+    },
+    {
+      "technicianId": "TECH-009",
+      "count": 2
+    },
+    {
+      "technicianId": "TECH-010",
+      "count": 3
+    },
+    {
+      "technicianId": "TECH-011",
+      "count": 4
+    },
+    {
+      "technicianId": "TECH-012",
+      "count": 8
+    },
+    {
+      "technicianId": "TECH-013",
+      "count": 7
+    },
+    {
+      "technicianId": "TECH-014",
+      "count": 1
+    },
+    {
+      "technicianId": "TECH-015",
+      "count": 6
+    }
+  ]
+}

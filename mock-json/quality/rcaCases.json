@@ -1,0 +1,138 @@
+[
+  {
+    "rcaId": "RCA-005",
+    "incidentId": "QI-00005",
+    "methodology": "5Why",
+    "status": "In Progress",
+    "whySteps": [
+      "Why 1: Process gap",
+      "Why 2: Training gap",
+      "Why 3: Supervision gap",
+      "Why 4: Resource constraint",
+      "Why 5: Systemic policy gap"
+    ],
+    "fishboneCategories": {
+      "People": [
+        "Staff fatigue"
+      ],
+      "Process": [
+        "Handoff failure"
+      ],
+      "Equipment": [
+        "Alarm mute"
+      ],
+      "Environment": [
+        "Crowded ward"
+      ],
+      "Materials": [
+        "Label mismatch"
+      ]
+    },
+    "rootCause": "",
+    "assignedTo": "Nikhil Agarwal",
+    "createdOn": "2026-06-02",
+    "completedOn": null
+  },
+  {
+    "rcaId": "RCA-009",
+    "incidentId": "QI-00009",
+    "methodology": "Fishbone",
+    "status": "In Progress",
+    "whySteps": [
+      "Why 1: Process gap",
+      "Why 2: Training gap",
+      "Why 3: Supervision gap",
+      "Why 4: Resource constraint",
+      "Why 5: Systemic policy gap"
+    ],
+    "fishboneCategories": {
+      "People": [
+        "Staff fatigue"
+      ],
+      "Process": [
+        "Handoff failure"
+      ],
+      "Equipment": [
+        "Alarm mute"
+      ],
+      "Environment": [
+        "Crowded ward"
+      ],
+      "Materials": [
+        "Label mismatch"
+      ]
+    },
+    "rootCause": "",
+    "assignedTo": "Neha Rao",
+    "createdOn": "2026-05-04",
+    "completedOn": null
+  },
+  {
+    "rcaId": "RCA-024",
+    "incidentId": "QI-00024",
+    "methodology": "5Why",
+    "status": "In Progress",
+    "whySteps": [
+      "Why 1: Process gap",
+      "Why 2: Training gap",
+      "Why 3: Supervision gap",
+      "Why 4: Resource constraint",
+      "Why 5: Systemic policy gap"
+    ],
+    "fishboneCategories": {
+      "People": [
+        "Staff fatigue"
+      ],
+      "Process": [
+        "Handoff failure"
+      ],
+      "Equipment": [
+        "Alarm mute"
+      ],
+      "Environment": [
+        "Crowded ward"
+      ],
+      "Materials": [
+        "Label mismatch"
+      ]
+    },
+    "rootCause": "",
+    "assignedTo": "Nisha Mehta",
+    "createdOn": "2026-03-17",
+    "completedOn": null
+  },
+  {
+    "rcaId": "RCA-025",
+    "incidentId": "QI-00025",
+    "methodology": "5Why",
+    "status": "In Progress",
+    "whySteps": [
+      "Why 1: Process gap",
+      "Why 2: Training gap",
+      "Why 3: Supervision gap",
+      "Why 4: Resource constraint",
+      "Why 5: Systemic policy gap"
+    ],
+    "fishboneCategories": {
+      "People": [
+        "Staff fatigue"
+      ],
+      "Process": [
+        "Handoff failure"
+      ],
+      "Equipment": [
+        "Alarm mute"
+      ],
+      "Environment": [
+        "Crowded ward"
+      ],
+      "Materials": [
+        "Label mismatch"
+      ]
+    },
+    "rootCause": "",
+    "assignedTo": "Lakshmi Shah",
+    "createdOn": "2026-04-23",
+    "completedOn": null
+  }
+]

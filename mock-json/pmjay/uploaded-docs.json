@@ -1,0 +1,18 @@
+{
+  "PMC-2024-10005": [
+    "clinical_justification"
+  ],
+  "PMC-2024-10006": [
+    "discharge_summary",
+    "preauth_approval",
+    "itemized_bill",
+    "clinical_justification",
+    "investigation_report",
+    "id_proof"
+  ],
+  "PMC-2024-10007": [
+    "clinical_justification",
+    "investigation_report",
+    "id_proof"
+  ]
+}

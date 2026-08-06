@@ -1,0 +1,13 @@
+[
+  {
+    "logId": "ILOG-001",
+    "caseId": "CASE-002",
+    "implantId": "IMP-001",
+    "implantName": "Total Knee Prosthesis - Zimmer",
+    "batchNo": "ZK2026-4412",
+    "udi": "00812345678901",
+    "implantedSite": "Right knee",
+    "implantedBy": "Dr. Priya Nair",
+    "implantedAt": "2026-06-24T11:54:00.790Z"
+  }
+]

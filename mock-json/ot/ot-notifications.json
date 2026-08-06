@@ -1,0 +1,65 @@
+[
+  {
+    "notificationId": "NOTIF-001",
+    "caseId": "CASE-008",
+    "event": "ot.case.delayed",
+    "message": "CASE-008 delayed: Anaesthesia delay (45 min)",
+    "targetRole": "OT Coordinator",
+    "read": false,
+    "createdAt": "2026-06-27T08:00:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-002",
+    "caseId": "CASE-009",
+    "event": "ot.emergency.inserted",
+    "message": "Emergency laparotomy inserted in OT-2",
+    "targetRole": "All",
+    "read": false,
+    "createdAt": "2026-06-27T11:00:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-003",
+    "caseId": "CASE-005",
+    "event": "ot.count.mismatch",
+    "message": "Count mismatch on CASE-005 — manager review required",
+    "targetRole": "OT Manager",
+    "read": true,
+    "createdAt": "2026-06-27T10:45:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-004",
+    "caseId": "CASE-006",
+    "event": "ot.pacu.bed_needed",
+    "message": "PACU handover pending acceptance for CASE-006",
+    "targetRole": "PACU Nurse",
+    "read": false,
+    "createdAt": "2026-06-27T13:00:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-005",
+    "caseId": "CASE-007",
+    "event": "ot.note.pending_finalization",
+    "message": "Operative note draft ready for CASE-007",
+    "targetRole": "Surgeon",
+    "read": false,
+    "createdAt": "2026-06-26T16:30:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-006",
+    "caseId": "CASE-002",
+    "event": "ot.cssd.tray_unavailable",
+    "message": "Orthopaedic TKR set dispatched to CASE-002",
+    "targetRole": "CSSD User",
+    "read": true,
+    "createdAt": "2026-06-27T07:00:00.000Z"
+  },
+  {
+    "notificationId": "NOTIF-007",
+    "caseId": null,
+    "event": "ot.preop.task_due",
+    "message": "3 cases pending anaesthesia clearance today",
+    "targetRole": "Anaesthetist",
+    "read": false,
+    "createdAt": "2026-06-27T06:00:00.000Z"
+  }
+]

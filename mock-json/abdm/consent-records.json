@@ -1,0 +1,1181 @@
+[
+  {
+    "consentRequestId": "CR-20240615-0001",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0011-1111-1111",
+    "patientAbhaAddress": "ramesh.kumar70@abdm",
+    "patientName": "Ramesh Kumar",
+    "requestedBy": {
+      "doctorName": "Dr. Agarwal",
+      "doctorId": "DR-001",
+      "hprId": "HPR-33-2024-0091",
+      "department": "General Medicine",
+      "designation": "Senior Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": {
+      "id": "CA-20240615-0001",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000000",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-001",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "ramesh.kumar70@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0002",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0022-2222-2222",
+    "patientAbhaAddress": "priya.sharma71@abdm",
+    "patientName": "Priya Sharma",
+    "requestedBy": {
+      "doctorName": "Dr. Banerjee",
+      "doctorId": "DR-002",
+      "hprId": "HPR-33-2024-0092",
+      "department": "Cardiology",
+      "designation": "Senior Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "HPAYMT",
+      "display": "Healthcare Payment",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": {
+      "id": "CA-20240615-0002",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000001",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-002",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "priya.sharma71@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0003",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0033-3333-3333",
+    "patientAbhaAddress": "amit.patel72@abdm",
+    "patientName": "Amit Patel",
+    "requestedBy": {
+      "doctorName": "Dr. Chopra",
+      "doctorId": "DR-003",
+      "hprId": "HPR-33-2024-0093",
+      "department": "Orthopedics",
+      "designation": "Senior Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "PATRQT",
+      "display": "Patient Requested",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": {
+      "id": "CA-20240615-0003",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000002",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-003",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "amit.patel72@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0004",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0044-4444-4444",
+    "patientAbhaAddress": "sunita.reddy73@abdm",
+    "patientName": "Sunita Reddy",
+    "requestedBy": {
+      "doctorName": "Dr. Desai",
+      "doctorId": "DR-004",
+      "hprId": "HPR-33-2024-0094",
+      "department": "Pediatrics",
+      "designation": "Senior Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "BTG",
+      "display": "Break the Glass",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "btgReason": "Patient unconscious",
+    "guardianConsent": false,
+    "consentArtifact": {
+      "id": "CA-20240615-0004",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000003",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-004",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "sunita.reddy73@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0005",
+    "status": "DENIED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:15:00Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0055-5555-5555",
+    "patientAbhaAddress": "vikram.singh74@abdm",
+    "patientName": "Vikram Singh",
+    "requestedBy": {
+      "doctorName": "Dr. Fernandes",
+      "doctorId": "DR-005",
+      "hprId": "HPR-33-2024-0095",
+      "department": "Gynecology",
+      "designation": "Senior Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "DSRCH",
+      "display": "Research",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "denialReason": "Patient declined data sharing for this purpose",
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-005",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_DENIED",
+        "actor": "vikram.singh74@abdm",
+        "timestamp": "2024-06-15T09:20:00Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0006",
+    "status": "DENIED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:15:00Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0066-6666-6666",
+    "patientAbhaAddress": "anita.desai75@abdm",
+    "patientName": "Anita Desai",
+    "requestedBy": {
+      "doctorName": "Dr. Gupta",
+      "doctorId": "DR-006",
+      "hprId": "HPR-33-2024-0096",
+      "department": "Dermatology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "HPAYMT",
+      "display": "Healthcare Payment",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "denialReason": "Patient declined data sharing for this purpose",
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-006",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_DENIED",
+        "actor": "anita.desai75@abdm",
+        "timestamp": "2024-06-15T09:20:00Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0007",
+    "status": "EXPIRED",
+    "createdAt": "2023-06-15T09:15:00Z",
+    "updatedAt": "2023-06-15T09:15:00Z",
+    "expiresAt": "2023-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0077-7777-7777",
+    "patientAbhaAddress": "suresh.iyer76@abdm",
+    "patientName": "Suresh Iyer",
+    "requestedBy": {
+      "doctorName": "Dr. Hegde",
+      "doctorId": "DR-007",
+      "hprId": "HPR-33-2024-0097",
+      "department": "ENT",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2023-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2023-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-007",
+        "timestamp": "2023-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2023-06-15T09:15:00Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0008",
+    "status": "EXPIRED",
+    "createdAt": "2023-06-15T09:15:00Z",
+    "updatedAt": "2023-06-15T09:15:00Z",
+    "expiresAt": "2023-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0088-8888-8888",
+    "patientAbhaAddress": "kavita.nair77@abdm",
+    "patientName": "Kavita Nair",
+    "requestedBy": {
+      "doctorName": "Dr. Iyer",
+      "doctorId": "DR-008",
+      "hprId": "HPR-33-2024-0098",
+      "department": "Ophthalmology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2023-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2023-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-008",
+        "timestamp": "2023-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2023-06-15T09:15:00Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0009",
+    "status": "REVOKED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:15:00Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0099-9999-9999",
+    "patientAbhaAddress": "rahul.mehta78@abdm",
+    "patientName": "Rahul Mehta",
+    "requestedBy": {
+      "doctorName": "Dr. Joshi",
+      "doctorId": "DR-009",
+      "hprId": "HPR-33-2024-0099",
+      "department": "Neurology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "revokedBy": "rahul.mehta78@abdm",
+    "revokeReason": "Patient revoked consent via PHR app",
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-009",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0010",
+    "status": "REQUESTED",
+    "createdAt": "2026-06-25T06:52:52.362Z",
+    "updatedAt": "2026-06-25T06:52:52.362Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0111-1111-1110",
+    "patientAbhaAddress": "deepa.joshi79@abdm",
+    "patientName": "Deepa Joshi",
+    "requestedBy": {
+      "doctorName": "Dr. Kapoor",
+      "doctorId": "DR-010",
+      "hprId": "HPR-33-2024-0100",
+      "department": "Gastroenterology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2026-06-25T06:52:52.362Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-010",
+        "timestamp": "2026-06-25T06:52:52.362Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2026-06-25T06:52:52.362Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0011",
+    "status": "REQUESTED",
+    "createdAt": "2026-06-25T06:52:52.367Z",
+    "updatedAt": "2026-06-25T06:52:52.367Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0122-2222-2221",
+    "patientAbhaAddress": "arun.menon80@abdm",
+    "patientName": "Arun Menon",
+    "requestedBy": {
+      "doctorName": "Dr. Lal",
+      "doctorId": "DR-011",
+      "hprId": "HPR-33-2024-0101",
+      "department": "Pulmonology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "HPAYMT",
+      "display": "Healthcare Payment",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2026-06-25T06:52:52.367Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-011",
+        "timestamp": "2026-06-25T06:52:52.367Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2026-06-25T06:52:52.367Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0012",
+    "status": "REQUESTED",
+    "createdAt": "2026-06-25T06:52:52.367Z",
+    "updatedAt": "2026-06-25T06:52:52.367Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0133-3333-3332",
+    "patientAbhaAddress": "meera.shah81@abdm",
+    "patientName": "Meera Shah",
+    "requestedBy": {
+      "doctorName": "Dr. Menon",
+      "doctorId": "DR-012",
+      "hprId": "HPR-33-2024-0102",
+      "department": "Urology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "DSRCH",
+      "display": "Research",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": null,
+    "notification": {
+      "sentAt": "2026-06-25T06:52:52.367Z",
+      "channel": "PHR_APP",
+      "acknowledged": false,
+      "respondedAt": null,
+      "responseTime": null
+    },
+    "fetchedRecords": null,
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-012",
+        "timestamp": "2026-06-25T06:52:52.367Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2026-06-25T06:52:52.367Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0013",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0144-4444-4443",
+    "patientAbhaAddress": "kiran.rao82@abdm",
+    "patientName": "Kiran Rao",
+    "requestedBy": {
+      "doctorName": "Dr. Nair",
+      "doctorId": "DR-013",
+      "hprId": "HPR-33-2024-0103",
+      "department": "General Medicine",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2022-0310",
+      "name": "Civil Hospital Rajkot"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": {
+      "id": "CA-20240615-0013",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000012",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-013",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "kiran.rao82@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0014",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0155-5555-5554",
+    "patientAbhaAddress": "pooja.agarwal83@abdm",
+    "patientName": "Pooja Agarwal",
+    "requestedBy": {
+      "doctorName": "Dr. Patel",
+      "doctorId": "DR-014",
+      "hprId": "HPR-33-2024-0104",
+      "department": "Cardiology",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2022-0310",
+      "name": "Civil Hospital Rajkot"
+    },
+    "purpose": {
+      "code": "CAREMGT",
+      "display": "Care Management",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "consentArtifact": {
+      "id": "CA-20240615-0014",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000013",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-014",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "pooja.agarwal83@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  },
+  {
+    "consentRequestId": "CR-20240615-0015",
+    "status": "GRANTED",
+    "createdAt": "2024-06-15T09:15:00Z",
+    "updatedAt": "2024-06-15T09:18:32Z",
+    "expiresAt": "2024-12-15T23:59:59Z",
+    "patientAbhaNumber": "43-0166-6666-6665",
+    "patientAbhaAddress": "sanjay.gupta84@abdm",
+    "patientName": "Sanjay Gupta",
+    "requestedBy": {
+      "doctorName": "Dr. Reddy",
+      "doctorId": "DR-015",
+      "hprId": "HPR-33-2024-0105",
+      "department": "Orthopedics",
+      "designation": "Consultant"
+    },
+    "hiu": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "hip": {
+      "id": "HFR-GJ-H-2024-0551",
+      "name": "Lifeline Multispeciality Hospital"
+    },
+    "purpose": {
+      "code": "BTG",
+      "display": "Break the Glass",
+      "description": "For patient care and treatment at this facility"
+    },
+    "hiTypes": [
+      "OPConsultation",
+      "DiagnosticReport",
+      "Prescription"
+    ],
+    "dateRange": {
+      "from": "2022-01-01T00:00:00Z",
+      "to": "2024-06-15T23:59:59Z"
+    },
+    "permission": {
+      "accessMode": "VIEW",
+      "dataEraseAt": "2024-12-15T23:59:59Z",
+      "frequency": {
+        "unit": "HOUR",
+        "value": 24,
+        "repeats": 0
+      }
+    },
+    "btgReason": "Patient unconscious",
+    "guardianConsent": true,
+    "consentArtifact": {
+      "id": "CA-20240615-0015",
+      "createdAt": "2024-06-15T09:18:32Z",
+      "signature": "MOCK-SHA256-SIG-00000000000000000000000000000014",
+      "valid": true
+    },
+    "notification": {
+      "sentAt": "2024-06-15T09:15:00Z",
+      "channel": "PHR_APP",
+      "acknowledged": true,
+      "respondedAt": "2024-06-15T09:18:32Z",
+      "responseTime": "3m 2s"
+    },
+    "fetchedRecords": {
+      "count": 7,
+      "fetchedAt": "2024-06-15T09:19:45Z",
+      "breakdown": {
+        "OPConsultation": 3,
+        "DiagnosticReport": 2,
+        "Prescription": 2
+      }
+    },
+    "auditLog": [
+      {
+        "event": "CONSENT_REQUESTED",
+        "actor": "DR-015",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "NOTIFICATION_SENT",
+        "actor": "ABDM_GATEWAY",
+        "timestamp": "2024-06-15T09:15:00Z"
+      },
+      {
+        "event": "CONSENT_GRANTED",
+        "actor": "sanjay.gupta84@abdm",
+        "timestamp": "2024-06-15T09:18:32Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "txnId": "POS-001",
+    "employeeId": "EMP-442",
+    "employeeName": "Dr. Sharma",
+    "items": "Thali + Tea",
+    "amount": 85,
+    "mealPlanDeducted": 60,
+    "paidAt": "2026-06-24T13:00:00"
+  },
+  {
+    "txnId": "POS-002",
+    "employeeId": "EMP-118",
+    "employeeName": "Nurse Kavita",
+    "items": "Sandwich + Juice",
+    "amount": 95,
+    "mealPlanDeducted": 50,
+    "paidAt": "2026-06-24T13:15:00"
+  }
+]

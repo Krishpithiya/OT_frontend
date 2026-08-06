@@ -1,0 +1,22 @@
+[
+  {
+    "dispatchId": "MD-001",
+    "orderId": "DO-003",
+    "ward": "General Ward B",
+    "meal": "Lunch",
+    "qrCode": "WARD-GWB-LUNCH",
+    "status": "Pending",
+    "dispatchedAt": null,
+    "dispatchedBy": null
+  },
+  {
+    "dispatchId": "MD-002",
+    "orderId": "DO-002",
+    "ward": "ICU",
+    "meal": "Lunch",
+    "qrCode": "WARD-ICU-LUNCH",
+    "status": "Dispatched",
+    "dispatchedAt": "2026-06-24T12:05:00",
+    "dispatchedBy": "Kitchen Mgr Raj"
+  }
+]

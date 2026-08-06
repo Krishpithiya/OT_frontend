@@ -1,0 +1,50 @@
+[
+  {
+    "eventId": "EVT-001",
+    "caseId": "CASE-004",
+    "eventType": "incision",
+    "description": "Pfannenstiel incision made",
+    "recordedBy": "Dr. Surgeon",
+    "recordedAt": "2026-06-27T09:05:00.000Z"
+  },
+  {
+    "eventId": "EVT-002",
+    "caseId": "CASE-004",
+    "eventType": "critical_event",
+    "description": "Estimated blood loss 400ml — controlled",
+    "recordedBy": "Anaesthetist",
+    "recordedAt": "2026-06-27T09:20:00.000Z"
+  },
+  {
+    "eventId": "EVT-003",
+    "caseId": "CASE-005",
+    "eventType": "incision",
+    "description": "Left pterional craniotomy commenced",
+    "recordedBy": "Dr. Arun Krishnan",
+    "recordedAt": "2026-06-27T10:00:00.000Z"
+  },
+  {
+    "eventId": "EVT-004",
+    "caseId": "CASE-003",
+    "eventType": "antibiotic",
+    "description": "Cefazolin 2g given at 08:55",
+    "recordedBy": "Anaesthetist",
+    "recordedAt": "2026-06-27T08:55:00.000Z"
+  },
+  {
+    "eventId": "EVT-005",
+    "caseId": "CASE-007",
+    "eventType": "closure",
+    "description": "Abdominal closure in layers",
+    "recordedBy": "Dr. Rajesh Mehta",
+    "recordedAt": "2026-06-26T15:45:00.000Z"
+  },
+  {
+    "eventId": "EVT-006",
+    "caseId": "CASE-009",
+    "eventType": "incision",
+    "description": "Midline laparotomy",
+    "recordedBy": "Dr. Surgeon",
+    "recordedAt": "2026-06-27T11:30:00.000Z"
+  }
+]

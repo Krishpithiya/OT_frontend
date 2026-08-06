@@ -1,0 +1,155 @@
+[
+  {
+    "noteId": "ON-001",
+    "caseId": "CASE-005",
+    "status": "finalized",
+    "currentVersion": 1,
+    "versions": [
+      {
+        "versionId": "NV-CASE-005-1",
+        "noteId": "ON-001",
+        "version": 1,
+        "sections": {
+          "preOperativeDiagnosis": [
+            "Glioblastoma"
+          ],
+          "postOperativeDiagnosis": [
+            "Glioblastoma"
+          ],
+          "procedurePerformed": [
+            "Craniotomy for Tumour"
+          ],
+          "procedureCodeSuggestions": [
+            "00B00ZZ"
+          ],
+          "indication": "Glioblastoma",
+          "findings": "Findings consistent with Glioblastoma. Procedure completed as planned.",
+          "techniqueNarrative": "Patient positioned appropriately. Standard prep and drape. Craniotomy for Tumour performed. Hemostasis achieved. Wound closed in layers.",
+          "anesthesiaType": "Spinal",
+          "estimatedBloodLoss": "200 ml",
+          "specimens": [
+            "Brain tumour — sent to histopathology"
+          ],
+          "implants": [
+            "None"
+          ],
+          "complications": "None",
+          "drains": "None",
+          "closure": "Skin closed with subcuticular suture",
+          "postOperativePlan": "Monitor in ICU. Continue IV fluids and analgesia.",
+          "disposition": "ICU"
+        },
+        "dictatedText": "POD note for Craniotomy for Tumour. EBL 200ml. No complications.",
+        "inputMode": "text",
+        "aiGenerated": true,
+        "aiModel": "mock-ot-note-v1",
+        "createdBy": "Dr. Arun Krishnan",
+        "createdAt": "2026-06-27T12:00:00.000Z"
+      }
+    ],
+    "finalizedBy": "Dr. Arun Krishnan",
+    "finalizedAt": "2026-06-27T12:30:00.000Z"
+  },
+  {
+    "noteId": "ON-002",
+    "caseId": "CASE-006",
+    "status": "draft",
+    "currentVersion": 1,
+    "versions": [
+      {
+        "versionId": "NV-CASE-006-1",
+        "noteId": "ON-002",
+        "version": 1,
+        "sections": {
+          "preOperativeDiagnosis": [
+            "BPH"
+          ],
+          "postOperativeDiagnosis": [
+            "BPH"
+          ],
+          "procedurePerformed": [
+            "TURP"
+          ],
+          "procedureCodeSuggestions": [
+            "0VT58ZZ"
+          ],
+          "indication": "BPH",
+          "findings": "Findings consistent with BPH. Procedure completed as planned.",
+          "techniqueNarrative": "Patient positioned appropriately. Standard prep and drape. TURP performed. Hemostasis achieved. Wound closed in layers.",
+          "anesthesiaType": "General",
+          "estimatedBloodLoss": "200 ml",
+          "specimens": [
+            "None"
+          ],
+          "implants": [
+            "None"
+          ],
+          "complications": "None",
+          "drains": "None",
+          "closure": "Skin closed with subcuticular suture",
+          "postOperativePlan": "PACU recovery then ward. DVT prophylaxis.",
+          "disposition": "PACU → Ward"
+        },
+        "dictatedText": "POD note for TURP. EBL 200ml. No complications.",
+        "inputMode": "text",
+        "aiGenerated": true,
+        "aiModel": "mock-ot-note-v1",
+        "createdBy": "Dr. Suresh Iyer",
+        "createdAt": "2026-06-27T12:00:00.000Z"
+      }
+    ],
+    "finalizedBy": null,
+    "finalizedAt": null
+  },
+  {
+    "noteId": "ON-003",
+    "caseId": "CASE-007",
+    "status": "finalized",
+    "currentVersion": 1,
+    "versions": [
+      {
+        "versionId": "NV-CASE-007-1",
+        "noteId": "ON-003",
+        "version": 1,
+        "sections": {
+          "preOperativeDiagnosis": [
+            "Acute appendicitis"
+          ],
+          "postOperativeDiagnosis": [
+            "Acute appendicitis"
+          ],
+          "procedurePerformed": [
+            "Open Appendectomy"
+          ],
+          "procedureCodeSuggestions": [
+            "0DTJ0ZZ"
+          ],
+          "indication": "Acute appendicitis",
+          "findings": "Findings consistent with Acute appendicitis. Procedure completed as planned.",
+          "techniqueNarrative": "Patient positioned appropriately. Standard prep and drape. Open Appendectomy performed. Hemostasis achieved. Wound closed in layers.",
+          "anesthesiaType": "General",
+          "estimatedBloodLoss": "200 ml",
+          "specimens": [
+            "Appendix"
+          ],
+          "implants": [
+            "None"
+          ],
+          "complications": "None",
+          "drains": "None",
+          "closure": "Skin closed with subcuticular suture",
+          "postOperativePlan": "PACU recovery then ward. DVT prophylaxis.",
+          "disposition": "PACU → Ward"
+        },
+        "dictatedText": "POD note for Open Appendectomy. EBL 200ml. No complications.",
+        "inputMode": "text",
+        "aiGenerated": true,
+        "aiModel": "mock-ot-note-v1",
+        "createdBy": "Dr. Rajesh Mehta",
+        "createdAt": "2026-06-27T12:00:00.000Z"
+      }
+    ],
+    "finalizedBy": "Dr. Rajesh Mehta",
+    "finalizedAt": "2026-06-27T12:30:00.000Z"
+  }
+]

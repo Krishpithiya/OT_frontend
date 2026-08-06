@@ -1,0 +1,32 @@
+[
+  {
+    "itemId": "INV-001",
+    "name": "Basmati Rice",
+    "category": "Grains",
+    "qty": 120,
+    "unit": "kg",
+    "expiryDate": "2026-09-15",
+    "reorderLevel": 50,
+    "autoPoTriggered": false
+  },
+  {
+    "itemId": "INV-002",
+    "name": "Toor Dal",
+    "category": "Pulses",
+    "qty": 18,
+    "unit": "kg",
+    "expiryDate": "2026-08-01",
+    "reorderLevel": 25,
+    "autoPoTriggered": true
+  },
+  {
+    "itemId": "INV-003",
+    "name": "Cooking Oil",
+    "category": "Oils",
+    "qty": 45,
+    "unit": "L",
+    "expiryDate": "2026-07-20",
+    "reorderLevel": 30,
+    "autoPoTriggered": false
+  }
+]

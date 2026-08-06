@@ -1,0 +1,32 @@
+[
+  {
+    "alertId": "RE-001",
+    "uhid": "UHID-10089",
+    "patientName": "Sunita Devi",
+    "ward": "ICU",
+    "reason": "Low Intake",
+    "lastReview": "2026-06-21",
+    "dueDate": "2026-06-24",
+    "acknowledged": false
+  },
+  {
+    "alertId": "RE-002",
+    "uhid": "UHID-10042",
+    "patientName": "Ramesh Kumar",
+    "ward": "General Ward A",
+    "reason": "Scheduled",
+    "lastReview": "2026-06-19",
+    "dueDate": "2026-06-24",
+    "acknowledged": false
+  },
+  {
+    "alertId": "RE-003",
+    "uhid": "UHID-10201",
+    "patientName": "Vikram Shah",
+    "ward": "Post-Op",
+    "reason": "Clinical Change",
+    "lastReview": "2026-06-23",
+    "dueDate": "2026-06-25",
+    "acknowledged": true
+  }
+]

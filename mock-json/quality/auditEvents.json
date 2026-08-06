@@ -1,0 +1,42 @@
+[
+  {
+    "auditId": "AUD-001",
+    "chapter": "AAC",
+    "title": "Access & Continuity of Care",
+    "scheduledDate": "2026-06-27",
+    "auditor": "Quality Manager",
+    "status": "Scheduled",
+    "findings": "",
+    "completedOn": null
+  },
+  {
+    "auditId": "AUD-002",
+    "chapter": "COP",
+    "title": "Care of Patients",
+    "scheduledDate": "2026-06-20",
+    "auditor": "Dr. Mehta",
+    "status": "Overdue",
+    "findings": "",
+    "completedOn": null
+  },
+  {
+    "auditId": "AUD-003",
+    "chapter": "PRE",
+    "title": "Patient Rights & Education",
+    "scheduledDate": "2026-06-15",
+    "auditor": "Quality Officer",
+    "status": "Completed",
+    "findings": "2 minor NCs logged",
+    "completedOn": "2026-06-17"
+  },
+  {
+    "auditId": "AUD-004",
+    "chapter": "HIC",
+    "title": "Hospital Infection Control",
+    "scheduledDate": "2026-07-07",
+    "auditor": "IPCC Lead",
+    "status": "Scheduled",
+    "findings": "",
+    "completedOn": null
+  }
+]

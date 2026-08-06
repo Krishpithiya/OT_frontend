@@ -1,0 +1,26 @@
+[
+  {
+    "requestId": "BR-001",
+    "assetId": "AST-0007",
+    "assetName": "Central AC Plant",
+    "urgency": "High",
+    "description": "Compressor failure — ward cooling affected",
+    "photoNote": "photo-ac-compressor.jpg",
+    "reportedBy": "Ward In-charge",
+    "reportedOn": "2026-06-24",
+    "status": "WO Created",
+    "workOrderId": "WO-001"
+  },
+  {
+    "requestId": "BR-002",
+    "assetId": "AST-0003",
+    "assetName": "Ventilator ICU-01",
+    "urgency": "Critical",
+    "description": "Alarm not silencing",
+    "photoNote": "",
+    "reportedBy": "ICU Nurse",
+    "reportedOn": "2026-06-25",
+    "status": "Open",
+    "workOrderId": null
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "SH-001",
+    "shiftPeriod": {
+      "start": "2026-06-07T22:00:00.000Z",
+      "end": "2026-06-08T06:00:00.000Z"
+    },
+    "staffName": "Vikram Singh",
+    "incomingStaff": "Priya Sharma",
+    "notes": "Dr. Iyer on leave tomorrow. 2 pending admissions.",
+    "completedAt": "2026-06-08T06:05:00.000Z",
+    "summary": {
+      "totalRegistrations": 12,
+      "opdCheckins": 18,
+      "tokensIssued": 22,
+      "tokensClosed": 20,
+      "noShows": 2,
+      "admissionsProcessed": 1,
+      "copaymentsTotal": 4500,
+      "unresolvedAlerts": 3,
+      "pendingAdmissions": 2,
+      "activeVisitorPasses": 5
+    }
+  },
+  {
+    "id": "SH-002",
+    "shiftPeriod": {
+      "start": "2026-06-07T14:00:00.000Z",
+      "end": "2026-06-07T22:00:00.000Z"
+    },
+    "staffName": "Anita Desai",
+    "incomingStaff": "Vikram Singh",
+    "notes": "MLC case in ER - coordinate with police.",
+    "completedAt": "2026-06-07T22:10:00.000Z",
+    "summary": {
+      "totalRegistrations": 15,
+      "opdCheckins": 20,
+      "tokensIssued": 25,
+      "tokensClosed": 23,
+      "noShows": 1,
+      "admissionsProcessed": 2,
+      "copaymentsTotal": 6200,
+      "unresolvedAlerts": 2,
+      "pendingAdmissions": 3,
+      "activeVisitorPasses": 7
+    }
+  }
+]

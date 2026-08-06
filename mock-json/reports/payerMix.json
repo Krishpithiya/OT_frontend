@@ -1,0 +1,230 @@
+[
+  {
+    "month": "2025-07",
+    "monthLabel": "Jul 2025",
+    "totalRevenue": 31838005,
+    "payerMixPercent": {
+      "cash": 20,
+      "corporate": 17,
+      "tpaCashless": 28,
+      "governmentSchemes": 9,
+      "upiAndCards": 26
+    },
+    "payerMixAmount": {
+      "cash": 6367601,
+      "corporate": 5412461,
+      "tpaCashless": 8914641,
+      "governmentSchemes": 2865420,
+      "upiAndCards": 8277881
+    }
+  },
+  {
+    "month": "2025-08",
+    "monthLabel": "Aug 2025",
+    "totalRevenue": 22178304,
+    "payerMixPercent": {
+      "cash": 19,
+      "corporate": 18,
+      "tpaCashless": 34,
+      "governmentSchemes": 16,
+      "upiAndCards": 13
+    },
+    "payerMixAmount": {
+      "cash": 4213878,
+      "corporate": 3992095,
+      "tpaCashless": 7540623,
+      "governmentSchemes": 3548529,
+      "upiAndCards": 2883180
+    }
+  },
+  {
+    "month": "2025-09",
+    "monthLabel": "Sep 2025",
+    "totalRevenue": 32682589,
+    "payerMixPercent": {
+      "cash": 19,
+      "corporate": 13,
+      "tpaCashless": 33,
+      "governmentSchemes": 10,
+      "upiAndCards": 25
+    },
+    "payerMixAmount": {
+      "cash": 6209692,
+      "corporate": 4248737,
+      "tpaCashless": 10785254,
+      "governmentSchemes": 3268259,
+      "upiAndCards": 8170647
+    }
+  },
+  {
+    "month": "2025-10",
+    "monthLabel": "Oct 2025",
+    "totalRevenue": 31322163,
+    "payerMixPercent": {
+      "cash": 26,
+      "corporate": 13,
+      "tpaCashless": 39,
+      "governmentSchemes": 10,
+      "upiAndCards": 12
+    },
+    "payerMixAmount": {
+      "cash": 8143762,
+      "corporate": 4071881,
+      "tpaCashless": 12215644,
+      "governmentSchemes": 3132216,
+      "upiAndCards": 3758660
+    }
+  },
+  {
+    "month": "2025-11",
+    "monthLabel": "Nov 2025",
+    "totalRevenue": 24058441,
+    "payerMixPercent": {
+      "cash": 25,
+      "corporate": 17,
+      "tpaCashless": 34,
+      "governmentSchemes": 10,
+      "upiAndCards": 14
+    },
+    "payerMixAmount": {
+      "cash": 6014610,
+      "corporate": 4089935,
+      "tpaCashless": 8179870,
+      "governmentSchemes": 2405844,
+      "upiAndCards": 3368182
+    }
+  },
+  {
+    "month": "2025-12",
+    "monthLabel": "Dec 2025",
+    "totalRevenue": 22778434,
+    "payerMixPercent": {
+      "cash": 26,
+      "corporate": 20,
+      "tpaCashless": 31,
+      "governmentSchemes": 12,
+      "upiAndCards": 11
+    },
+    "payerMixAmount": {
+      "cash": 5922393,
+      "corporate": 4555687,
+      "tpaCashless": 7061315,
+      "governmentSchemes": 2733412,
+      "upiAndCards": 2505628
+    }
+  },
+  {
+    "month": "2026-01",
+    "monthLabel": "Jan 2026",
+    "totalRevenue": 32948108,
+    "payerMixPercent": {
+      "cash": 27,
+      "corporate": 13,
+      "tpaCashless": 32,
+      "governmentSchemes": 15,
+      "upiAndCards": 13
+    },
+    "payerMixAmount": {
+      "cash": 8895989,
+      "corporate": 4283254,
+      "tpaCashless": 10543395,
+      "governmentSchemes": 4942216,
+      "upiAndCards": 4283254
+    }
+  },
+  {
+    "month": "2026-02",
+    "monthLabel": "Feb 2026",
+    "totalRevenue": 35102142,
+    "payerMixPercent": {
+      "cash": 25,
+      "corporate": 19,
+      "tpaCashless": 40,
+      "governmentSchemes": 13,
+      "upiAndCards": 5
+    },
+    "payerMixAmount": {
+      "cash": 8775536,
+      "corporate": 6669407,
+      "tpaCashless": 14040857,
+      "governmentSchemes": 4563278,
+      "upiAndCards": 1755107
+    }
+  },
+  {
+    "month": "2026-03",
+    "monthLabel": "Mar 2026",
+    "totalRevenue": 28758178,
+    "payerMixPercent": {
+      "cash": 20,
+      "corporate": 20,
+      "tpaCashless": 36,
+      "governmentSchemes": 15,
+      "upiAndCards": 9
+    },
+    "payerMixAmount": {
+      "cash": 5751636,
+      "corporate": 5751636,
+      "tpaCashless": 10352944,
+      "governmentSchemes": 4313727,
+      "upiAndCards": 2588236
+    }
+  },
+  {
+    "month": "2026-04",
+    "monthLabel": "Apr 2026",
+    "totalRevenue": 24914509,
+    "payerMixPercent": {
+      "cash": 26,
+      "corporate": 19,
+      "tpaCashless": 42,
+      "governmentSchemes": 10,
+      "upiAndCards": 5
+    },
+    "payerMixAmount": {
+      "cash": 6477772,
+      "corporate": 4733757,
+      "tpaCashless": 10464094,
+      "governmentSchemes": 2491451,
+      "upiAndCards": 1245725
+    }
+  },
+  {
+    "month": "2026-05",
+    "monthLabel": "May 2026",
+    "totalRevenue": 26115780,
+    "payerMixPercent": {
+      "cash": 18,
+      "corporate": 19,
+      "tpaCashless": 33,
+      "governmentSchemes": 11,
+      "upiAndCards": 19
+    },
+    "payerMixAmount": {
+      "cash": 4700840,
+      "corporate": 4961998,
+      "tpaCashless": 8618207,
+      "governmentSchemes": 2872736,
+      "upiAndCards": 4961998
+    }
+  },
+  {
+    "month": "2026-06",
+    "monthLabel": "Jun 2026",
+    "totalRevenue": 24480447,
+    "payerMixPercent": {
+      "cash": 28,
+      "corporate": 17,
+      "tpaCashless": 42,
+      "governmentSchemes": 9,
+      "upiAndCards": 5
+    },
+    "payerMixAmount": {
+      "cash": 6854525,
+      "corporate": 4161676,
+      "tpaCashless": 10281788,
+      "governmentSchemes": 2203240,
+      "upiAndCards": 1224022
+    }
+  }
+]

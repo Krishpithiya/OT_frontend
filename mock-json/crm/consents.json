@@ -1,0 +1,17 @@
+[
+  {
+    "consentId": "CON-001",
+    "patientName": "Anita Desai",
+    "uhid": "UHID-10042",
+    "channels": [
+      { "channel": "SMS", "optedIn": true },
+      { "channel": "Email", "optedIn": true },
+      { "channel": "WhatsApp", "optedIn": true },
+      { "channel": "Call", "optedIn": false }
+    ],
+    "auditLog": [
+      { "entryId": "AUD-01", "timestamp": "2026-06-20T10:00:00", "channel": "WhatsApp", "action": "Opt-in", "actor": "Patient" },
+      { "entryId": "AUD-02", "timestamp": "2026-06-22T14:30:00", "channel": "Call", "action": "Opt-out", "actor": "Patient" }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "scoreId": "SOFA-001",
+    "icuEncounterId": "ENC-001",
+    "uhid": "UH-2025-00001",
+    "scoredAt": "2026-06-21T14:00:00.000Z",
+    "scoredBy": "Dr. Nair",
+    "respiration": 3,
+    "coagulation": 1,
+    "liver": 0,
+    "cardiovascular": 2,
+    "cns": 2,
+    "renal": 1,
+    "totalScore": 9
+  }
+]

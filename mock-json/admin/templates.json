@@ -1,0 +1,429 @@
+[
+  {
+    "templateId": "TPL-001",
+    "templateName": "Credit Note",
+    "templateType": "WhatsApp",
+    "moduleName": "Pharmacy",
+    "version": "v3.4",
+    "active": true,
+    "updatedAt": "2026-05-05T15:18:08.730Z",
+    "updatedBy": "Rohan Mehta",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-002",
+    "templateName": "NABH Incident Form",
+    "templateType": "Email",
+    "moduleName": "Pharmacy",
+    "version": "v1.0",
+    "active": true,
+    "updatedAt": "2026-05-04T15:42:08.730Z",
+    "updatedBy": "Rahul Nair",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-003",
+    "templateName": "Wristband Label",
+    "templateType": "Print",
+    "moduleName": "Billing",
+    "version": "v2.1",
+    "active": true,
+    "updatedAt": "2026-05-02T06:26:08.730Z",
+    "updatedBy": "Rahul Sharma",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-004",
+    "templateName": "Bill Final",
+    "templateType": "Report",
+    "moduleName": "Lab",
+    "version": "v3.8",
+    "active": true,
+    "updatedAt": "2026-04-30T01:27:08.730Z",
+    "updatedBy": "Arjun Joshi",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-005",
+    "templateName": "Corporate Bill Cover",
+    "templateType": "Print",
+    "moduleName": "Radiology",
+    "version": "v2.5",
+    "active": true,
+    "updatedAt": "2026-05-04T02:27:08.730Z",
+    "updatedBy": "Deepak Pillai",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-006",
+    "templateName": "Birth Certificate Request",
+    "templateType": "Email",
+    "moduleName": "Sysadmin",
+    "version": "v2.0",
+    "active": true,
+    "updatedAt": "2026-04-12T13:50:08.730Z",
+    "updatedBy": "Vivaan Gupta",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-007",
+    "templateName": "OPD Visit Summary",
+    "templateType": "Email",
+    "moduleName": "Reports",
+    "version": "v4.4",
+    "active": false,
+    "updatedAt": "2026-05-22T01:34:08.730Z",
+    "updatedBy": "Kavya Rao",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-008",
+    "templateName": "GST Tax Invoice",
+    "templateType": "WhatsApp",
+    "moduleName": "OPD",
+    "version": "v3.3",
+    "active": true,
+    "updatedAt": "2026-04-22T06:44:08.730Z",
+    "updatedBy": "Vivaan Desai",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-009",
+    "templateName": "Referral Letter",
+    "templateType": "Email",
+    "moduleName": "Lab",
+    "version": "v3.1",
+    "active": true,
+    "updatedAt": "2026-06-06T14:32:08.730Z",
+    "updatedBy": "Vivaan Kulkarni",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-010",
+    "templateName": "OT Checklist",
+    "templateType": "WhatsApp",
+    "moduleName": "IPD",
+    "version": "v3.6",
+    "active": true,
+    "updatedAt": "2026-04-25T01:17:08.730Z",
+    "updatedBy": "Gaurav Shah",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-011",
+    "templateName": "Appointment Confirmation SMS",
+    "templateType": "Report",
+    "moduleName": "Lab",
+    "version": "v3.0",
+    "active": true,
+    "updatedAt": "2026-04-27T04:03:08.730Z",
+    "updatedBy": "Divya Gupta",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-012",
+    "templateName": "Corporate Bill Cover",
+    "templateType": "Report",
+    "moduleName": "Reception",
+    "version": "v3.3",
+    "active": true,
+    "updatedAt": "2026-05-14T16:47:08.730Z",
+    "updatedBy": "Rahul Shah",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-013",
+    "templateName": "Radiology Report Footer",
+    "templateType": "SMS",
+    "moduleName": "Reception",
+    "version": "v2.2",
+    "active": true,
+    "updatedAt": "2026-05-11T09:35:08.730Z",
+    "updatedBy": "Manish Singh",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-014",
+    "templateName": "Credit Note",
+    "templateType": "Print",
+    "moduleName": "Lab",
+    "version": "v2.3",
+    "active": false,
+    "updatedAt": "2026-06-04T13:49:08.730Z",
+    "updatedBy": "Harish Verma",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-015",
+    "templateName": "Consent Anesthesia",
+    "templateType": "Consent",
+    "moduleName": "IPD",
+    "version": "v4.0",
+    "active": true,
+    "updatedAt": "2026-04-11T03:23:08.730Z",
+    "updatedBy": "Karan Pillai",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-016",
+    "templateName": "NABH Incident Form",
+    "templateType": "Email",
+    "moduleName": "IPD",
+    "version": "v3.9",
+    "active": true,
+    "updatedAt": "2026-05-07T01:39:08.730Z",
+    "updatedBy": "Vikram Joshi",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-017",
+    "templateName": "TPA Pre-Auth Letter",
+    "templateType": "Report",
+    "moduleName": "Reports",
+    "version": "v3.4",
+    "active": true,
+    "updatedAt": "2026-05-09T02:36:08.730Z",
+    "updatedBy": "Manish Verma",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-018",
+    "templateName": "Queue Token",
+    "templateType": "WhatsApp",
+    "moduleName": "Radiology",
+    "version": "v2.8",
+    "active": true,
+    "updatedAt": "2026-05-14T04:49:08.730Z",
+    "updatedBy": "Rahul Malhotra",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-019",
+    "templateName": "Corporate Bill Cover",
+    "templateType": "Print",
+    "moduleName": "Sysadmin",
+    "version": "v4.5",
+    "active": true,
+    "updatedAt": "2026-04-18T21:05:08.730Z",
+    "updatedBy": "Rahul Sharma",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-020",
+    "templateName": "Payment Receipt",
+    "templateType": "WhatsApp",
+    "moduleName": "IPD",
+    "version": "v4.5",
+    "active": true,
+    "updatedAt": "2026-04-10T15:49:08.730Z",
+    "updatedBy": "Rohan Desai",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-021",
+    "templateName": "IPD Discharge Summary",
+    "templateType": "Print",
+    "moduleName": "IPD",
+    "version": "v1.9",
+    "active": false,
+    "updatedAt": "2026-05-29T13:42:08.730Z",
+    "updatedBy": "Meera Chatterjee",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-022",
+    "templateName": "Birth Certificate Request",
+    "templateType": "Email",
+    "moduleName": "IPD",
+    "version": "v1.0",
+    "active": true,
+    "updatedAt": "2026-04-14T11:55:08.730Z",
+    "updatedBy": "Neha Menon",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-023",
+    "templateName": "OPD Visit Summary",
+    "templateType": "Consent",
+    "moduleName": "Billing",
+    "version": "v4.9",
+    "active": true,
+    "updatedAt": "2026-05-01T18:36:08.730Z",
+    "updatedBy": "Suresh Agarwal",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-024",
+    "templateName": "Credit Note",
+    "templateType": "Consent",
+    "moduleName": "Reports",
+    "version": "v3.9",
+    "active": true,
+    "updatedAt": "2026-04-24T11:11:08.730Z",
+    "updatedBy": "Kavita Verma",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  },
+  {
+    "templateId": "TPL-025",
+    "templateName": "Credit Note",
+    "templateType": "Report",
+    "moduleName": "Reception",
+    "version": "v1.5",
+    "active": true,
+    "updatedAt": "2026-04-25T02:35:08.730Z",
+    "updatedBy": "Vivaan Desai",
+    "fields": [
+      "patientName",
+      "uhid",
+      "date",
+      "doctorName",
+      "amount"
+    ],
+    "notes": ""
+  }
+]

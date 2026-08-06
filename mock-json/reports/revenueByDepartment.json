@@ -1,0 +1,134 @@
+[
+  {
+    "departmentId": "DEPT-001",
+    "department": "Cardiology",
+    "grossRevenue": 5103320,
+    "discounts": 128277,
+    "netRevenue": 4975043,
+    "opdRevenue": 2347527,
+    "ipdRevenue": 1837195,
+    "procedureRevenue": 625165,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-002",
+    "department": "Orthopedics",
+    "grossRevenue": 6300789,
+    "discounts": 93874,
+    "netRevenue": 6206915,
+    "opdRevenue": 2205276,
+    "ipdRevenue": 3654458,
+    "procedureRevenue": 1041820,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-003",
+    "department": "General Medicine",
+    "grossRevenue": 4592812,
+    "discounts": 130691,
+    "netRevenue": 4462121,
+    "opdRevenue": 2985328,
+    "ipdRevenue": 2480118,
+    "procedureRevenue": 983323,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-004",
+    "department": "General Surgery",
+    "grossRevenue": 1875508,
+    "discounts": 209532,
+    "netRevenue": 1665976,
+    "opdRevenue": 862734,
+    "ipdRevenue": 1069040,
+    "procedureRevenue": 437808,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-005",
+    "department": "Obstetrics & Gynecology",
+    "grossRevenue": 4849132,
+    "discounts": 153238,
+    "netRevenue": 4695894,
+    "opdRevenue": 1794179,
+    "ipdRevenue": 1745688,
+    "procedureRevenue": 1126169,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-006",
+    "department": "Pediatrics",
+    "grossRevenue": 2158590,
+    "discounts": 118649,
+    "netRevenue": 2039941,
+    "opdRevenue": 992951,
+    "ipdRevenue": 949780,
+    "procedureRevenue": 294574,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-007",
+    "department": "Neurology",
+    "grossRevenue": 4183542,
+    "discounts": 246329,
+    "netRevenue": 3937213,
+    "opdRevenue": 1464240,
+    "ipdRevenue": 2049936,
+    "procedureRevenue": 818117,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-008",
+    "department": "Nephrology",
+    "grossRevenue": 3826521,
+    "discounts": 185276,
+    "netRevenue": 3641245,
+    "opdRevenue": 1645404,
+    "ipdRevenue": 2448973,
+    "procedureRevenue": 681813,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-009",
+    "department": "Oncology",
+    "grossRevenue": 4802667,
+    "discounts": 147732,
+    "netRevenue": 4654935,
+    "opdRevenue": 3073707,
+    "ipdRevenue": 2881600,
+    "procedureRevenue": 527273,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-010",
+    "department": "Pulmonology",
+    "grossRevenue": 4937249,
+    "discounts": 162626,
+    "netRevenue": 4774623,
+    "opdRevenue": 3110467,
+    "ipdRevenue": 2764859,
+    "procedureRevenue": 710748,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-011",
+    "department": "Gastroenterology",
+    "grossRevenue": 1863360,
+    "discounts": 129501,
+    "netRevenue": 1733859,
+    "opdRevenue": 1173917,
+    "ipdRevenue": 1099382,
+    "procedureRevenue": 887140,
+    "month": "2026-06"
+  },
+  {
+    "departmentId": "DEPT-012",
+    "department": "ENT",
+    "grossRevenue": 4694624,
+    "discounts": 196243,
+    "netRevenue": 4498381,
+    "opdRevenue": 2582043,
+    "ipdRevenue": 1783957,
+    "procedureRevenue": 350133,
+    "month": "2026-06"
+  }
+]

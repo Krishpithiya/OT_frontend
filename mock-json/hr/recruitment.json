@@ -1,0 +1,68 @@
+[
+  {
+    "jobId": "JOB-001",
+    "title": "Staff Nurse - ICU",
+    "department": "ICU / Critical Care",
+    "openings": 2,
+    "candidates": [
+      {
+        "candidateId": "CAND-001",
+        "name": "Meera Joshi",
+        "email": "meera.j@email.com",
+        "phone": "9988776655",
+        "experienceYears": 3,
+        "stage": "Interview",
+        "interviewNotes": "Strong ICU experience at Lilavati",
+        "appliedAt": "2025-05-10"
+      },
+      {
+        "candidateId": "CAND-002",
+        "name": "Rahul Sharma",
+        "email": "rahul.s@email.com",
+        "phone": "9988776656",
+        "experienceYears": 2,
+        "stage": "Screening",
+        "interviewNotes": "",
+        "appliedAt": "2025-05-18"
+      },
+      {
+        "candidateId": "CAND-003",
+        "name": "Deepa Menon",
+        "email": "deepa.m@email.com",
+        "phone": "9988776657",
+        "experienceYears": 5,
+        "stage": "Offer",
+        "interviewNotes": "Recommended by HOD",
+        "appliedAt": "2025-04-28"
+      }
+    ]
+  },
+  {
+    "jobId": "JOB-002",
+    "title": "HR Executive",
+    "department": "Human Resources",
+    "openings": 1,
+    "candidates": [
+      {
+        "candidateId": "CAND-004",
+        "name": "Arjun Patel",
+        "email": "arjun.p@email.com",
+        "phone": "9988776658",
+        "experienceYears": 4,
+        "stage": "Applied",
+        "interviewNotes": "",
+        "appliedAt": "2025-06-01"
+      },
+      {
+        "candidateId": "CAND-005",
+        "name": "Sneha Reddy",
+        "email": "sneha.r@email.com",
+        "phone": "9988776659",
+        "experienceYears": 6,
+        "stage": "Onboarding",
+        "interviewNotes": "Offer accepted",
+        "appliedAt": "2025-04-15"
+      }
+    ]
+  }
+]

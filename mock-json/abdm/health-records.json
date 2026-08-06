@@ -1,0 +1,744 @@
+[
+  {
+    "patientAbhaNumber": "43-0011-1111-1111",
+    "records": [
+      {
+        "id": "HR-OP-20240210-001",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Fever with body aches for 3 days",
+        "diagnosis": [
+          {
+            "code": "A90",
+            "display": "Dengue fever, unspecified",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "118/76 mmHg",
+          "pulse": "92 bpm",
+          "temp": "102.4°F",
+          "spo2": "97%",
+          "weight": "72 kg"
+        },
+        "notes": "Patient presents with high-grade fever. NS1 positive. Advised rest and hydration.",
+        "criticalFlag": false,
+        "followUpDate": "2024-02-14"
+      },
+      {
+        "id": "HR-DR-20240211-001",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2024-02-11",
+        "facilityName": "PathCare Diagnostics",
+        "facilityId": "HFR-GJ-L-2021-0089",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Meena Patel",
+        "doctorSpecialty": "Pathology",
+        "reportName": "Complete Blood Count (CBC)",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Hemoglobin",
+            "value": "13.2",
+            "unit": "g/dL",
+            "refRange": "13-17",
+            "flag": "NORMAL"
+          },
+          {
+            "test": "Platelet Count",
+            "value": "98000",
+            "unit": "/µL",
+            "refRange": "150000-400000",
+            "flag": "LOW"
+          }
+        ],
+        "impression": "Thrombocytopenia — consistent with dengue fever",
+        "criticalFlag": true,
+        "criticalReason": "Platelet count below 1 lakh",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20240210-001",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Paracetamol 650mg",
+            "sig": "TID × 5 days",
+            "route": "Oral",
+            "qty": 15
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20231105-001",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2023-11-05",
+        "facilityName": "Rajkot Civil Hospital",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Kavita Mehta",
+        "doctorSpecialty": "Surgery",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "admissionDiagnosis": "Acute Appendicitis",
+        "dischargeDiagnosis": "Post-appendectomy, uncomplicated",
+        "procedures": [
+          "Laparoscopic appendectomy"
+        ],
+        "pmjayClaimId": "CLM-GJ-2023-45678",
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "Review after 7 days.",
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-IMM-20220315-001",
+        "type": "ImmunizationRecord",
+        "typeDisplay": "Immunization Record",
+        "date": "2022-03-15",
+        "facilityName": "Urban PHC Rajkot",
+        "facilityId": "HFR-GJ-PHC-2019-0041",
+        "facilityType": "Government PHC",
+        "vaccine": "COVID-19 (Covishield)",
+        "dose": "Dose 2",
+        "batchNumber": "4120Z01",
+        "manufacturer": "Serum Institute of India",
+        "administrator": "ANM Kamla Bai",
+        "nextDoseDate": null,
+        "certificateId": "COVID-CERT-GJ-8734651",
+        "criticalFlag": false
+      }
+    ]
+  },
+  {
+    "patientAbhaNumber": "43-0022-2222-2222",
+    "records": [
+      {
+        "id": "HR-OP-20240210-001",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Fever with body aches for 3 days",
+        "diagnosis": [
+          {
+            "code": "A90",
+            "display": "Dengue fever, unspecified",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "118/76 mmHg",
+          "pulse": "92 bpm",
+          "temp": "102.4°F",
+          "spo2": "97%",
+          "weight": "72 kg"
+        },
+        "notes": "Patient presents with high-grade fever. NS1 positive. Advised rest and hydration.",
+        "criticalFlag": false,
+        "followUpDate": "2024-02-14"
+      },
+      {
+        "id": "HR-DR-20240211-001",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2024-02-11",
+        "facilityName": "PathCare Diagnostics",
+        "facilityId": "HFR-GJ-L-2021-0089",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Meena Patel",
+        "doctorSpecialty": "Pathology",
+        "reportName": "Complete Blood Count (CBC)",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Hemoglobin",
+            "value": "13.2",
+            "unit": "g/dL",
+            "refRange": "13-17",
+            "flag": "NORMAL"
+          },
+          {
+            "test": "Platelet Count",
+            "value": "98000",
+            "unit": "/µL",
+            "refRange": "150000-400000",
+            "flag": "LOW"
+          }
+        ],
+        "impression": "Thrombocytopenia — consistent with dengue fever",
+        "criticalFlag": true,
+        "criticalReason": "Platelet count below 1 lakh",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20240210-001",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Paracetamol 650mg",
+            "sig": "TID × 5 days",
+            "route": "Oral",
+            "qty": 15
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20231105-001",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2023-11-05",
+        "facilityName": "Rajkot Civil Hospital",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Kavita Mehta",
+        "doctorSpecialty": "Surgery",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "admissionDiagnosis": "Acute Appendicitis",
+        "dischargeDiagnosis": "Post-appendectomy, uncomplicated",
+        "procedures": [
+          "Laparoscopic appendectomy"
+        ],
+        "pmjayClaimId": "CLM-GJ-2023-45678",
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "Review after 7 days.",
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-IMM-20220315-001",
+        "type": "ImmunizationRecord",
+        "typeDisplay": "Immunization Record",
+        "date": "2022-03-15",
+        "facilityName": "Urban PHC Rajkot",
+        "facilityId": "HFR-GJ-PHC-2019-0041",
+        "facilityType": "Government PHC",
+        "vaccine": "COVID-19 (Covishield)",
+        "dose": "Dose 2",
+        "batchNumber": "4120Z01",
+        "manufacturer": "Serum Institute of India",
+        "administrator": "ANM Kamla Bai",
+        "nextDoseDate": null,
+        "certificateId": "COVID-CERT-GJ-8734651",
+        "criticalFlag": false
+      }
+    ]
+  },
+  {
+    "patientAbhaNumber": "43-0033-3333-3333",
+    "records": [
+      {
+        "id": "HR-OP-20240210-001",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Fever with body aches for 3 days",
+        "diagnosis": [
+          {
+            "code": "A90",
+            "display": "Dengue fever, unspecified",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "118/76 mmHg",
+          "pulse": "92 bpm",
+          "temp": "102.4°F",
+          "spo2": "97%",
+          "weight": "72 kg"
+        },
+        "notes": "Patient presents with high-grade fever. NS1 positive. Advised rest and hydration.",
+        "criticalFlag": false,
+        "followUpDate": "2024-02-14"
+      },
+      {
+        "id": "HR-DR-20240211-001",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2024-02-11",
+        "facilityName": "PathCare Diagnostics",
+        "facilityId": "HFR-GJ-L-2021-0089",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Meena Patel",
+        "doctorSpecialty": "Pathology",
+        "reportName": "Complete Blood Count (CBC)",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Hemoglobin",
+            "value": "13.2",
+            "unit": "g/dL",
+            "refRange": "13-17",
+            "flag": "NORMAL"
+          },
+          {
+            "test": "Platelet Count",
+            "value": "98000",
+            "unit": "/µL",
+            "refRange": "150000-400000",
+            "flag": "LOW"
+          }
+        ],
+        "impression": "Thrombocytopenia — consistent with dengue fever",
+        "criticalFlag": true,
+        "criticalReason": "Platelet count below 1 lakh",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20240210-001",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Paracetamol 650mg",
+            "sig": "TID × 5 days",
+            "route": "Oral",
+            "qty": 15
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20231105-001",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2023-11-05",
+        "facilityName": "Rajkot Civil Hospital",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Kavita Mehta",
+        "doctorSpecialty": "Surgery",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "admissionDiagnosis": "Acute Appendicitis",
+        "dischargeDiagnosis": "Post-appendectomy, uncomplicated",
+        "procedures": [
+          "Laparoscopic appendectomy"
+        ],
+        "pmjayClaimId": "CLM-GJ-2023-45678",
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "Review after 7 days.",
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-IMM-20220315-001",
+        "type": "ImmunizationRecord",
+        "typeDisplay": "Immunization Record",
+        "date": "2022-03-15",
+        "facilityName": "Urban PHC Rajkot",
+        "facilityId": "HFR-GJ-PHC-2019-0041",
+        "facilityType": "Government PHC",
+        "vaccine": "COVID-19 (Covishield)",
+        "dose": "Dose 2",
+        "batchNumber": "4120Z01",
+        "manufacturer": "Serum Institute of India",
+        "administrator": "ANM Kamla Bai",
+        "nextDoseDate": null,
+        "certificateId": "COVID-CERT-GJ-8734651",
+        "criticalFlag": false
+      }
+    ]
+  },
+  {
+    "patientAbhaNumber": "43-0044-4444-4444",
+    "records": [
+      {
+        "id": "HR-OP-20240210-001",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Fever with body aches for 3 days",
+        "diagnosis": [
+          {
+            "code": "A90",
+            "display": "Dengue fever, unspecified",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "118/76 mmHg",
+          "pulse": "92 bpm",
+          "temp": "102.4°F",
+          "spo2": "97%",
+          "weight": "72 kg"
+        },
+        "notes": "Patient presents with high-grade fever. NS1 positive. Advised rest and hydration.",
+        "criticalFlag": false,
+        "followUpDate": "2024-02-14"
+      },
+      {
+        "id": "HR-DR-20240211-001",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2024-02-11",
+        "facilityName": "PathCare Diagnostics",
+        "facilityId": "HFR-GJ-L-2021-0089",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Meena Patel",
+        "doctorSpecialty": "Pathology",
+        "reportName": "Complete Blood Count (CBC)",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Hemoglobin",
+            "value": "13.2",
+            "unit": "g/dL",
+            "refRange": "13-17",
+            "flag": "NORMAL"
+          },
+          {
+            "test": "Platelet Count",
+            "value": "98000",
+            "unit": "/µL",
+            "refRange": "150000-400000",
+            "flag": "LOW"
+          }
+        ],
+        "impression": "Thrombocytopenia — consistent with dengue fever",
+        "criticalFlag": true,
+        "criticalReason": "Platelet count below 1 lakh",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20240210-001",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Paracetamol 650mg",
+            "sig": "TID × 5 days",
+            "route": "Oral",
+            "qty": 15
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20231105-001",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2023-11-05",
+        "facilityName": "Rajkot Civil Hospital",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Kavita Mehta",
+        "doctorSpecialty": "Surgery",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "admissionDiagnosis": "Acute Appendicitis",
+        "dischargeDiagnosis": "Post-appendectomy, uncomplicated",
+        "procedures": [
+          "Laparoscopic appendectomy"
+        ],
+        "pmjayClaimId": "CLM-GJ-2023-45678",
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "Review after 7 days.",
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-IMM-20220315-001",
+        "type": "ImmunizationRecord",
+        "typeDisplay": "Immunization Record",
+        "date": "2022-03-15",
+        "facilityName": "Urban PHC Rajkot",
+        "facilityId": "HFR-GJ-PHC-2019-0041",
+        "facilityType": "Government PHC",
+        "vaccine": "COVID-19 (Covishield)",
+        "dose": "Dose 2",
+        "batchNumber": "4120Z01",
+        "manufacturer": "Serum Institute of India",
+        "administrator": "ANM Kamla Bai",
+        "nextDoseDate": null,
+        "certificateId": "COVID-CERT-GJ-8734651",
+        "criticalFlag": false
+      }
+    ]
+  },
+  {
+    "patientAbhaNumber": "43-0055-5555-5555",
+    "records": [
+      {
+        "id": "HR-OP-20240210-001",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Fever with body aches for 3 days",
+        "diagnosis": [
+          {
+            "code": "A90",
+            "display": "Dengue fever, unspecified",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "118/76 mmHg",
+          "pulse": "92 bpm",
+          "temp": "102.4°F",
+          "spo2": "97%",
+          "weight": "72 kg"
+        },
+        "notes": "Patient presents with high-grade fever. NS1 positive. Advised rest and hydration.",
+        "criticalFlag": false,
+        "followUpDate": "2024-02-14"
+      },
+      {
+        "id": "HR-DR-20240211-001",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2024-02-11",
+        "facilityName": "PathCare Diagnostics",
+        "facilityId": "HFR-GJ-L-2021-0089",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Meena Patel",
+        "doctorSpecialty": "Pathology",
+        "reportName": "Complete Blood Count (CBC)",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Hemoglobin",
+            "value": "13.2",
+            "unit": "g/dL",
+            "refRange": "13-17",
+            "flag": "NORMAL"
+          },
+          {
+            "test": "Platelet Count",
+            "value": "98000",
+            "unit": "/µL",
+            "refRange": "150000-400000",
+            "flag": "LOW"
+          }
+        ],
+        "impression": "Thrombocytopenia — consistent with dengue fever",
+        "criticalFlag": true,
+        "criticalReason": "Platelet count below 1 lakh",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20240210-001",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2024-02-10",
+        "facilityName": "Civil Hospital Rajkot",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Anand Shah",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Paracetamol 650mg",
+            "sig": "TID × 5 days",
+            "route": "Oral",
+            "qty": 15
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20231105-001",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2023-11-05",
+        "facilityName": "Rajkot Civil Hospital",
+        "facilityId": "HFR-GJ-H-2022-0310",
+        "facilityType": "Government",
+        "doctorName": "Dr. Kavita Mehta",
+        "doctorSpecialty": "Surgery",
+        "admissionDate": "2023-10-29",
+        "dischargeDate": "2023-11-05",
+        "admissionDiagnosis": "Acute Appendicitis",
+        "dischargeDiagnosis": "Post-appendectomy, uncomplicated",
+        "procedures": [
+          "Laparoscopic appendectomy"
+        ],
+        "pmjayClaimId": "CLM-GJ-2023-45678",
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "Review after 7 days.",
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-IMM-20220315-001",
+        "type": "ImmunizationRecord",
+        "typeDisplay": "Immunization Record",
+        "date": "2022-03-15",
+        "facilityName": "Urban PHC Rajkot",
+        "facilityId": "HFR-GJ-PHC-2019-0041",
+        "facilityType": "Government PHC",
+        "vaccine": "COVID-19 (Covishield)",
+        "dose": "Dose 2",
+        "batchNumber": "4120Z01",
+        "manufacturer": "Serum Institute of India",
+        "administrator": "ANM Kamla Bai",
+        "nextDoseDate": null,
+        "certificateId": "COVID-CERT-GJ-8734651",
+        "criticalFlag": false
+      }
+    ]
+  },
+  {
+    "patientAbhaNumber": "43-0144-4444-4443",
+    "records": [
+      {
+        "id": "HR-OP-20250512-013",
+        "type": "OPConsultation",
+        "typeDisplay": "OP Consultation",
+        "date": "2025-05-12",
+        "facilityName": "Sterling Multispeciality Hospital, Surat",
+        "facilityId": "HFR-GJ-H-2021-0188",
+        "facilityType": "Private",
+        "doctorName": "Dr. Nair",
+        "doctorSpecialty": "General Medicine",
+        "chiefComplaint": "Headache and elevated blood pressure readings at home",
+        "diagnosis": [
+          {
+            "code": "I10",
+            "display": "Essential (primary) hypertension",
+            "certainty": "Confirmed"
+          }
+        ],
+        "vitalSigns": {
+          "bp": "158/96 mmHg",
+          "pulse": "84 bpm",
+          "temp": "98.2°F",
+          "spo2": "98%",
+          "weight": "78 kg"
+        },
+        "notes": "Uncontrolled hypertension on prior amlodipine. Advised lifestyle modification and added telmisartan.",
+        "criticalFlag": false,
+        "followUpDate": "2025-06-12"
+      },
+      {
+        "id": "HR-DR-20250513-013",
+        "type": "DiagnosticReport",
+        "typeDisplay": "Diagnostic Report",
+        "date": "2025-05-13",
+        "facilityName": "Metropolis Healthcare, Surat",
+        "facilityId": "HFR-GJ-L-2020-0042",
+        "facilityType": "Private Lab",
+        "doctorName": "Dr. Nair",
+        "doctorSpecialty": "General Medicine",
+        "reportName": "Renal Function Test (RFT) + Lipid Profile",
+        "category": "LAB",
+        "findings": [
+          {
+            "test": "Serum Creatinine",
+            "value": "1.4",
+            "unit": "mg/dL",
+            "refRange": "0.7-1.3",
+            "flag": "HIGH"
+          },
+          {
+            "test": "LDL Cholesterol",
+            "value": "142",
+            "unit": "mg/dL",
+            "refRange": "<100",
+            "flag": "HIGH"
+          }
+        ],
+        "impression": "Mild renal impairment and dyslipidaemia — correlate clinically",
+        "criticalFlag": true,
+        "criticalReason": "Creatinine above reference",
+        "reportUrl": null
+      },
+      {
+        "id": "HR-RX-20250512-013",
+        "type": "Prescription",
+        "typeDisplay": "Prescription",
+        "date": "2025-05-12",
+        "facilityName": "Sterling Multispeciality Hospital, Surat",
+        "facilityId": "HFR-GJ-H-2021-0188",
+        "facilityType": "Private",
+        "doctorName": "Dr. Nair",
+        "hprVerified": true,
+        "medications": [
+          {
+            "name": "Telmisartan 40mg",
+            "sig": "OD morning",
+            "route": "Oral",
+            "qty": 30
+          },
+          {
+            "name": "Atorvastatin 10mg",
+            "sig": "OD at night",
+            "route": "Oral",
+            "qty": 30
+          }
+        ],
+        "criticalFlag": false
+      },
+      {
+        "id": "HR-DS-20240120-013",
+        "type": "DischargeSummary",
+        "typeDisplay": "Discharge Summary",
+        "date": "2024-01-20",
+        "facilityName": "City Care Hospital, Ahmedabad",
+        "facilityId": "HFR-GJ-H-2019-0440",
+        "facilityType": "Private",
+        "doctorName": "Dr. Mehta",
+        "doctorSpecialty": "General Medicine",
+        "admissionDate": "2024-01-15",
+        "dischargeDate": "2024-01-20",
+        "admissionDiagnosis": "Hypertensive urgency",
+        "dischargeDiagnosis": "Essential hypertension — controlled on oral therapy",
+        "procedures": [],
+        "dischargeCondition": "Stable",
+        "followUpInstructions": "BP monitoring twice weekly. Nephrology review if creatinine rises.",
+        "criticalFlag": false
+      }
+    ]
+  }
+]

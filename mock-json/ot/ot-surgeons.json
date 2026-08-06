@@ -1,0 +1,50 @@
+[
+  {
+    "surgeonId": "SUR-001",
+    "name": "Dr. Rajesh Mehta",
+    "specialty": "General Surgery",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-002",
+    "name": "Dr. Priya Nair",
+    "specialty": "Orthopaedics",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-003",
+    "name": "Dr. Vikram Singh",
+    "specialty": "Cardiothoracic",
+    "available": false
+  },
+  {
+    "surgeonId": "SUR-004",
+    "name": "Dr. Anjali Desai",
+    "specialty": "Obstetrics/Gynae",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-005",
+    "name": "Dr. Arun Krishnan",
+    "specialty": "Neurosurgery",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-006",
+    "name": "Dr. Suresh Iyer",
+    "specialty": "Urology",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-007",
+    "name": "Dr. Kavita Rao",
+    "specialty": "General Surgery",
+    "available": true
+  },
+  {
+    "surgeonId": "SUR-008",
+    "name": "Dr. Amit Patel",
+    "specialty": "Orthopaedics",
+    "available": true
+  }
+]

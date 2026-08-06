@@ -1,0 +1,492 @@
+[
+  {
+    "planId": "DP-00001",
+    "admissionId": "ADM-2026-00001",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "bedNumber": "GEN-B-01",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-001",
+    "targetDischargeDate": "2026-06-13",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Not Started",
+    "clinicalClearance": false,
+    "nursingClearance": false,
+    "billingClearance": false,
+    "documentsReady": false,
+    "familyInformed": false,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-001",
+    "followUpDoctorName": "Dr. Agarwal",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": false
+      },
+      {
+        "item": "Medications packed",
+        "isDone": false
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00002",
+    "admissionId": "ADM-2026-00002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "bedNumber": "GEN-C-02",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-002",
+    "targetDischargeDate": "2026-06-13",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "In Progress",
+    "clinicalClearance": false,
+    "nursingClearance": false,
+    "billingClearance": false,
+    "documentsReady": false,
+    "familyInformed": false,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-002",
+    "followUpDoctorName": "Dr. Banerjee",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": false
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00003",
+    "admissionId": "ADM-2026-00003",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "bedNumber": "GEN-D-03",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-003",
+    "targetDischargeDate": "2026-06-13",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Medically Ready",
+    "clinicalClearance": false,
+    "nursingClearance": false,
+    "billingClearance": false,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-003",
+    "followUpDoctorName": "Dr. Chopra",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": false
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00004",
+    "admissionId": "ADM-2026-00004",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "bedNumber": "GEN-E-04",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-004",
+    "targetDischargeDate": "2026-06-13",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Pending Billing",
+    "clinicalClearance": true,
+    "nursingClearance": false,
+    "billingClearance": false,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-004",
+    "followUpDoctorName": "Dr. Desai",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00005",
+    "admissionId": "ADM-2026-00005",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "bedNumber": "GEN-F-05",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-005",
+    "targetDischargeDate": "2026-06-13",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Ready to Discharge",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": false,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-005",
+    "followUpDoctorName": "Dr. Fernandes",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00006",
+    "admissionId": "ADM-2026-00006",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "bedNumber": "GEN-G-06",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-006",
+    "targetDischargeDate": "2026-06-08",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Not Started",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": true,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-006",
+    "followUpDoctorName": "Dr. Gupta",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00007",
+    "admissionId": "ADM-2026-00007",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "bedNumber": "GEN-H-07",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-007",
+    "targetDischargeDate": "2026-06-08",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "In Progress",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": true,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-007",
+    "followUpDoctorName": "Dr. Hegde",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00008",
+    "admissionId": "ADM-2026-00008",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "bedNumber": "GEN-I-08",
+    "wardId": "W-GEN-M",
+    "attendingDoctorId": "DR-008",
+    "targetDischargeDate": "2026-06-08",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Medically Ready",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": true,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-008",
+    "followUpDoctorName": "Dr. Iyer",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00009",
+    "admissionId": "ADM-2026-00009",
+    "uhid": "UH-2024-00009",
+    "patientName": "Rahul Mehta",
+    "bedNumber": "GEN-B-01",
+    "wardId": "W-GEN-F",
+    "attendingDoctorId": "DR-009",
+    "targetDischargeDate": "2026-06-08",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Pending Billing",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": true,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-009",
+    "followUpDoctorName": "Dr. Joshi",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  },
+  {
+    "planId": "DP-00010",
+    "admissionId": "ADM-2026-00010",
+    "uhid": "UH-2024-00010",
+    "patientName": "Deepa Joshi",
+    "bedNumber": "GEN-C-02",
+    "wardId": "W-GEN-F",
+    "attendingDoctorId": "DR-010",
+    "targetDischargeDate": "2026-06-08",
+    "expectedDischargeTime": "11:00",
+    "dischargeReadiness": "Ready to Discharge",
+    "clinicalClearance": true,
+    "nursingClearance": true,
+    "billingClearance": true,
+    "documentsReady": false,
+    "familyInformed": true,
+    "dischargeType": "Routine",
+    "followUpDate": "2026-06-22",
+    "followUpDoctorId": "DR-010",
+    "followUpDoctorName": "Dr. Kapoor",
+    "followUpDepartment": "General Medicine",
+    "followUpInstructions": "Follow up in OPD",
+    "homeMedications": [
+      {
+        "medicineName": "Paracetamol",
+        "dose": "500mg",
+        "frequency": "TDS",
+        "duration": "5 days",
+        "instructions": "After food"
+      }
+    ],
+    "homeEquipmentNeeded": [],
+    "transportArrangement": "Own",
+    "familyEducationDone": false,
+    "financialCounsellingDone": true,
+    "nursingChecklistItems": [
+      {
+        "item": "Identity verified",
+        "isDone": true
+      },
+      {
+        "item": "Medications packed",
+        "isDone": true
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-06-08T01:14:19.333Z",
+    "lastUpdatedAt": "2026-06-08T07:54:19.333Z"
+  }
+]

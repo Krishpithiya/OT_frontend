@@ -1,0 +1,386 @@
+[
+  {
+    "roundNoteId": "RN-00001",
+    "admissionId": "ADM-2026-00001",
+    "uhid": "UH-2024-00001",
+    "patientName": "Rajesh Kumar",
+    "bedNumber": "GEN-B-01",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "roundDate": "2026-06-08",
+    "roundTime": "8:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": true,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Agarwal"
+  },
+  {
+    "roundNoteId": "RN-00002",
+    "admissionId": "ADM-2026-00002",
+    "uhid": "UH-2024-00002",
+    "patientName": "Priya Sharma",
+    "bedNumber": "GEN-C-02",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-002",
+    "doctorName": "Dr. Banerjee",
+    "roundDate": "2026-06-08",
+    "roundTime": "9:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Banerjee"
+  },
+  {
+    "roundNoteId": "RN-00003",
+    "admissionId": "ADM-2026-00003",
+    "uhid": "UH-2024-00003",
+    "patientName": "Amit Patel",
+    "bedNumber": "GEN-D-03",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-003",
+    "doctorName": "Dr. Chopra",
+    "roundDate": "2026-06-08",
+    "roundTime": "10:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Chopra"
+  },
+  {
+    "roundNoteId": "RN-00004",
+    "admissionId": "ADM-2026-00004",
+    "uhid": "UH-2024-00004",
+    "patientName": "Sunita Reddy",
+    "bedNumber": "GEN-E-04",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-004",
+    "doctorName": "Dr. Desai",
+    "roundDate": "2026-06-08",
+    "roundTime": "11:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Desai"
+  },
+  {
+    "roundNoteId": "RN-00005",
+    "admissionId": "ADM-2026-00005",
+    "uhid": "UH-2024-00005",
+    "patientName": "Vikram Singh",
+    "bedNumber": "GEN-F-05",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-005",
+    "doctorName": "Dr. Fernandes",
+    "roundDate": "2026-06-08",
+    "roundTime": "8:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Fernandes"
+  },
+  {
+    "roundNoteId": "RN-00006",
+    "admissionId": "ADM-2026-00006",
+    "uhid": "UH-2024-00006",
+    "patientName": "Anita Desai",
+    "bedNumber": "GEN-G-06",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-006",
+    "doctorName": "Dr. Gupta",
+    "roundDate": "2026-06-08",
+    "roundTime": "9:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": true,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Gupta"
+  },
+  {
+    "roundNoteId": "RN-00007",
+    "admissionId": "ADM-2026-00007",
+    "uhid": "UH-2024-00007",
+    "patientName": "Suresh Iyer",
+    "bedNumber": "GEN-H-07",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-007",
+    "doctorName": "Dr. Hegde",
+    "roundDate": "2026-06-08",
+    "roundTime": "10:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Hegde"
+  },
+  {
+    "roundNoteId": "RN-00008",
+    "admissionId": "ADM-2026-00008",
+    "uhid": "UH-2024-00008",
+    "patientName": "Kavita Nair",
+    "bedNumber": "GEN-I-08",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-008",
+    "doctorName": "Dr. Iyer",
+    "roundDate": "2026-06-08",
+    "roundTime": "11:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Iyer"
+  },
+  {
+    "roundNoteId": "RN-00009",
+    "admissionId": "ADM-2026-00009",
+    "uhid": "UH-2024-00009",
+    "patientName": "Rahul Mehta",
+    "bedNumber": "GEN-B-01",
+    "wardId": "W-GEN-F",
+    "doctorId": "DR-009",
+    "doctorName": "Dr. Joshi",
+    "roundDate": "2026-06-08",
+    "roundTime": "8:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Joshi"
+  },
+  {
+    "roundNoteId": "RN-00010",
+    "admissionId": "ADM-2026-00010",
+    "uhid": "UH-2024-00010",
+    "patientName": "Deepa Joshi",
+    "bedNumber": "GEN-C-02",
+    "wardId": "W-GEN-F",
+    "doctorId": "DR-010",
+    "doctorName": "Dr. Kapoor",
+    "roundDate": "2026-06-08",
+    "roundTime": "9:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Kapoor"
+  },
+  {
+    "roundNoteId": "RN-00011",
+    "admissionId": "ADM-2026-00011",
+    "uhid": "UH-2024-00011",
+    "patientName": "Arun Menon",
+    "bedNumber": "GEN-D-03",
+    "wardId": "W-GEN-F",
+    "doctorId": "DR-011",
+    "doctorName": "Dr. Lal",
+    "roundDate": "2026-06-08",
+    "roundTime": "10:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": true,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Lal"
+  },
+  {
+    "roundNoteId": "RN-00012",
+    "admissionId": "ADM-2026-00012",
+    "uhid": "UH-2024-00012",
+    "patientName": "Meera Krishnan",
+    "bedNumber": "GEN-E-04",
+    "wardId": "W-GEN-F",
+    "doctorId": "DR-012",
+    "doctorName": "Dr. Menon",
+    "roundDate": "2026-06-08",
+    "roundTime": "11:30",
+    "shiftLabel": "Morning",
+    "subjective": "Patient reports improved appetite",
+    "objective": "Vitals stable",
+    "assessment": "Improving",
+    "plan": "Continue current management",
+    "pendingLabResults": [],
+    "activeIssues": [
+      "Hypertension"
+    ],
+    "actionsOrdered": [
+      "Continue medications"
+    ],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-08T08:44:19.335Z",
+    "markedReviewedBy": "Dr. Menon"
+  },
+  {
+    "roundNoteId": "RN-00013",
+    "admissionId": "ADM-2026-00026",
+    "uhid": "UH-2025-00027",
+    "patientName": "Dinesh Kulkarni",
+    "bedNumber": "GEN-K-10",
+    "wardId": "W-GEN-M",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "roundDate": "2026-06-07",
+    "roundTime": "11:15",
+    "shiftLabel": "Morning",
+    "subjective": "Fever settling, appetite improving",
+    "objective": "Temp 37.8°C, hemodynamically stable",
+    "assessment": "Acute febrile illness — responding to treatment",
+    "plan": "Continue IV antibiotics; repeat CBC tomorrow",
+    "pendingLabResults": ["CBC"],
+    "activeIssues": ["Acute febrile illness"],
+    "actionsOrdered": ["Continue ceftriaxone 1g IV BD"],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-07T11:20:00.000Z",
+    "markedReviewedBy": "Dr. Agarwal"
+  },
+  {
+    "roundNoteId": "RN-00014",
+    "admissionId": "ADM-2026-00027",
+    "uhid": "UH-2025-00026",
+    "patientName": "Shalini Rao",
+    "bedNumber": "GEN-J-09",
+    "wardId": "W-GEN-F",
+    "doctorId": "DR-001",
+    "doctorName": "Dr. Agarwal",
+    "roundDate": "2026-06-07",
+    "roundTime": "10:45",
+    "shiftLabel": "Morning",
+    "subjective": "Polyuria and fatigue; compliant with diet",
+    "objective": "RBS 312 mg/dL; BP 144/92",
+    "assessment": "T2DM — uncontrolled hyperglycemia",
+    "plan": "Insulin protocol; diabetic diet; endocrine consult",
+    "pendingLabResults": ["HbA1c", "RBS charting"],
+    "activeIssues": ["Diabetes Type 2", "Hypertension"],
+    "actionsOrdered": ["Sliding scale insulin", "Diabetic diet"],
+    "dischargeFlag": false,
+    "transferRisk": null,
+    "reviewedAt": "2026-06-07T10:50:00.000Z",
+    "markedReviewedBy": "Dr. Agarwal"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "bmwId": "BMW-001",
+    "eventDate": "2026-06-15",
+    "location": "OT-2",
+    "wasteCategory": "Yellow (Infectious)",
+    "description": "Segregation bin lid left open",
+    "severity": "Medium",
+    "linkedIncidentId": null
+  },
+  {
+    "bmwId": "BMW-002",
+    "eventDate": "2026-06-08",
+    "location": "Lab",
+    "wasteCategory": "Red (Sharp)",
+    "description": "Sharps container overfilled",
+    "severity": "High",
+    "linkedIncidentId": "QI-00006"
+  },
+  {
+    "bmwId": "BMW-003",
+    "eventDate": "2026-06-20",
+    "location": "Ward B",
+    "wasteCategory": "Blue (Glass)",
+    "description": "Mixed waste in blue bin",
+    "severity": "Low",
+    "linkedIncidentId": null
+  }
+]

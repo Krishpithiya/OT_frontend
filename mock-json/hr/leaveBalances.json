@@ -1,0 +1,98 @@
+[
+  {
+    "employeeId": "EMP-001",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 0
+  },
+  {
+    "employeeId": "EMP-002",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-003",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-004",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-005",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 0
+  },
+  {
+    "employeeId": "EMP-006",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-007",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 0
+  },
+  {
+    "employeeId": "EMP-008",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-009",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 0
+  },
+  {
+    "employeeId": "EMP-010",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-011",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 180
+  },
+  {
+    "employeeId": "EMP-012",
+    "pl": 15,
+    "sl": 8,
+    "cl": 6,
+    "el": 15,
+    "ml": 0
+  }
+]

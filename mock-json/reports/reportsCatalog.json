@@ -1,0 +1,573 @@
+[
+  {
+    "reportId": "RPT-001",
+    "reportName": "Daily MIS Dashboard",
+    "category": "Executive",
+    "roleVisibleTo": [
+      "Nursing Superintendent",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/daily-mis",
+    "description": "Day-wise OPD/IPD and revenue snapshot",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "bar",
+    "sourceModules": [
+      "HR",
+      "Radiology"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-002",
+    "reportName": "Monthly MIS Summary",
+    "category": "Executive",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/monthly-mis",
+    "description": "Consolidated monthly hospital performance",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "line",
+    "sourceModules": [
+      "IPD",
+      "HR"
+    ],
+    "ownerRole": "CFO"
+  },
+  {
+    "reportId": "RPT-003",
+    "reportName": "Revenue by Department",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "Admin",
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/revenue-department",
+    "description": "Department-wise gross and net revenue",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "pie",
+    "sourceModules": [
+      "HR",
+      "Pharmacy"
+    ],
+    "ownerRole": "Quality Manager"
+  },
+  {
+    "reportId": "RPT-004",
+    "reportName": "Revenue by Doctor",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/revenue-doctor",
+    "description": "Consultant-wise revenue contribution",
+    "refreshFrequency": "Weekly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "stackedBar",
+    "sourceModules": [
+      "Billing",
+      "OPD"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-005",
+    "reportName": "Payer Mix Analysis",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/payer-mix",
+    "description": "Cash, corporate, TPA and scheme split",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "area",
+    "sourceModules": [
+      "Inventory",
+      "Billing"
+    ],
+    "ownerRole": "Quality Manager"
+  },
+  {
+    "reportId": "RPT-006",
+    "reportName": "Expense vs Income",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "Admin",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/expense-income",
+    "description": "Operating expense ratio trends",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "table",
+    "sourceModules": [
+      "HR",
+      "Radiology"
+    ],
+    "ownerRole": "CFO"
+  },
+  {
+    "reportId": "RPT-007",
+    "reportName": "Billing Analysis",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "CFO",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/billing-analysis",
+    "description": "Bill ageing, discounts and write-offs",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "bar",
+    "sourceModules": [
+      "Billing",
+      "Lab"
+    ],
+    "ownerRole": "Admin"
+  },
+  {
+    "reportId": "RPT-008",
+    "reportName": "GST Summary",
+    "category": "Compliance",
+    "roleVisibleTo": [
+      "Medical Director",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/gst-summary",
+    "description": "Output GST with HSN breakdown",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "line",
+    "sourceModules": [
+      "Lab",
+      "Inventory"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-009",
+    "reportName": "Doctor Performance",
+    "category": "Clinical",
+    "roleVisibleTo": [
+      "HOD",
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/doctor-performance",
+    "description": "OPD volume, procedures and revenue",
+    "refreshFrequency": "Weekly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "pie",
+    "sourceModules": [
+      "Billing",
+      "HR"
+    ],
+    "ownerRole": "Quality Manager"
+  },
+  {
+    "reportId": "RPT-010",
+    "reportName": "Clinical KPI Scorecard",
+    "category": "Clinical",
+    "roleVisibleTo": [
+      "Medical Director"
+    ],
+    "defaultRoute": "/reports/clinical-kpi",
+    "description": "Length of stay, mortality and infection rates",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "stackedBar",
+    "sourceModules": [
+      "Billing",
+      "Radiology"
+    ],
+    "ownerRole": "Medical Director"
+  },
+  {
+    "reportId": "RPT-011",
+    "reportName": "Readmission Analysis",
+    "category": "Clinical",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/readmission",
+    "description": "30-day readmission by department",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "area",
+    "sourceModules": [
+      "Radiology",
+      "IPD"
+    ],
+    "ownerRole": "CFO"
+  },
+  {
+    "reportId": "RPT-012",
+    "reportName": "Specialty Performance",
+    "category": "Clinical",
+    "roleVisibleTo": [
+      "Medical Director",
+      "CFO"
+    ],
+    "defaultRoute": "/reports/specialty-performance",
+    "description": "Specialty-wise clinical and financial KPIs",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "table",
+    "sourceModules": [
+      "Radiology"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-013",
+    "reportName": "Lab TAT Report",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "Admin",
+      "Medical Director"
+    ],
+    "defaultRoute": "/reports/lab-tat",
+    "description": "Sample to report turnaround time",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "bar",
+    "sourceModules": [
+      "OPD",
+      "IPD"
+    ],
+    "ownerRole": "Quality Manager"
+  },
+  {
+    "reportId": "RPT-014",
+    "reportName": "Pharmacy Sales",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "HOD",
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/pharmacy-sales",
+    "description": "Retail and IPD pharmacy revenue",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "line",
+    "sourceModules": [
+      "Pharmacy",
+      "Billing"
+    ],
+    "ownerRole": "CFO"
+  },
+  {
+    "reportId": "RPT-015",
+    "reportName": "NABH Indicators",
+    "category": "Quality",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "CFO"
+    ],
+    "defaultRoute": "/reports/nabh-indicators",
+    "description": "Accreditation quality indicator tracker",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "pie",
+    "sourceModules": [
+      "HR",
+      "Pharmacy"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-016",
+    "reportName": "Patient Satisfaction",
+    "category": "Quality",
+    "roleVisibleTo": [
+      "CFO",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/patient-satisfaction",
+    "description": "OPD and IPD feedback scores",
+    "refreshFrequency": "Weekly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "stackedBar",
+    "sourceModules": [
+      "HR",
+      "Pharmacy"
+    ],
+    "ownerRole": "Medical Director"
+  },
+  {
+    "reportId": "RPT-017",
+    "reportName": "Incidents & Complaints",
+    "category": "Quality",
+    "roleVisibleTo": [
+      "Nursing Superintendent",
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/incidents",
+    "description": "Clinical and service incident log",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "area",
+    "sourceModules": [
+      "IPD"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-018",
+    "reportName": "Operational Drilldown",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "Medical Director",
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/operational-drilldown",
+    "description": "Bed occupancy and OT utilization",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "table",
+    "sourceModules": [
+      "Billing",
+      "OPD"
+    ],
+    "ownerRole": "Quality Manager"
+  },
+  {
+    "reportId": "RPT-019",
+    "reportName": "AR Aging",
+    "category": "Financial",
+    "roleVisibleTo": [
+      "HOD",
+      "Admin"
+    ],
+    "defaultRoute": "/reports/ar-aging",
+    "description": "Outstanding receivables ageing buckets",
+    "refreshFrequency": "Weekly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "bar",
+    "sourceModules": [
+      "HR",
+      "OPD"
+    ],
+    "ownerRole": "Medical Director"
+  },
+  {
+    "reportId": "RPT-020",
+    "reportName": "OT Utilization",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "Quality Manager"
+    ],
+    "defaultRoute": "/reports/ot-utilization",
+    "description": "Theatre hours and cancellation rate",
+    "refreshFrequency": "Weekly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "line",
+    "sourceModules": [
+      "OPD",
+      "Lab"
+    ],
+    "ownerRole": "Nursing Superintendent"
+  },
+  {
+    "reportId": "RPT-021",
+    "reportName": "Blood Bank Utilization",
+    "category": "Clinical",
+    "roleVisibleTo": [
+      "Medical Director",
+      "CFO"
+    ],
+    "defaultRoute": "/reports/blood-bank",
+    "description": "Component issue and wastage",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "pie",
+    "sourceModules": [
+      "Pharmacy",
+      "HR"
+    ],
+    "ownerRole": "Medical Director"
+  },
+  {
+    "reportId": "RPT-022",
+    "reportName": "Radiology Volume",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "Admin",
+      "CFO"
+    ],
+    "defaultRoute": "/reports/radiology-volume",
+    "description": "Modality-wise study counts",
+    "refreshFrequency": "Daily",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "stackedBar",
+    "sourceModules": [
+      "Radiology"
+    ],
+    "ownerRole": "HOD"
+  },
+  {
+    "reportId": "RPT-023",
+    "reportName": "Inventory Consumption",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "CFO",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/inventory",
+    "description": "High-value consumable usage",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": true,
+    "chartTypeDefault": "area",
+    "sourceModules": [
+      "Lab",
+      "IPD"
+    ],
+    "ownerRole": "Medical Director"
+  },
+  {
+    "reportId": "RPT-024",
+    "reportName": "HR Attendance Summary",
+    "category": "Operational",
+    "roleVisibleTo": [
+      "Quality Manager",
+      "Nursing Superintendent"
+    ],
+    "defaultRoute": "/reports/hr-attendance",
+    "description": "Shift-wise attendance compliance",
+    "refreshFrequency": "Monthly",
+    "exportFormats": [
+      "PDF",
+      "Excel",
+      "CSV"
+    ],
+    "hasDrillDown": false,
+    "chartTypeDefault": "table",
+    "sourceModules": [
+      "Pharmacy",
+      "Lab"
+    ],
+    "ownerRole": "CFO"
+  }
+]

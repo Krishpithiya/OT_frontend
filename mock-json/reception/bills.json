@@ -1,0 +1,252 @@
+[
+  {
+    "uhid": "UH-2024-00001",
+    "pendingBills": [
+      {
+        "id": "BILL-0-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Pending"
+      },
+      {
+        "id": "BILL-0-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 50000
+  },
+  {
+    "uhid": "UH-2024-00002",
+    "pendingBills": [
+      {
+        "id": "BILL-1-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Paid"
+      },
+      {
+        "id": "BILL-1-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 49000
+  },
+  {
+    "uhid": "UH-2024-00003",
+    "pendingBills": [
+      {
+        "id": "BILL-2-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Pending"
+      },
+      {
+        "id": "BILL-2-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 48000
+  },
+  {
+    "uhid": "UH-2024-00004",
+    "pendingBills": [
+      {
+        "id": "BILL-3-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Paid"
+      },
+      {
+        "id": "BILL-3-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 47000
+  },
+  {
+    "uhid": "UH-2024-00005",
+    "pendingBills": [
+      {
+        "id": "BILL-4-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Pending"
+      },
+      {
+        "id": "BILL-4-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 46000
+  },
+  {
+    "uhid": "UH-2024-00006",
+    "pendingBills": [
+      {
+        "id": "BILL-5-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Paid"
+      },
+      {
+        "id": "BILL-5-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 45000
+  },
+  {
+    "uhid": "UH-2024-00007",
+    "pendingBills": [
+      {
+        "id": "BILL-6-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Pending"
+      },
+      {
+        "id": "BILL-6-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 0
+  },
+  {
+    "uhid": "UH-2024-00008",
+    "pendingBills": [
+      {
+        "id": "BILL-7-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Paid"
+      },
+      {
+        "id": "BILL-7-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 0
+  },
+  {
+    "uhid": "UH-2024-00009",
+    "pendingBills": [
+      {
+        "id": "BILL-8-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Pending"
+      },
+      {
+        "id": "BILL-8-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 42000
+  },
+  {
+    "uhid": "UH-2024-00010",
+    "pendingBills": [
+      {
+        "id": "BILL-9-1",
+        "serviceName": "OPD Consultation",
+        "amount": 500,
+        "date": "2026-06-08",
+        "status": "Paid"
+      },
+      {
+        "id": "BILL-9-2",
+        "serviceName": "Lab Tests",
+        "amount": 800,
+        "date": "2026-06-08",
+        "status": "Pending"
+      }
+    ],
+    "lastPayment": {
+      "amount": 500,
+      "date": "2026-06-01",
+      "method": "UPI"
+    },
+    "insuranceBalance": 41000
+  }
+]

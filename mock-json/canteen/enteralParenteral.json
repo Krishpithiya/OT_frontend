@@ -1,0 +1,24 @@
+[
+  {
+    "recordId": "EP-001",
+    "uhid": "UHID-10089",
+    "patientName": "Sunita Devi",
+    "route": "Enteral",
+    "formula": "Ensure Plus 1.5 kcal/ml",
+    "pharmacyRef": "RX-8842",
+    "rateMlHr": 50,
+    "adminLog": "NG tube feed started 08:00, tolerated",
+    "startedAt": "2026-06-24T08:00:00"
+  },
+  {
+    "recordId": "EP-002",
+    "uhid": "UHID-10201",
+    "patientName": "Vikram Shah",
+    "route": "Parenteral",
+    "formula": "TPN Standard Adult",
+    "pharmacyRef": "RX-8855",
+    "rateMlHr": 83,
+    "adminLog": "Central line TPN, day 3",
+    "startedAt": "2026-06-22T06:00:00"
+  }
+]

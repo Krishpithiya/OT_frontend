@@ -1,0 +1,62 @@
+[
+  {
+    "bagId": "BAG-101",
+    "category": "Yellow",
+    "ward": "Ward A",
+    "weightKg": 8.5,
+    "storedAt": "2026-06-24T06:00:00",
+    "slaDeadline": "2026-06-26T06:00:00",
+    "status": "Within SLA",
+    "manifestId": null
+  },
+  {
+    "bagId": "BAG-102",
+    "category": "Red",
+    "ward": "OT-2",
+    "weightKg": 3.2,
+    "storedAt": "2026-06-22T10:00:00",
+    "slaDeadline": "2026-06-24T10:00:00",
+    "status": "Breach",
+    "manifestId": null
+  },
+  {
+    "bagId": "BAG-103",
+    "category": "Blue",
+    "ward": "Lab",
+    "weightKg": 1.1,
+    "storedAt": "2026-06-23T14:00:00",
+    "slaDeadline": "2026-06-25T14:00:00",
+    "status": "Within SLA",
+    "manifestId": null
+  },
+  {
+    "bagId": "BAG-104",
+    "category": "White",
+    "ward": "Ward B",
+    "weightKg": 5.0,
+    "storedAt": "2026-06-21T08:00:00",
+    "slaDeadline": "2026-06-23T08:00:00",
+    "status": "Breach",
+    "manifestId": null
+  },
+  {
+    "bagId": "BAG-105",
+    "category": "Yellow",
+    "ward": "ICU",
+    "weightKg": 4.2,
+    "storedAt": "2026-06-26T10:00:00",
+    "slaDeadline": "2026-06-28T10:00:00",
+    "status": "Within SLA",
+    "manifestId": null
+  },
+  {
+    "bagId": "BAG-106",
+    "category": "Red",
+    "ward": "OT-1",
+    "weightKg": 2.8,
+    "storedAt": "2026-06-25T18:00:00",
+    "slaDeadline": "2026-06-27T18:00:00",
+    "status": "Within SLA",
+    "manifestId": null
+  }
+]

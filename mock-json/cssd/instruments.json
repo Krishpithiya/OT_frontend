@@ -1,0 +1,90 @@
+[
+  {
+    "trayId": "TR-001",
+    "barcode": "CSSD-TR-001",
+    "name": "General Surgery Set A",
+    "specialty": "General Surgery",
+    "setItems": ["Scissors", "Forceps", "Retractors", "Needle Holder", "Scalpel Handle"],
+    "zone": "Decontamination",
+    "status": "In Process",
+    "registeredAt": "2026-06-20T08:00:00",
+    "registeredBy": "CSSD Tech Ravi"
+  },
+  {
+    "trayId": "TR-002",
+    "barcode": "CSSD-TR-002",
+    "name": "Orthopaedic Drill Set",
+    "specialty": "Orthopaedics",
+    "setItems": ["Drill", "Bits", "Guide Wires", "Depth Gauge"],
+    "zone": "Storage",
+    "status": "Sterile",
+    "registeredAt": "2026-06-18T10:00:00",
+    "registeredBy": "CSSD Tech Ravi"
+  },
+  {
+    "trayId": "TR-003",
+    "barcode": "CSSD-TR-003",
+    "name": "Laparoscopic Set B",
+    "specialty": "Minimal Access",
+    "setItems": ["Trocars", "Graspers", "Scissors", "Camera Cover"],
+    "zone": "Sterilisation",
+    "status": "In Process",
+    "registeredAt": "2026-06-22T09:00:00",
+    "registeredBy": "CSSD Tech Priya"
+  },
+  {
+    "trayId": "TR-004",
+    "barcode": "CSSD-TR-004",
+    "name": "Cardiac Valve Set",
+    "specialty": "Cardiac",
+    "setItems": ["Valve Sizers", "Holders", "Scissors"],
+    "zone": "Receiving",
+    "status": "Recalled",
+    "registeredAt": "2026-06-15T08:00:00",
+    "registeredBy": "CSSD Tech Ravi"
+  },
+  {
+    "trayId": "TR-005",
+    "barcode": "CSSD-TR-005",
+    "name": "ENT Micro Set",
+    "specialty": "ENT",
+    "setItems": ["Micro Forceps", "Suction", "Speculum"],
+    "zone": "Storage",
+    "status": "Sterile",
+    "registeredAt": "2026-06-17T11:00:00",
+    "registeredBy": "CSSD Tech Priya"
+  },
+  {
+    "trayId": "TR-006",
+    "barcode": "CSSD-TR-006",
+    "name": "Neuro Cranial Set",
+    "specialty": "Neurosurgery",
+    "setItems": ["Rongeurs", "Curettes", "Drill Bits"],
+    "zone": "Washer",
+    "status": "In Process",
+    "registeredAt": "2026-06-26T07:00:00",
+    "registeredBy": "CSSD Tech Ravi"
+  },
+  {
+    "trayId": "TR-007",
+    "barcode": "CSSD-TR-007",
+    "name": "Gynaec Lap Set",
+    "specialty": "Gynaecology",
+    "setItems": ["Speculum", "Tenaculum", "Scissors"],
+    "zone": "Inspection",
+    "status": "In Process",
+    "registeredAt": "2026-06-25T14:00:00",
+    "registeredBy": "CSSD Tech Priya"
+  },
+  {
+    "trayId": "TR-008",
+    "barcode": "CSSD-TR-008",
+    "name": "Urology Cystoscopy Set",
+    "specialty": "Urology",
+    "setItems": ["Cystoscope", "Forceps", "Sheath"],
+    "zone": "Packing",
+    "status": "In Process",
+    "registeredAt": "2026-06-26T09:00:00",
+    "registeredBy": "CSSD Tech Ravi"
+  }
+]

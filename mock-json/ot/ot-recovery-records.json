@@ -1,0 +1,338 @@
+[
+  {
+    "recoveryId": "REC-001",
+    "caseId": "CASE-005",
+    "admissionTime": "2026-06-24T11:54:00.822Z",
+    "aldreteScores": [
+      {
+        "time": "10:00",
+        "score": 8
+      },
+      {
+        "time": "10:15",
+        "score": 9
+      },
+      {
+        "time": "10:30",
+        "score": 10
+      }
+    ],
+    "vitals": [
+      {
+        "time": "10:00",
+        "hr": 78,
+        "bpSys": 122,
+        "bpDia": 76,
+        "spo2": 97,
+        "rr": 14
+      },
+      {
+        "time": "10:15",
+        "hr": 74,
+        "bpSys": 118,
+        "bpDia": 72,
+        "spo2": 98,
+        "rr": 13
+      }
+    ],
+    "painScores": [
+      {
+        "time": "10:00",
+        "nrs": 3
+      },
+      {
+        "time": "10:30",
+        "nrs": 2
+      }
+    ],
+    "nauseaVomiting": false,
+    "oxygenRequirement": "2L NC",
+    "drainOutputMl": 50,
+    "urineOutputMl": 150,
+    "dischargeCriteria": [
+      {
+        "id": "item-0",
+        "label": "Vitals stable x 30 min",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-1",
+        "label": "Aldrete ≥ 9",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-2",
+        "label": "Pain controlled",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-3",
+        "label": "No active bleeding",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-4",
+        "label": "Nausea controlled",
+        "answer": null,
+        "remarks": ""
+      }
+    ],
+    "disposition": "In PACU"
+  },
+  {
+    "recoveryId": "REC-002",
+    "caseId": "CASE-006",
+    "admissionTime": "2026-06-24T11:54:00.822Z",
+    "aldreteScores": [
+      {
+        "time": "10:00",
+        "score": 8
+      },
+      {
+        "time": "10:15",
+        "score": 9
+      },
+      {
+        "time": "10:30",
+        "score": 10
+      }
+    ],
+    "vitals": [
+      {
+        "time": "10:00",
+        "hr": 78,
+        "bpSys": 122,
+        "bpDia": 76,
+        "spo2": 97,
+        "rr": 14
+      },
+      {
+        "time": "10:15",
+        "hr": 74,
+        "bpSys": 118,
+        "bpDia": 72,
+        "spo2": 98,
+        "rr": 13
+      }
+    ],
+    "painScores": [
+      {
+        "time": "10:00",
+        "nrs": 3
+      },
+      {
+        "time": "10:30",
+        "nrs": 2
+      }
+    ],
+    "nauseaVomiting": false,
+    "oxygenRequirement": "2L NC",
+    "drainOutputMl": 50,
+    "urineOutputMl": 150,
+    "dischargeCriteria": [
+      {
+        "id": "item-0",
+        "label": "Vitals stable x 30 min",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-1",
+        "label": "Aldrete ≥ 9",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-2",
+        "label": "Pain controlled",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-3",
+        "label": "No active bleeding",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-4",
+        "label": "Nausea controlled",
+        "answer": null,
+        "remarks": ""
+      }
+    ],
+    "disposition": "Ready for Ward"
+  },
+  {
+    "recoveryId": "REC-003",
+    "caseId": "CASE-007",
+    "admissionTime": "2026-06-24T11:54:00.822Z",
+    "aldreteScores": [
+      {
+        "time": "10:00",
+        "score": 8
+      },
+      {
+        "time": "10:15",
+        "score": 9
+      },
+      {
+        "time": "10:30",
+        "score": 10
+      }
+    ],
+    "vitals": [
+      {
+        "time": "10:00",
+        "hr": 78,
+        "bpSys": 122,
+        "bpDia": 76,
+        "spo2": 97,
+        "rr": 14
+      },
+      {
+        "time": "10:15",
+        "hr": 74,
+        "bpSys": 118,
+        "bpDia": 72,
+        "spo2": 98,
+        "rr": 13
+      }
+    ],
+    "painScores": [
+      {
+        "time": "10:00",
+        "nrs": 3
+      },
+      {
+        "time": "10:30",
+        "nrs": 2
+      }
+    ],
+    "nauseaVomiting": false,
+    "oxygenRequirement": "2L NC",
+    "drainOutputMl": 50,
+    "urineOutputMl": 150,
+    "dischargeCriteria": [
+      {
+        "id": "item-0",
+        "label": "Vitals stable x 30 min",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-1",
+        "label": "Aldrete ≥ 9",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-2",
+        "label": "Pain controlled",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-3",
+        "label": "No active bleeding",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-4",
+        "label": "Nausea controlled",
+        "answer": null,
+        "remarks": ""
+      }
+    ],
+    "disposition": "Ready for Ward"
+  },
+  {
+    "recoveryId": "REC-004",
+    "caseId": "CASE-011",
+    "admissionTime": "2026-06-24T11:54:00.822Z",
+    "aldreteScores": [
+      {
+        "time": "10:00",
+        "score": 8
+      },
+      {
+        "time": "10:15",
+        "score": 9
+      },
+      {
+        "time": "10:30",
+        "score": 10
+      }
+    ],
+    "vitals": [
+      {
+        "time": "10:00",
+        "hr": 78,
+        "bpSys": 122,
+        "bpDia": 76,
+        "spo2": 97,
+        "rr": 14
+      },
+      {
+        "time": "10:15",
+        "hr": 74,
+        "bpSys": 118,
+        "bpDia": 72,
+        "spo2": 98,
+        "rr": 13
+      }
+    ],
+    "painScores": [
+      {
+        "time": "10:00",
+        "nrs": 3
+      },
+      {
+        "time": "10:30",
+        "nrs": 2
+      }
+    ],
+    "nauseaVomiting": false,
+    "oxygenRequirement": "2L NC",
+    "drainOutputMl": 50,
+    "urineOutputMl": 150,
+    "dischargeCriteria": [
+      {
+        "id": "item-0",
+        "label": "Vitals stable x 30 min",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-1",
+        "label": "Aldrete ≥ 9",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-2",
+        "label": "Pain controlled",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-3",
+        "label": "No active bleeding",
+        "answer": null,
+        "remarks": ""
+      },
+      {
+        "id": "item-4",
+        "label": "Nausea controlled",
+        "answer": null,
+        "remarks": ""
+      }
+    ],
+    "disposition": "Ready for Ward"
+  }
+]

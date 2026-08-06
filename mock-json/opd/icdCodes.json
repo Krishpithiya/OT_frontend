@@ -1,0 +1,602 @@
+[
+  {
+    "code": "J06.9",
+    "description": "Acute upper respiratory infection, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J18.9",
+    "description": "Pneumonia, unspecified organism",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J45.909",
+    "description": "Unspecified asthma, uncomplicated",
+    "category": "Respiratory"
+  },
+  {
+    "code": "A09",
+    "description": "Infectious gastroenteritis and colitis",
+    "category": "GI"
+  },
+  {
+    "code": "B34.9",
+    "description": "Viral infection, unspecified",
+    "category": "Infectious"
+  },
+  {
+    "code": "E11.9",
+    "description": "Type 2 diabetes mellitus without complications",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E11.65",
+    "description": "Type 2 diabetes with hyperglycemia",
+    "category": "Endocrine"
+  },
+  {
+    "code": "I10",
+    "description": "Essential (primary) hypertension",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I25.10",
+    "description": "Atherosclerotic heart disease",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "K21.0",
+    "description": "Gastro-esophageal reflux disease with esophagitis",
+    "category": "GI"
+  },
+  {
+    "code": "K29.70",
+    "description": "Gastritis, unspecified, without bleeding",
+    "category": "GI"
+  },
+  {
+    "code": "K59.00",
+    "description": "Constipation, unspecified",
+    "category": "GI"
+  },
+  {
+    "code": "M54.5",
+    "description": "Low back pain",
+    "category": "MSK"
+  },
+  {
+    "code": "M79.3",
+    "description": "Panniculitis, unspecified",
+    "category": "MSK"
+  },
+  {
+    "code": "N39.0",
+    "description": "Urinary tract infection, site not specified",
+    "category": "Urology"
+  },
+  {
+    "code": "R05",
+    "description": "Cough",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R50.9",
+    "description": "Fever, unspecified",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R51",
+    "description": "Headache",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R10.9",
+    "description": "Unspecified abdominal pain",
+    "category": "Symptoms"
+  },
+  {
+    "code": "S52.501A",
+    "description": "Unspecified fracture of right radius, initial",
+    "category": "Injury"
+  },
+  {
+    "code": "Z00.00",
+    "description": "General adult medical examination",
+    "category": "Preventive"
+  },
+  {
+    "code": "Z23",
+    "description": "Encounter for immunization",
+    "category": "Preventive"
+  },
+  {
+    "code": "R32.4",
+    "description": "Clinical finding 22",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R33.5",
+    "description": "Clinical finding 23",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R34.6",
+    "description": "Clinical finding 24",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R35.7",
+    "description": "Clinical finding 25",
+    "category": "GI"
+  },
+  {
+    "code": "R36.8",
+    "description": "Clinical finding 26",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R37.0",
+    "description": "Clinical finding 27",
+    "category": "MSK"
+  },
+  {
+    "code": "R38.1",
+    "description": "Clinical finding 28",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R39.2",
+    "description": "Clinical finding 29",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R40.3",
+    "description": "Clinical finding 30",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R41.4",
+    "description": "Clinical finding 31",
+    "category": "GI"
+  },
+  {
+    "code": "R42.5",
+    "description": "Clinical finding 32",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R43.6",
+    "description": "Clinical finding 33",
+    "category": "MSK"
+  },
+  {
+    "code": "R44.7",
+    "description": "Clinical finding 34",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R45.8",
+    "description": "Clinical finding 35",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R46.0",
+    "description": "Clinical finding 36",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R47.1",
+    "description": "Clinical finding 37",
+    "category": "GI"
+  },
+  {
+    "code": "R48.2",
+    "description": "Clinical finding 38",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R49.3",
+    "description": "Clinical finding 39",
+    "category": "MSK"
+  },
+  {
+    "code": "R50.4",
+    "description": "Clinical finding 40",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R51.5",
+    "description": "Clinical finding 41",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R52.6",
+    "description": "Clinical finding 42",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R53.7",
+    "description": "Clinical finding 43",
+    "category": "GI"
+  },
+  {
+    "code": "R54.8",
+    "description": "Clinical finding 44",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R55.0",
+    "description": "Clinical finding 45",
+    "category": "MSK"
+  },
+  {
+    "code": "R56.1",
+    "description": "Clinical finding 46",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R57.2",
+    "description": "Clinical finding 47",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R58.3",
+    "description": "Clinical finding 48",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R59.4",
+    "description": "Clinical finding 49",
+    "category": "GI"
+  },
+  {
+    "code": "R60.5",
+    "description": "Clinical finding 50",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R61.6",
+    "description": "Clinical finding 51",
+    "category": "MSK"
+  },
+  {
+    "code": "R62.7",
+    "description": "Clinical finding 52",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R63.8",
+    "description": "Clinical finding 53",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R64.0",
+    "description": "Clinical finding 54",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R65.1",
+    "description": "Clinical finding 55",
+    "category": "GI"
+  },
+  {
+    "code": "R66.2",
+    "description": "Clinical finding 56",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R67.3",
+    "description": "Clinical finding 57",
+    "category": "MSK"
+  },
+  {
+    "code": "R68.4",
+    "description": "Clinical finding 58",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R69.5",
+    "description": "Clinical finding 59",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R70.6",
+    "description": "Clinical finding 60",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R71.7",
+    "description": "Clinical finding 61",
+    "category": "GI"
+  },
+  {
+    "code": "R72.8",
+    "description": "Clinical finding 62",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R73.0",
+    "description": "Clinical finding 63",
+    "category": "MSK"
+  },
+  {
+    "code": "R74.1",
+    "description": "Clinical finding 64",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R75.2",
+    "description": "Clinical finding 65",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R76.3",
+    "description": "Clinical finding 66",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R77.4",
+    "description": "Clinical finding 67",
+    "category": "GI"
+  },
+  {
+    "code": "R78.5",
+    "description": "Clinical finding 68",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R79.6",
+    "description": "Clinical finding 69",
+    "category": "MSK"
+  },
+  {
+    "code": "R80.7",
+    "description": "Clinical finding 70",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R81.8",
+    "description": "Clinical finding 71",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R82.0",
+    "description": "Clinical finding 72",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R83.1",
+    "description": "Clinical finding 73",
+    "category": "GI"
+  },
+  {
+    "code": "R84.2",
+    "description": "Clinical finding 74",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R85.3",
+    "description": "Clinical finding 75",
+    "category": "MSK"
+  },
+  {
+    "code": "R86.4",
+    "description": "Clinical finding 76",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R87.5",
+    "description": "Clinical finding 77",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R88.6",
+    "description": "Clinical finding 78",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R89.7",
+    "description": "Clinical finding 79",
+    "category": "GI"
+  },
+  {
+    "code": "R10.8",
+    "description": "Clinical finding 80",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R11.0",
+    "description": "Clinical finding 81",
+    "category": "MSK"
+  },
+  {
+    "code": "R12.1",
+    "description": "Clinical finding 82",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R13.2",
+    "description": "Clinical finding 83",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R14.3",
+    "description": "Clinical finding 84",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R15.4",
+    "description": "Clinical finding 85",
+    "category": "GI"
+  },
+  {
+    "code": "R16.5",
+    "description": "Clinical finding 86",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R17.6",
+    "description": "Clinical finding 87",
+    "category": "MSK"
+  },
+  {
+    "code": "R18.7",
+    "description": "Clinical finding 88",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R19.8",
+    "description": "Clinical finding 89",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R20.0",
+    "description": "Clinical finding 90",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R21.1",
+    "description": "Clinical finding 91",
+    "category": "GI"
+  },
+  {
+    "code": "R22.2",
+    "description": "Clinical finding 92",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R23.3",
+    "description": "Clinical finding 93",
+    "category": "MSK"
+  },
+  {
+    "code": "R24.4",
+    "description": "Clinical finding 94",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R25.5",
+    "description": "Clinical finding 95",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R26.6",
+    "description": "Clinical finding 96",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R27.7",
+    "description": "Clinical finding 97",
+    "category": "GI"
+  },
+  {
+    "code": "R28.8",
+    "description": "Clinical finding 98",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R29.0",
+    "description": "Clinical finding 99",
+    "category": "MSK"
+  },
+  {
+    "code": "R30.1",
+    "description": "Clinical finding 100",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R31.2",
+    "description": "Clinical finding 101",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R32.3",
+    "description": "Clinical finding 102",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R33.4",
+    "description": "Clinical finding 103",
+    "category": "GI"
+  },
+  {
+    "code": "R34.5",
+    "description": "Clinical finding 104",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R35.6",
+    "description": "Clinical finding 105",
+    "category": "MSK"
+  },
+  {
+    "code": "R36.7",
+    "description": "Clinical finding 106",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R37.8",
+    "description": "Clinical finding 107",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R38.0",
+    "description": "Clinical finding 108",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R39.1",
+    "description": "Clinical finding 109",
+    "category": "GI"
+  },
+  {
+    "code": "R40.2",
+    "description": "Clinical finding 110",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R41.3",
+    "description": "Clinical finding 111",
+    "category": "MSK"
+  },
+  {
+    "code": "R42.4",
+    "description": "Clinical finding 112",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R43.5",
+    "description": "Clinical finding 113",
+    "category": "Endocrine"
+  },
+  {
+    "code": "R44.6",
+    "description": "Clinical finding 114",
+    "category": "Respiratory"
+  },
+  {
+    "code": "R45.7",
+    "description": "Clinical finding 115",
+    "category": "GI"
+  },
+  {
+    "code": "R46.8",
+    "description": "Clinical finding 116",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "R47.0",
+    "description": "Clinical finding 117",
+    "category": "MSK"
+  },
+  {
+    "code": "R48.1",
+    "description": "Clinical finding 118",
+    "category": "Symptoms"
+  },
+  {
+    "code": "R49.2",
+    "description": "Clinical finding 119",
+    "category": "Endocrine"
+  }
+]

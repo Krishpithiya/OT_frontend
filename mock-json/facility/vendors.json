@@ -1,0 +1,38 @@
+[
+  {
+    "vendorId": "VND-001",
+    "name": "Siemens Healthineers AMC",
+    "contractExpiry": "2026-08-09",
+    "slaHours": 24,
+    "contactPerson": "Ravi Kumar",
+    "contactPhone": "+91 98765 43210",
+    "assetCount": 8
+  },
+  {
+    "vendorId": "VND-002",
+    "name": "Philips Biomedical Services",
+    "contractExpiry": "2026-10-23",
+    "slaHours": 48,
+    "contactPerson": "Anita Shah",
+    "contactPhone": "+91 98765 43211",
+    "assetCount": 5
+  },
+  {
+    "vendorId": "VND-003",
+    "name": "Blue Star HVAC AMC",
+    "contractExpiry": "2026-06-20",
+    "slaHours": 72,
+    "contactPerson": "Suresh Iyer",
+    "contactPhone": "+91 98765 43212",
+    "assetCount": 12
+  },
+  {
+    "vendorId": "VND-004",
+    "name": "GE Radiation Services",
+    "contractExpiry": "2027-01-11",
+    "slaHours": 24,
+    "contactPerson": "Dr. Mehta",
+    "contactPhone": "+91 98765 43213",
+    "assetCount": 3
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "recordId": "ANA-001",
+    "caseId": "CASE-001",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 0,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-002",
+    "caseId": "CASE-002",
+    "asaGrade": "III",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 50,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-003",
+    "caseId": "CASE-003",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 100,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-004",
+    "caseId": "CASE-004",
+    "asaGrade": "I",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 150,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-005",
+    "caseId": "CASE-005",
+    "asaGrade": "III",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 200,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-006",
+    "caseId": "CASE-006",
+    "asaGrade": "II",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 250,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  },
+  {
+    "recordId": "ANA-007",
+    "caseId": "CASE-007",
+    "asaGrade": "IV",
+    "airwayAssessment": "Mallampati II, adequate mouth opening",
+    "fastingStatus": "NPO since midnight",
+    "inductionAgents": "Propofol 150mg, Fentanyl 100mcg",
+    "maintenanceAgents": "Sevoflurane 1.5-2%",
+    "muscleRelaxants": "Atracurium 30mg",
+    "airwayDevice": "ETT",
+    "ettSize": "7.5",
+    "cormackLehane": "Grade II",
+    "vitals": [
+      {
+        "time": "08:00",
+        "hr": 72,
+        "bpSys": 128,
+        "bpDia": 78,
+        "spo2": 99,
+        "etco2": 35
+      },
+      {
+        "time": "08:30",
+        "hr": 68,
+        "bpSys": 120,
+        "bpDia": 72,
+        "spo2": 98,
+        "etco2": 34
+      },
+      {
+        "time": "09:00",
+        "hr": 75,
+        "bpSys": 115,
+        "bpDia": 70,
+        "spo2": 99,
+        "etco2": 36
+      }
+    ],
+    "fluidsInMl": 1500,
+    "fluidsOutMl": 400,
+    "bloodLossMl": 300,
+    "urineOutputMl": 200,
+    "emergenceNotes": "Smooth emergence, extubated in OT",
+    "pacuHandover": "Stable vitals, pain controlled"
+  }
+]

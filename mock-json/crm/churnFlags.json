@@ -1,0 +1,26 @@
+[
+  {
+    "flagId": "CHN-001",
+    "patientName": "Deepak Joshi",
+    "uhid": "UHID-10200",
+    "lastVisit": "2026-03-10",
+    "daysSinceVisit": 106,
+    "outreachStatus": "Pending"
+  },
+  {
+    "flagId": "CHN-002",
+    "patientName": "Lata Verma",
+    "uhid": "UHID-10215",
+    "lastVisit": "2026-02-28",
+    "daysSinceVisit": 117,
+    "outreachStatus": "Contacted"
+  },
+  {
+    "flagId": "CHN-003",
+    "patientName": "Manoj Reddy",
+    "uhid": "UHID-10230",
+    "lastVisit": "2026-01-15",
+    "daysSinceVisit": 161,
+    "outreachStatus": "Pending"
+  }
+]

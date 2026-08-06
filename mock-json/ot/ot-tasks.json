@@ -1,0 +1,47 @@
+[
+  {
+    "taskId": "TASK-001",
+    "caseId": null,
+    "title": "Review surgery request SR-002",
+    "assignedRole": "OT Coordinator",
+    "status": "pending",
+    "dueAt": "2026-06-27T17:00:00.000Z",
+    "createdAt": "2026-06-25T09:00:00.000Z"
+  },
+  {
+    "taskId": "TASK-002",
+    "caseId": "CASE-008",
+    "title": "Confirm NPO status before transport",
+    "assignedRole": "OT Nurse",
+    "status": "in_progress",
+    "dueAt": "2026-06-27T09:00:00.000Z",
+    "createdAt": "2026-06-27T08:30:00.000Z"
+  },
+  {
+    "taskId": "TASK-003",
+    "caseId": "CASE-003",
+    "title": "Review incident: Equipment failure",
+    "assignedRole": "OT Manager",
+    "status": "escalated",
+    "dueAt": "2026-06-27T18:00:00.000Z",
+    "createdAt": "2026-06-27T09:30:00.000Z"
+  },
+  {
+    "taskId": "TASK-004",
+    "caseId": "CASE-005",
+    "title": "Finalize operative note",
+    "assignedRole": "Surgeon",
+    "status": "pending",
+    "dueAt": "2026-06-27T20:00:00.000Z",
+    "createdAt": "2026-06-27T11:00:00.000Z"
+  },
+  {
+    "taskId": "TASK-005",
+    "caseId": "CASE-002",
+    "title": "Verify implant batch and UDI",
+    "assignedRole": "Implant Coordinator",
+    "status": "completed",
+    "dueAt": "2026-06-27T08:00:00.000Z",
+    "createdAt": "2026-06-27T07:00:00.000Z"
+  }
+]
