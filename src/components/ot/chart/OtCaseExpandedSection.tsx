@@ -35,7 +35,7 @@ import { oc } from "../otStyles";
 
 import { OT_CASE_WIDGET_ORDER } from "@/lib/ot/otCaseSections";
 import { getWidgetStatus } from "@/lib/ot/otCaseWidgetStatus";
-import { AlertTriangle, CheckCircle2 } from "lucide-react";
+import { AlertTriangle, CheckCircle2, Lock } from "lucide-react";
 
 export function OtCaseExpandedSection({
   caseId,
@@ -89,6 +89,10 @@ export function OtCaseExpandedSection({
   }
 
   if (sectionId === "closure") {
+    const { canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+    const canEditClosure = canEditSection("closure");
+    const closureOwnerRole = getOwnerRoleName("closure");
+
     const c = caseData || getCaseById(caseId);
     const p = c?.progress || {};
     const closureList = c?.closureHistory || [];
@@ -109,13 +113,14 @@ export function OtCaseExpandedSection({
 
       try {
         await otSchedulingService.updateCaseStatus(caseId, "Completed");
-        const storeCase = getCaseById(caseId);
         const newRecord = {
           status: "Case Closed & Finalized",
           closedBy: "OT Coordinator",
           closedAt: new Date().toISOString(),
           notes: "All perioperative requirements verified. Case finalized & closed.",
         };
+        await otSchedulingService.updateCaseStatus(caseId, "Completed");
+        const storeCase = getCaseById(caseId);
         if (storeCase) {
           storeCase.status = "Completed";
           storeCase.phase = "Completed";
@@ -142,6 +147,12 @@ export function OtCaseExpandedSection({
 
     return (
       <div className="space-y-4">
+        {!canEditClosure && (
+          <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+            <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+            <span>Read-Only Mode (Editable by <strong>{closureOwnerRole}</strong>)</span>
+          </div>
+        )}
         <div className={oc.panel}>
           <h2 className="text-lg font-bold text-slate-800">Case Closure</h2>
 
@@ -172,18 +183,20 @@ export function OtCaseExpandedSection({
             </p>
           )}
 
-          <button
-            type="button"
-            className={`${oc.btnPrimary} mt-4 ${incompleteWidgets.length > 0 && !isCaseClosed ? "opacity-50 cursor-not-allowed bg-slate-400 hover:bg-slate-400" : ""}`}
-            onClick={handleCloseCase}
-            disabled={incompleteWidgets.length > 0 && !isCaseClosed}
-          >
-            {isCaseClosed
-              ? "Case Closed"
-              : incompleteWidgets.length > 0
-              ? `Finalize & Close Case (${incompleteWidgets.length} Section(s) Remaining)`
-              : "Finalize & Close Case"}
-          </button>
+          {canEditClosure && (
+            <button
+              type="button"
+              className={`${oc.btnPrimary} mt-4 ${incompleteWidgets.length > 0 && !isCaseClosed ? "opacity-50 cursor-not-allowed bg-slate-400 hover:bg-slate-400" : ""}`}
+              onClick={handleCloseCase}
+              disabled={incompleteWidgets.length > 0 && !isCaseClosed}
+            >
+              {isCaseClosed
+                ? "Case Closed"
+                : incompleteWidgets.length > 0
+                ? `Finalize & Close Case (${incompleteWidgets.length} Section(s) Remaining)`
+                : "Finalize & Close Case"}
+            </button>
+          )}
         </div>
 
         <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">Case Closure History</h3>

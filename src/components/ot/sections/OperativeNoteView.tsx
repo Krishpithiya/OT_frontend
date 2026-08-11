@@ -133,7 +133,11 @@ function ManualCompactForm({ sections, isFinalized, onUpdate }: { sections: OtNo
 
 export function OperativeNoteView({ caseId }: { caseId: string }) {
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("operative-notes");
+  const ownerRole = getOwnerRoleName("operative-notes");
+
   const userName = "Attending Surgeon";
 
   const [c, setCase] = useState<any>(null);
@@ -144,7 +148,7 @@ export function OperativeNoteView({ caseId }: { caseId: string }) {
   const [sections, setSections] = useState<OtNoteSections | null>(null);
   const [previewOpen, setPreviewOpen] = useState(false);
 
-  const isFinalized = note?.status === "finalized";
+  const isFinalized = note?.status === "finalized" || !canEdit;
 
   const fetchNoteData = useCallback(async () => {
     try {
@@ -204,7 +208,7 @@ export function OperativeNoteView({ caseId }: { caseId: string }) {
   }, [c, sections, note, docMeta]);
 
   const updateSection = async (key: keyof OtNoteSections, value: string | string[]) => {
-    if (!sections) return;
+    if (!canEdit || !sections) return;
     const next = { ...sections, [key]: value };
     setSections(next);
     try {
@@ -225,6 +229,7 @@ export function OperativeNoteView({ caseId }: { caseId: string }) {
   };
 
   const finalize = async () => {
+    if (!canEdit) return;
     try {
       setSaving(true);
       const res = await otSchedulingService.finalizeOperativeNote(caseId, userName);
@@ -260,19 +265,25 @@ export function OperativeNoteView({ caseId }: { caseId: string }) {
 
   return (
     <div className="ot-op-note">
-      <div className="ot-op-note-toolbar mb-3">
+      <div className="ot-op-note-toolbar mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 className="ot-inline-module-title !mb-0">Operative Note</h2>
           <p className="text-[11px] text-[var(--rcv-text-muted)]">
             {c?.patientName} · {c?.surgeryName} {saving ? "· Saving draft..." : ""}
           </p>
         </div>
+        {!canEdit && (
+          <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+            <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+            <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+          </div>
+        )}
       </div>
 
       {isFinalized && (
         <div className={`${oc.panel} mb-3 flex items-center gap-2 border-emerald-500/30 py-2 text-xs text-emerald-700`}>
           <Lock className="h-3.5 w-3.5 shrink-0" />
-          Finalized · {note?.finalizedBy} · {note?.finalizedAt ? new Date(note.finalizedAt).toLocaleString("en-IN") : "—"}
+          Finalized · {note?.finalizedBy || "Surgeon"} · {note?.finalizedAt ? new Date(note.finalizedAt).toLocaleString("en-IN") : "—"}
         </div>
       )}
 
@@ -291,7 +302,7 @@ export function OperativeNoteView({ caseId }: { caseId: string }) {
             <Printer className="ot-op-note-pdf-open-arrow h-4 w-4 shrink-0 opacity-60" />
           </button>
 
-          {!isFinalized && (
+          {!isFinalized && canEdit && (
             <div className="ot-op-note-compact-actions mt-3">
               <button type="button" onClick={finalize} disabled={saving} className={`${oc.btnPrimary} !py-1.5 !text-xs`}>
                 <Lock className="mr-1 inline h-3.5 w-3.5" /> Finalize &amp; sign

@@ -15,7 +15,10 @@ export function TransferView({ caseId: propCaseId }: { caseId?: string }) {
   const { caseId: paramCaseId, caseData } = useCaseFromParams();
   const caseId = propCaseId || paramCaseId;
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("transfer");
+  const ownerRole = getOwnerRoleName("transfer");
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -77,6 +80,7 @@ export function TransferView({ caseId: propCaseId }: { caseId?: string }) {
   if (loading) return <div className="flex items-center justify-center py-12"><Loader2 className="h-5 w-5 animate-spin text-slate-400" /><span className="ml-2 text-sm text-slate-500">Loading transfer...</span></div>;
 
   const save = async () => {
+    if (!canEdit) return;
     try {
       setSaving(true);
       await otSchedulingService.saveTransfer({
@@ -116,11 +120,11 @@ export function TransferView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   return (
-    <OtSectionLayout title="ICU / Ward Transfer Handover" caseData={caseData}>
+    <OtSectionLayout title="ICU / Ward Transfer Handover" caseData={caseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
       <div className="grid gap-3 sm:grid-cols-2">
         <div>
           <label className="text-xs font-medium text-[var(--rcv-text-muted)]">Transfer Destination</label>
-          <select className={oc.input} value={dest} onChange={(e) => setDest(e.target.value as typeof dest)}>
+          <select className={oc.input} value={dest} onChange={(e) => setDest(e.target.value as typeof dest)} disabled={!canEdit || saving}>
             <option value="Ward">General Ward</option>
             <option value="ICU">Intensive Care Unit (ICU)</option>
             <option value="HDU">High Dependency Unit (HDU)</option>
@@ -130,31 +134,31 @@ export function TransferView({ caseId: propCaseId }: { caseId?: string }) {
 
         <div>
           <label className="text-xs font-medium text-[var(--rcv-text-muted)]">Target Bed / Room Number</label>
-          <input className={oc.input} value={bed} onChange={(e) => setBed(e.target.value)} />
+          <input className={oc.input} value={bed} onChange={(e) => setBed(e.target.value)} disabled={!canEdit || saving} />
         </div>
 
         <div className="sm:col-span-2">
           <label className="text-xs font-medium text-[var(--rcv-text-muted)]">Escort Staff Name</label>
-          <input className={oc.input} value={escort} onChange={(e) => setEscort(e.target.value)} />
+          <input className={oc.input} value={escort} onChange={(e) => setEscort(e.target.value)} disabled={!canEdit || saving} />
         </div>
 
         <div className="sm:col-span-2 rounded-lg border border-slate-200 bg-slate-50 p-3 space-y-2">
           <p className="text-xs font-bold text-slate-800">Transfer Handover Safety Checklist</p>
           <div className="grid grid-cols-2 gap-2 text-xs">
             <label className="flex items-center gap-2">
-              <input type="checkbox" checked={drains} onChange={(e) => setDrains(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
+              <input type="checkbox" checked={drains} onChange={(e) => setDrains(e.target.checked)} disabled={!canEdit || saving} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
               Drains Intact & Clamped
             </label>
             <label className="flex items-center gap-2">
-              <input type="checkbox" checked={dressing} onChange={(e) => setDressing(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
+              <input type="checkbox" checked={dressing} onChange={(e) => setDressing(e.target.checked)} disabled={!canEdit || saving} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
               Surgical Dressing Dry & Intact
             </label>
             <label className="flex items-center gap-2">
-              <input type="checkbox" checked={ivLines} onChange={(e) => setIvLines(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
+              <input type="checkbox" checked={ivLines} onChange={(e) => setIvLines(e.target.checked)} disabled={!canEdit || saving} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
               IV Lines & Infusions Secured
             </label>
             <label className="flex items-center gap-2">
-              <input type="checkbox" checked={orders} onChange={(e) => setOrders(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
+              <input type="checkbox" checked={orders} onChange={(e) => setOrders(e.target.checked)} disabled={!canEdit || saving} className="h-4 w-4 rounded border-slate-300 text-[#0e3293]" />
               Signed Post-Op Orders Handed Over
             </label>
           </div>
@@ -162,18 +166,20 @@ export function TransferView({ caseId: propCaseId }: { caseId?: string }) {
 
         <div className="sm:col-span-2">
           <label className="text-xs font-medium text-[var(--rcv-text-muted)]">Handover Notes</label>
-          <textarea className={oc.input} rows={2} value={notes} onChange={(e) => setNotes(e.target.value)} />
+          <textarea className={oc.input} rows={2} value={notes} onChange={(e) => setNotes(e.target.value)} disabled={!canEdit || saving} />
         </div>
 
         <div className="sm:col-span-2">
           <label className="text-xs font-medium text-[var(--rcv-text-muted)]">Handover Nurse Name</label>
-          <input className={oc.input} value={nurse} onChange={(e) => setNurse(e.target.value)} />
+          <input className={oc.input} value={nurse} onChange={(e) => setNurse(e.target.value)} disabled={!canEdit || saving} />
         </div>
       </div>
 
-      <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-5`}>
-        {saving ? "Saving..." : "Confirm & Complete Transfer"}
-      </button>
+      {canEdit && (
+        <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-5`}>
+          {saving ? "Saving..." : "Confirm & Complete Transfer"}
+        </button>
+      )}
     </OtSectionLayout>
   );
 }

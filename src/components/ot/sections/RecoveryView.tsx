@@ -9,13 +9,16 @@ import { CasePickerLanding } from "../shared/CasePickerLanding";
 import { useCaseFromParams } from "../shared/useCaseFromParams";
 import { OtSectionLayout } from "../shared/OtSectionLayout";
 import { oc } from "../otStyles";
-import { Loader2, Plus, CheckCircle2, AlertCircle } from "lucide-react";
+import { Loader2, Plus, CheckCircle2, AlertCircle, Lock } from "lucide-react";
 
 export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
   const { caseId: paramCaseId, caseData } = useCaseFromParams();
   const caseId = propCaseId || paramCaseId;
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("recovery");
+  const ownerRole = getOwnerRoleName("recovery");
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -81,6 +84,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
   if (loading) return <div className="flex items-center justify-center py-12"><Loader2 className="h-5 w-5 animate-spin text-slate-400" /><span className="ml-2 text-sm text-slate-500">Loading PACU record...</span></div>;
 
   const save = async () => {
+    if (!canEdit) return;
     try {
       setSaving(true);
       await otSchedulingService.savePacuRecord({
@@ -114,6 +118,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   const handleAddVital = async () => {
+    if (!canEdit) return;
     const timeStr = vTime || new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" });
     try {
       await otSchedulingService.addPacuVital({
@@ -143,7 +148,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   return (
-    <OtSectionLayout title="PACU / Recovery Monitoring" caseData={caseData}>
+    <OtSectionLayout title="PACU / Recovery Monitoring" caseData={caseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
       {/* Aldrete Score Banner */}
       <div className={`mb-5 flex flex-wrap items-center justify-between rounded-xl p-4 text-white ${isCleared ? "bg-emerald-600" : "bg-amber-600"}`}>
         <div>
@@ -168,7 +173,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 mb-6">
         <label className="text-xs font-medium text-slate-700">
           1. Activity
-          <select className={oc.input} value={act} onChange={(e) => setAct(Number(e.target.value))}>
+          <select className={oc.input} value={act} onChange={(e) => setAct(Number(e.target.value))} disabled={!canEdit || saving}>
             <option value={2}>2 - Moves 4 extremities voluntarily/on command</option>
             <option value={1}>1 - Moves 2 extremities voluntarily/on command</option>
             <option value={0}>0 - Able to move 0 extremities</option>
@@ -177,7 +182,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
 
         <label className="text-xs font-medium text-slate-700">
           2. Respiration
-          <select className={oc.input} value={resp} onChange={(e) => setResp(Number(e.target.value))}>
+          <select className={oc.input} value={resp} onChange={(e) => setResp(Number(e.target.value))} disabled={!canEdit || saving}>
             <option value={2}>2 - Deep breath & cough freely</option>
             <option value={1}>1 - Dyspneic or limited breathing</option>
             <option value={0}>0 - Apneic / Ventilated</option>
@@ -186,7 +191,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
 
         <label className="text-xs font-medium text-slate-700">
           3. Circulation
-          <select className={oc.input} value={circ} onChange={(e) => setCirc(Number(e.target.value))}>
+          <select className={oc.input} value={circ} onChange={(e) => setCirc(Number(e.target.value))} disabled={!canEdit || saving}>
             <option value={2}>2 - BP ±20% of pre-anesthetic level</option>
             <option value={1}>1 - BP ±20-50% of pre-anesthetic level</option>
             <option value={0}>0 - BP ±50% of pre-anesthetic level</option>
@@ -195,7 +200,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
 
         <label className="text-xs font-medium text-slate-700">
           4. Consciousness
-          <select className={oc.input} value={cons} onChange={(e) => setCons(Number(e.target.value))}>
+          <select className={oc.input} value={cons} onChange={(e) => setCons(Number(e.target.value))} disabled={!canEdit || saving}>
             <option value={2}>2 - Fully awake</option>
             <option value={1}>1 - Arousable on calling</option>
             <option value={0}>0 - Unresponsive</option>
@@ -204,7 +209,7 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
 
         <label className="text-xs font-medium text-slate-700">
           5. Oxygen Saturation
-          <select className={oc.input} value={o2} onChange={(e) => setO2(Number(e.target.value))}>
+          <select className={oc.input} value={o2} onChange={(e) => setO2(Number(e.target.value))} disabled={!canEdit || saving}>
             <option value={2}>2 - Maintains SpO2 &gt;92% on room air</option>
             <option value={1}>1 - Needs O2 inhalation to maintain SpO2 &gt;90%</option>
             <option value={0}>0 - SpO2 &lt;90% even with O2 supplement</option>
@@ -216,12 +221,14 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
       <div className="border-t border-slate-200 pt-4 mb-6">
         <div className="flex items-center justify-between mb-3">
           <h3 className="text-sm font-bold text-slate-800">PACU Serial Vitals & Pain Log</h3>
-          <button type="button" onClick={() => setShowVitalForm(!showVitalForm)} className={`${oc.btnSecondary} text-xs inline-flex items-center gap-1`}>
-            <Plus className="h-3.5 w-3.5" /> Log Recovery Vital
-          </button>
+          {canEdit && (
+            <button type="button" onClick={() => setShowVitalForm(!showVitalForm)} className={`${oc.btnSecondary} text-xs inline-flex items-center gap-1`}>
+              <Plus className="h-3.5 w-3.5" /> Log Recovery Vital
+            </button>
+          )}
         </div>
 
-        {showVitalForm && (
+        {showVitalForm && canEdit && (
           <div className="mb-4 rounded-lg border border-slate-200 bg-slate-50 p-3">
             <p className="text-xs font-bold text-slate-700 mb-2">New PACU Vital Entry</p>
             <div className="grid gap-2 grid-cols-2 sm:grid-cols-6">
@@ -271,14 +278,16 @@ export function RecoveryView({ caseId: propCaseId }: { caseId?: string }) {
 
       <div className="grid gap-3">
         <label className="text-xs font-medium text-slate-600">Recovery Notes</label>
-        <textarea className={oc.input} rows={2} value={recoveryNotes} onChange={(e) => setRecoveryNotes(e.target.value)} />
+        <textarea className={oc.input} rows={2} value={recoveryNotes} onChange={(e) => setRecoveryNotes(e.target.value)} disabled={!canEdit || saving} />
         <label className="text-xs font-medium text-slate-600">PACU Nurse Name</label>
-        <input className={oc.input} value={nurseName} onChange={(e) => setNurseName(e.target.value)} />
+        <input className={oc.input} value={nurseName} onChange={(e) => setNurseName(e.target.value)} disabled={!canEdit || saving} />
       </div>
 
-      <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-5`}>
-        {saving ? "Saving..." : "Save PACU Record & Score"}
-      </button>
+      {canEdit && (
+        <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-5`}>
+          {saving ? "Saving..." : "Save PACU Record & Score"}
+        </button>
+      )}
     </OtSectionLayout>
   );
 }

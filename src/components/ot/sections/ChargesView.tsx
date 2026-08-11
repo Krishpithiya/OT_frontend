@@ -19,7 +19,10 @@ export function ChargesView() {
   const { caseId, caseData } = useCaseFromParams();
 
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("charges");
+  const ownerRole = getOwnerRoleName("charges");
 
   const [charge, setCharge] = useState<any>(null);
   const [lines, setLines] = useState<OtChargeLine[]>([]);
@@ -64,7 +67,7 @@ export function ChargesView() {
   const total = lines.reduce((s, l) => s + (l.waived ? 0 : l.amount), 0);
 
   const capture = async () => {
-    if (!targetCaseId) return;
+    if (!canEdit || !targetCaseId) return;
     try {
       const data = await otSchedulingService.autoCaptureCharges(targetCaseId);
       setCharge(data);
@@ -76,7 +79,7 @@ export function ChargesView() {
   };
 
   const review = async () => {
-    if (!targetCaseId) return;
+    if (!canEdit || !targetCaseId) return;
     try {
       await otSchedulingService.updateCharges(targetCaseId, lines, "Reviewed");
       showToast("Charges reviewed");
@@ -87,7 +90,7 @@ export function ChargesView() {
   };
 
   const postBilling = async () => {
-    if (!targetCaseId) return;
+    if (!canEdit || !targetCaseId) return;
     try {
       await otSchedulingService.updateCharges(targetCaseId, lines);
       const result = await otSchedulingService.postChargesToBilling(targetCaseId);
@@ -109,16 +112,19 @@ export function ChargesView() {
   };
 
   const updateLine = (idx: number, field: "qty" | "rate", val: number) => {
+    if (!canEdit) return;
     setLines((prev) => prev.map((l, i) => i === idx ? { ...l, [field]: val, amount: field === "qty" ? val * l.rate : l.qty * val } : l));
   };
 
   return (
-    <OtSectionLayout title="OT Charges" caseData={caseData}>
-      <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
-        <button type="button" onClick={capture} className={oc.btnSecondary}>Auto-Capture</button>
-        <button type="button" onClick={review} className={oc.btnSecondary}>Mark Reviewed</button>
-        <button type="button" onClick={postBilling} className={oc.btnPrimary}>Post to Billing</button>
-      </div>
+    <OtSectionLayout title="OT Charges" caseData={caseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
+      {canEdit && (
+        <div className="mb-4 flex flex-wrap items-center justify-end gap-2">
+          <button type="button" onClick={capture} className={oc.btnSecondary}>Auto-Capture</button>
+          <button type="button" onClick={review} className={oc.btnSecondary}>Mark Reviewed</button>
+          <button type="button" onClick={postBilling} className={oc.btnPrimary}>Post to Billing</button>
+        </div>
+      )}
       {charge && (
         <span className={`mb-3 inline-block rounded-full px-3 py-1 text-xs font-bold ${charge.status === "Posted" ? "bg-green-100 text-green-800" : charge.status === "Reviewed" ? "bg-blue-100 text-[#0e3293]" : "bg-yellow-100 text-yellow-800"}`}>
           {charge.status} {charge.packageBilling && "· Package Billing"}
@@ -131,8 +137,8 @@ export function ChargesView() {
             <tr key={idx} className={oc.tableRow}>
               <td className="p-2">{l.description}</td>
               <td className="p-2 text-xs">{l.category}</td>
-              <td className="p-2"><input type="number" className="w-16 rounded border px-1 text-sm" value={l.qty} onChange={(e) => updateLine(idx, "qty", Number(e.target.value))} /></td>
-              <td className="p-2"><input type="number" className="w-24 rounded border px-1 text-sm" value={l.rate} onChange={(e) => updateLine(idx, "rate", Number(e.target.value))} /></td>
+              <td className="p-2"><input type="number" className="w-16 rounded border px-1 text-sm" value={l.qty} onChange={(e) => updateLine(idx, "qty", Number(e.target.value))} disabled={!canEdit} /></td>
+              <td className="p-2"><input type="number" className="w-24 rounded border px-1 text-sm" value={l.rate} onChange={(e) => updateLine(idx, "rate", Number(e.target.value))} disabled={!canEdit} /></td>
               <td className="p-2 font-semibold">₹{l.amount.toLocaleString("en-IN")}</td>
             </tr>
           ))}

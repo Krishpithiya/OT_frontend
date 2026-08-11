@@ -9,14 +9,17 @@ import { useCaseFromParams } from "../shared/useCaseFromParams";
 import { CasePickerLanding } from "../shared/CasePickerLanding";
 import { OtPageHeader } from "../OtPageHeader";
 import { oc } from "../otStyles";
-import { Loader2, CheckCircle2 } from "lucide-react";
+import { Loader2, CheckCircle2, Lock } from "lucide-react";
 import type { IncidentSeverity } from "@/types/ot";
 
 export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
   const { caseId: paramCaseId, caseData } = useCaseFromParams();
   const caseId = propCaseId || paramCaseId;
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("incidents");
+  const ownerRole = getOwnerRoleName("incidents");
   
   const [incidents, setIncidents] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
@@ -43,7 +46,7 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
   }, [fetchIncidents]);
 
   const report = async () => {
-    if (!caseId) return;
+    if (!canEdit || !caseId) return;
     if (!desc.trim()) {
       showToast("Please describe the incident details", "error");
       return;
@@ -80,7 +83,7 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   const handleClearNoIncidents = async () => {
-    if (!caseId) return;
+    if (!canEdit || !caseId) return;
     try {
       setSubmitting(true);
       await otSchedulingService.confirmZeroIncidents(caseId);
@@ -128,8 +131,16 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
 
   return (
     <div>
-      <h2 className="mb-3 text-base font-bold text-slate-700">Incident Report — Case ID: {caseId}</h2>
-      
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h2 className="text-base font-bold text-slate-700">Incident Report — Case ID: {caseId}</h2>
+        {!canEdit && (
+          <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+            <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+            <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+          </div>
+        )}
+      </div>
+
       {/* Zero Incident Confirmation Banner */}
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-800">
         <div className="flex items-center gap-2">
@@ -139,13 +150,16 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
             <p className="text-[11px] opacity-90">Incidents are only logged if an unexpected safety variance or override occurs.</p>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={handleClearNoIncidents}
-          className="rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-emerald-800"
-        >
-          Confirm Zero Incidents &amp; Complete
-        </button>
+        {canEdit && (
+          <button
+            type="button"
+            onClick={handleClearNoIncidents}
+            disabled={submitting}
+            className="rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-emerald-800"
+          >
+            Confirm Zero Incidents &amp; Complete
+          </button>
+        )}
       </div>
 
       <div className={`${oc.panel} mb-4 grid gap-3 sm:grid-cols-2`}>
@@ -155,7 +169,7 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
             className={`${oc.input} mt-1`} 
             value={category} 
             onChange={(e) => setCategory(e.target.value)}
-            disabled={submitting}
+            disabled={!canEdit || submitting}
           >
             {["Wrong site warning", "Count mismatch", "Equipment failure", "Delayed antibiotic", "OT overrun", "Emergency bypass", "Transfer delay"].map((c) => (
               <option key={c} value={c}>{c}</option>
@@ -169,7 +183,7 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
             className={`${oc.input} mt-1`} 
             value={severity} 
             onChange={(e) => setSeverity(e.target.value as IncidentSeverity)}
-            disabled={submitting}
+            disabled={!canEdit || submitting}
           >
             <option value="Critical">Critical (Blocks Closure)</option>
             <option value="High">High (Blocks Closure)</option>
@@ -186,19 +200,21 @@ export function IncidentsView({ caseId: propCaseId }: { caseId?: string }) {
             placeholder="Describe what occurred, immediate actions taken, and status..." 
             value={desc} 
             onChange={(e) => setDesc(e.target.value)} 
-            disabled={submitting}
+            disabled={!canEdit || submitting}
           />
         </label>
         
-        <button 
-          type="button" 
-          onClick={report} 
-          disabled={submitting || !desc.trim()}
-          className={`${oc.btnPrimary} sm:col-span-2`}
-        >
-          {submitting ? <Loader2 className="mr-1 inline h-4 w-4 animate-spin" /> : null}
-          Report Incident
-        </button>
+        {canEdit && (
+          <button 
+            type="button" 
+            onClick={report} 
+            disabled={submitting || !desc.trim()}
+            className={`${oc.btnPrimary} sm:col-span-2`}
+          >
+            {submitting ? <Loader2 className="mr-1 inline h-4 w-4 animate-spin" /> : null}
+            Report Incident
+          </button>
+        )}
       </div>
 
       <h3 className="mb-2 text-sm font-bold text-slate-600 uppercase tracking-wide">Case Incident History</h3>

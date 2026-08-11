@@ -8,12 +8,15 @@ import { useOtStore } from "@/store/otStore";
 import { useOtCaseSectionNav } from "../shared/OtCaseSectionContext";
 import { WhoChecklistForm } from "../shared/WhoChecklistForm";
 import { oc } from "../otStyles";
-import { Clock } from "lucide-react";
+import { Clock, Lock } from "lucide-react";
 
 export function IntraOpChartingView({ caseId }: { caseId: string }) {
   useOtRefresh();
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("intra-op");
+  const ownerRole = getOwnerRoleName("intra-op");
 
   const [activeTab, setActiveTab] = useState<"timings" | "signin" | "timeout" | "signout" | "events">("timings");
   const events = getIntraOpEvents(caseId);
@@ -48,6 +51,7 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
   }, [caseId]);
 
   const saveTimings = async () => {
+    if (!canEdit) return;
     try {
       setSaving(true);
       const res = await otSchedulingService.saveIntraOpTimings(caseId, {
@@ -86,6 +90,7 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
   };
 
   const log = () => {
+    if (!canEdit) return;
     const result = logIntraOpEvent(caseId, eventType, desc || eventType, "Surgeon");
     if (!result.ok) { showToast(result.error ?? "Blocked", "error"); return; }
     showToast("Event logged");
@@ -134,11 +139,19 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
 
       {activeTab === "timings" && (
         <div className="space-y-4">
-          <div>
-            <h2 className="text-lg font-bold text-[#0e3293] flex items-center gap-2">
-              <Clock className="h-5 w-5" /> Intraoperative Timings
-            </h2>
-            <p className="text-xs text-slate-500 mt-0.5">Record key surgical timestamps for patient {c?.patientName || "—"}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-lg font-bold text-[#0e3293] flex items-center gap-2">
+                <Clock className="h-5 w-5" /> Intraoperative Timings
+              </h2>
+              <p className="text-xs text-slate-500 mt-0.5">Record key surgical timestamps for patient {c?.patientName || "—"}</p>
+            </div>
+            {!canEdit && (
+              <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+                <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+                <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+              </div>
+            )}
           </div>
 
           <div className="grid gap-3 sm:grid-cols-3">
@@ -150,6 +163,7 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
                 value={incisionTime}
                 onChange={(e) => setIncisionTime(e.target.value)}
                 placeholder="09:15"
+                disabled={!canEdit || saving}
               />
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-3 shadow-xs">
@@ -160,6 +174,7 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
                 value={surgeryEndTime}
                 onChange={(e) => setSurgeryEndTime(e.target.value)}
                 placeholder="10:30"
+                disabled={!canEdit || saving}
               />
             </div>
             <div className="rounded-lg border border-slate-200 bg-white p-3 shadow-xs">
@@ -170,18 +185,21 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
                 value={anaesthesiaEndTime}
                 onChange={(e) => setAnaesthesiaEndTime(e.target.value)}
                 placeholder="10:40"
+                disabled={!canEdit || saving}
               />
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={saveTimings}
-            disabled={saving}
-            className={oc.btnPrimary}
-          >
-            {saving ? "Saving to Database..." : "Save Intra-op Timings"}
-          </button>
+          {canEdit && (
+            <button
+              type="button"
+              onClick={saveTimings}
+              disabled={saving}
+              className={oc.btnPrimary}
+            >
+              {saving ? "Saving to Database..." : "Save Intra-op Timings"}
+            </button>
+          )}
 
           {/* Timings Log History Section */}
           <div className="mt-6 pt-4 border-t border-slate-200">
@@ -227,19 +245,29 @@ export function IntraOpChartingView({ caseId }: { caseId: string }) {
 
       {activeTab === "events" && (
         <div>
-          <h2 className="mb-4 text-lg font-bold">Intra-op Event Charting</h2>
-          <p className="mb-3 text-sm text-[var(--rcv-text-muted)]">{c?.surgeryName} · Lifecycle: {c?.lifecycleState ?? "—"}</p>
-          <div className="mb-4 flex flex-wrap gap-2">
-            <select className={oc.input} value={eventType} onChange={(e) => setEventType(e.target.value as typeof eventType)}>
-              <option value="incision">Incision</option>
-              <option value="closure">Closure</option>
-              <option value="critical_event">Critical Event</option>
-              <option value="antibiotic">Antibiotic Given</option>
-              <option value="tourniquet">Tourniquet</option>
-            </select>
-            <input className={oc.input} placeholder="Description…" value={desc} onChange={(e) => setDesc(e.target.value)} />
-            <button type="button" onClick={log} className={oc.btnPrimary}>Log Event</button>
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h2 className="text-lg font-bold">Intra-op Event Charting</h2>
+            {!canEdit && (
+              <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+                <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+                <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+              </div>
+            )}
           </div>
+          <p className="mb-3 text-sm text-[var(--rcv-text-muted)]">{c?.surgeryName} · Lifecycle: {c?.lifecycleState ?? "—"}</p>
+          {canEdit && (
+            <div className="mb-4 flex flex-wrap gap-2">
+              <select className={oc.input} value={eventType} onChange={(e) => setEventType(e.target.value as typeof eventType)}>
+                <option value="incision">Incision</option>
+                <option value="closure">Closure</option>
+                <option value="critical_event">Critical Event</option>
+                <option value="antibiotic">Antibiotic Given</option>
+                <option value="tourniquet">Tourniquet</option>
+              </select>
+              <input className={oc.input} placeholder="Description…" value={desc} onChange={(e) => setDesc(e.target.value)} />
+              <button type="button" onClick={log} className={oc.btnPrimary}>Log Event</button>
+            </div>
+          )}
           <div className="space-y-2">
             {events.map((e) => (
               <div key={e.eventId} className={`${oc.panel} text-sm`}>

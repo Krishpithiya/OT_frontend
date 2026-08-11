@@ -18,7 +18,11 @@ export function ImplantLogView() {
   const { caseId, caseData } = useCaseFromParams();
 
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("implants");
+  const ownerRole = getOwnerRoleName("implants");
+
   const [selectedImplant, setSelectedImplant] = useState("");
   const [site, setSite] = useState("");
   const [logs, setLogs] = useState<any[]>([]);
@@ -57,7 +61,7 @@ export function ImplantLogView() {
   if (loading) return <div className="flex items-center justify-center py-20"><Loader2 className="h-6 w-6 animate-spin text-slate-400" /><span className="ml-2 text-sm text-slate-500">Loading implant logs...</span></div>;
 
   const log = async () => {
-    if (!targetCaseId) return;
+    if (!canEdit || !targetCaseId) return;
     if (!selectedImplant || !site) { showToast("Select implant and site", "error"); return; }
     
     const impObj = implants.find((i) => i.implantId === selectedImplant);
@@ -89,15 +93,17 @@ export function ImplantLogView() {
   };
 
   return (
-    <OtSectionLayout title="Implant / Prosthesis Log" caseData={caseData}>
-      <div className="mb-4 grid gap-2 sm:grid-cols-3">
-        <select className={oc.select} value={selectedImplant} onChange={(e) => setSelectedImplant(e.target.value)}>
-          <option value="">Select implant…</option>
-          {implants.map((i) => <option key={i.implantId} value={i.implantId}>{i.name} — {i.size}</option>)}
-        </select>
-        <input className={oc.input} placeholder="Implanted site" value={site} onChange={(e) => setSite(e.target.value)} />
-        <button type="button" onClick={log} className={oc.btnPrimary}>Log Implant</button>
-      </div>
+    <OtSectionLayout title="Implant / Prosthesis Log" caseData={caseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
+      {canEdit && (
+        <div className="mb-4 grid gap-2 sm:grid-cols-3">
+          <select className={oc.select} value={selectedImplant} onChange={(e) => setSelectedImplant(e.target.value)}>
+            <option value="">Select implant…</option>
+            {implants.map((i) => <option key={i.implantId} value={i.implantId}>{i.name} — {i.size}</option>)}
+          </select>
+          <input className={oc.input} placeholder="Implanted site" value={site} onChange={(e) => setSite(e.target.value)} />
+          <button type="button" onClick={log} className={oc.btnPrimary}>Log Implant</button>
+        </div>
+      )}
       <table className={oc.table}>
         <thead><tr className={oc.tableHead}><th className="p-2">Implant</th><th className="p-2">Batch</th><th className="p-2">UDI</th><th className="p-2">Site</th><th className="p-2">By</th></tr></thead>
         <tbody>

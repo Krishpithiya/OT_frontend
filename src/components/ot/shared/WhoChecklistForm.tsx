@@ -10,12 +10,16 @@ import { useOtCaseSectionNav } from "./OtCaseSectionContext";
 import { useCaseFromParams } from "./useCaseFromParams";
 import { ChecklistSection } from "./ChecklistSection";
 import { oc } from "../otStyles";
-import { Loader2 } from "lucide-react";
+import { Loader2, Lock } from "lucide-react";
 
 export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type: WhoChecklistType; title: string }) {
   const { caseData } = useCaseFromParams();
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const sectionKey = type === "SignIn" ? "who-sign-in" : type === "TimeOut" ? "who-time-out" : "who-sign-out";
+  const canEdit = canEditSection(sectionKey);
+  const ownerRole = getOwnerRoleName(sectionKey);
 
   const [who, setWho] = useState<OtWhoChecklist | null>(null);
   const [loading, setLoading] = useState(true);
@@ -43,7 +47,7 @@ export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type
   }, [fetchChecklist]);
 
   const updateItem = (id: string, answer: "Yes" | "No" | "NA" | null, remarks?: string) => {
-    if (!who) return;
+    if (!canEdit || !who) return;
     setWho({
       ...who,
       items: who.items.map((it) => it.id === id ? { ...it, answer, remarks: remarks ?? it.remarks } : it),
@@ -51,7 +55,7 @@ export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type
   };
 
   const save = async (withOverride = false) => {
-    if (!who) return;
+    if (!canEdit || !who) return;
     try {
       setSubmitting(true);
       
@@ -123,7 +127,16 @@ export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type
 
   return (
     <div>
-      <h2 className="mb-4 text-lg font-bold">{title}</h2>
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h2 className="text-lg font-bold">{title}</h2>
+        {!canEdit && (
+          <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+            <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+            <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+          </div>
+        )}
+      </div>
+
       {errors.length > 0 && (
         <div className="mb-3 rounded-lg border border-red-300 bg-red-50 p-3 text-sm text-red-700">
           <p className="font-bold">Hard blockers</p>
@@ -145,7 +158,7 @@ export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type
           </div>
         ))}
       </div>
-      {showOverride && (
+      {showOverride && canEdit && (
         <div className="mt-3">
           <label className="text-xs font-semibold uppercase text-[var(--rcv-text-muted)]">Override reason (min 20 chars)</label>
           <textarea 
@@ -166,16 +179,18 @@ export function WhoChecklistForm({ caseId, type, title }: { caseId: string; type
           </button>
         </div>
       )}
-      <button 
-        type="button" 
-        onClick={() => save(false)} 
-        disabled={submitting}
-        className={`${oc.btnPrimary} mt-4`}
-      >
-        {submitting ? <Loader2 className="mr-1 inline h-4 w-4 animate-spin" /> : null}
-        Save & Complete {title}
-      </button>
-      {!preview.canComplete && !showOverride && (
+      {canEdit && (
+        <button 
+          type="button" 
+          onClick={() => save(false)} 
+          disabled={submitting}
+          className={`${oc.btnPrimary} mt-4`}
+        >
+          {submitting ? <Loader2 className="mr-1 inline h-4 w-4 animate-spin" /> : null}
+          Save & Complete {title}
+        </button>
+      )}
+      {!preview.canComplete && !showOverride && canEdit && (
         <p className="mt-2 text-xs text-[var(--rcv-text-muted)]">Complete all mandatory items before proceeding</p>
       )}
     </div>

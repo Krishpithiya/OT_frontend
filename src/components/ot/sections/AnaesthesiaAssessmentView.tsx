@@ -7,13 +7,16 @@ import { useOtCaseSectionNav } from "../shared/OtCaseSectionContext";
 import { useCaseFromParams } from "../shared/useCaseFromParams";
 import { getCaseById } from "@/lib/ot/mockStore";
 import { oc } from "../otStyles";
-import { Loader2 } from "lucide-react";
+import { Loader2, Lock } from "lucide-react";
 import type { AnaesthesiaClearanceStatus } from "@/types/ot";
 
 export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
   const { caseData } = useCaseFromParams();
+
+  const canEdit = canEditSection("anaesthesia-assessment");
+  const ownerRole = getOwnerRoleName("anaesthesia-assessment");
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -66,6 +69,7 @@ export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
   }, [fetchAssessment]);
 
   const save = async () => {
+    if (!canEdit) return;
     try {
       setSaving(true);
       await otSchedulingService.saveAnaesthesiaAssessment({
@@ -103,11 +107,20 @@ export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
 
   return (
     <div>
-      <h2 className="mb-4 text-lg font-bold">Anaesthesia Assessment & Clearance</h2>
+      <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h2 className="text-lg font-bold">Anaesthesia Assessment & Clearance</h2>
+        {!canEdit && (
+          <div className="flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800">
+            <Lock className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+            <span>Read-Only Mode (Editable by <strong>{ownerRole}</strong>)</span>
+          </div>
+        )}
+      </div>
+
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="text-sm">
           ASA Grade
-          <select className={oc.input} value={asa} onChange={(e) => setAsa(e.target.value)}>
+          <select className={oc.input} value={asa} onChange={(e) => setAsa(e.target.value)} disabled={!canEdit || saving}>
             {["I", "II", "III", "IV", "V", "IE", "IIE", "IIIE", "IVE", "VE"].map((g) => (
               <option key={g} value={g}>{g}</option>
             ))}
@@ -115,7 +128,7 @@ export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
         </label>
         <label className="text-sm">
           Airway
-          <select className={oc.input} value={airway} onChange={(e) => setAirway(e.target.value)}>
+          <select className={oc.input} value={airway} onChange={(e) => setAirway(e.target.value)} disabled={!canEdit || saving}>
             <option>Mallampati I</option>
             <option>Mallampati II</option>
             <option>Mallampati III</option>
@@ -124,11 +137,11 @@ export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
         </label>
         <label className="text-sm sm:col-span-2">
           Fasting Status
-          <input className={oc.input} value={fasting} onChange={(e) => setFasting(e.target.value)} />
+          <input className={oc.input} value={fasting} onChange={(e) => setFasting(e.target.value)} disabled={!canEdit || saving} />
         </label>
         <label className="text-sm sm:col-span-2">
           Clearance Status
-          <select className={oc.input} value={status} onChange={(e) => setStatus(e.target.value as AnaesthesiaClearanceStatus)}>
+          <select className={oc.input} value={status} onChange={(e) => setStatus(e.target.value as AnaesthesiaClearanceStatus)} disabled={!canEdit || saving}>
             <option value="Pending">Pending</option>
             <option value="Cleared">Cleared</option>
             <option value="Conditional">Conditional</option>
@@ -137,15 +150,17 @@ export function AnaesthesiaAssessmentView({ caseId }: { caseId: string }) {
         </label>
         <label className="text-sm sm:col-span-2">
           Notes / Conditions
-          <textarea className={oc.input} rows={3} value={conditions} onChange={(e) => setConditions(e.target.value)} />
+          <textarea className={oc.input} rows={3} value={conditions} onChange={(e) => setConditions(e.target.value)} disabled={!canEdit || saving} />
         </label>
       </div>
       {status === "NotFit" && (
         <p className="mt-2 text-sm font-semibold text-red-600">Hard blocker: induction cannot proceed until cleared</p>
       )}
-      <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-4`}>
-        {saving ? "Saving..." : "Save Clearance"}
-      </button>
+      {canEdit && (
+        <button type="button" onClick={save} disabled={saving} className={`${oc.btnPrimary} mt-4`}>
+          {saving ? "Saving..." : "Save Clearance"}
+        </button>
+      )}
     </div>
   );
 }

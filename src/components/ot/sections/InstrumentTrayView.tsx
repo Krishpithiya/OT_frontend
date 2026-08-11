@@ -8,11 +8,16 @@ import { useOtCaseSectionNav } from "../shared/OtCaseSectionContext";
 import { useCaseFromParams } from "../shared/useCaseFromParams";
 import { OtSectionLayout } from "../shared/OtSectionLayout";
 import { oc } from "../otStyles";
+import { Lock } from "lucide-react";
 
 export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) {
   const { caseId: paramCaseId, caseData: paramCaseData } = useCaseFromParams();
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("instruments");
+  const ownerRole = getOwnerRoleName("instruments");
+
   const [barcode, setBarcode] = useState("CSSD-GS-001");
   const [selectedTray, setSelectedTray] = useState("TRAY-LAP-001");
   const [trays, setTrays] = useState<any[]>([]);
@@ -39,6 +44,7 @@ export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) 
   }, []);
 
   const scan = async (codeToScan?: string) => {
+    if (!canEdit) return;
     const targetCode = codeToScan || barcode || "CSSD-GS-001";
     try {
       // Save directly to MongoDB Database
@@ -63,13 +69,14 @@ export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) 
   };
 
   return (
-    <OtSectionLayout title="Instrument Tray Scan" caseData={effectiveCaseData}>
+    <OtSectionLayout title="Instrument Tray Scan" caseData={effectiveCaseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
       <div className="mb-4 rounded-lg border border-blue-200 bg-blue-50 p-3 space-y-3">
         <label className="block text-xs font-bold uppercase text-[#0e3293]">Select Tray from List</label>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <select
             className={`${oc.select} border-[#0e3293] font-semibold text-slate-800 bg-white`}
             value={selectedTray}
+            disabled={!canEdit}
             onChange={(e) => {
               setSelectedTray(e.target.value);
               if (e.target.value === "TRAY-LAP-001") setBarcode("CSSD-GS-001");
@@ -87,18 +94,20 @@ export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) 
           </div>
         </div>
 
-        <div className="flex gap-2">
-          <input
-            className={oc.input}
-            placeholder="Scan barcode (e.g. CSSD-GS-001)"
-            value={barcode}
-            onChange={(e) => setBarcode(e.target.value)}
-            onKeyDown={(e) => e.key === "Enter" && scan()}
-          />
-          <button type="button" onClick={() => scan()} className={oc.btnPrimary}>
-            Confirm Tray Sterile
-          </button>
-        </div>
+        {canEdit && (
+          <div className="flex gap-2">
+            <input
+              className={oc.input}
+              placeholder="Scan barcode (e.g. CSSD-GS-001)"
+              value={barcode}
+              onChange={(e) => setBarcode(e.target.value)}
+              onKeyDown={(e) => e.key === "Enter" && scan()}
+            />
+            <button type="button" onClick={() => scan()} className={oc.btnPrimary}>
+              Confirm Tray Sterile
+            </button>
+          </div>
+        )}
       </div>
 
       {scanResult && (
@@ -114,7 +123,7 @@ export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) 
             <th className="p-2">Barcode</th>
             <th className="p-2">Sterility Indicator</th>
             <th className="p-2">Expiry Date</th>
-            <th className="p-2">Action</th>
+            {canEdit && <th className="p-2">Action</th>}
           </tr>
         </thead>
         <tbody>
@@ -131,15 +140,17 @@ export function InstrumentTrayView({ caseId: propCaseId }: { caseId?: string }) 
                 </span>
               </td>
               <td className="p-2 text-xs">{t.expiryDate || "2026-12-31"}</td>
-              <td className="p-2">
-                <button
-                  type="button"
-                  onClick={() => scan(t.barcode)}
-                  className={oc.btnSmPrimary}
-                >
-                  Confirm Sterile
-                </button>
-              </td>
+              {canEdit && (
+                <td className="p-2">
+                  <button
+                    type="button"
+                    onClick={() => scan(t.barcode)}
+                    className={oc.btnSmPrimary}
+                  >
+                    Confirm Sterile
+                  </button>
+                </td>
+              )}
             </tr>
           ))}
         </tbody>

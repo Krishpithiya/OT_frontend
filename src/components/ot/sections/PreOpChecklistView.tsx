@@ -18,7 +18,11 @@ export function PreOpChecklistView() {
   const { caseId, caseData } = useCaseFromParams();
   const selectCase = useOtStore((s) => s.selectCase);
   const showToast = useOtStore((s) => s.showToast);
-  const { isEmbeddedSection, afterSectionSave } = useOtCaseSectionNav();
+  const { isEmbeddedSection, afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("pre-op");
+  const ownerRole = getOwnerRoleName("pre-op");
+
   const todayCases = getTodayCases();
   const [activeId, setActiveId] = useState<string | null>(caseId ?? todayCases[0]?.caseId ?? null);
   const [checklist, setChecklist] = useState<OtPreOpChecklist | null>(null);
@@ -91,7 +95,7 @@ export function PreOpChecklistView() {
   const loadChecklist = (id: string) => setActiveId(id);
 
   const updateItem = (sectionIdx: number, itemId: string, answer: "Yes" | "No" | "NA" | null, remarks?: string) => {
-    if (!checklist) return;
+    if (!canEdit || !checklist) return;
     setChecklist({
       ...checklist,
       sections: checklist.sections.map((sec, si) =>
@@ -103,7 +107,7 @@ export function PreOpChecklistView() {
   };
 
   const save = async () => {
-    if (!checklist || !activeId) return;
+    if (!canEdit || !checklist || !activeId) return;
     try {
       // Save directly to MongoDB Database
       await otSchedulingService.savePreOpChecklist({
@@ -147,7 +151,7 @@ export function PreOpChecklistView() {
           onChange={(id, answer, remarks) => updateItem(si, id, answer, remarks)}
         />
       ))}
-      {checklist && (
+      {checklist && canEdit && (
         <button type="button" onClick={save} className={oc.btnPrimary}>Save & Complete Checklist</button>
       )}
     </>
@@ -155,7 +159,7 @@ export function PreOpChecklistView() {
 
   if (isEmbeddedSection) {
     return (
-      <OtSectionLayout title="Pre-op Checklist" caseData={activeCase}>
+      <OtSectionLayout title="Pre-op Checklist" caseData={activeCase} isReadOnly={!canEdit} ownerRole={ownerRole}>
         {checklistBody}
       </OtSectionLayout>
     );

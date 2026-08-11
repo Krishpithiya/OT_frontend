@@ -18,7 +18,10 @@ export function SpecimenView({ caseId: propCaseId }: { caseId?: string }) {
   const { caseId, caseData } = useCaseFromParams();
 
   const showToast = useOtStore((s) => s.showToast);
-  const { afterSectionSave } = useOtCaseSectionNav();
+  const { afterSectionSave, canEditSection, getOwnerRoleName } = useOtCaseSectionNav();
+
+  const canEdit = canEditSection("specimens");
+  const ownerRole = getOwnerRoleName("specimens");
 
   const [label, setLabel] = useState("");
   const [container, setContainer] = useState("Formalin jar");
@@ -70,7 +73,7 @@ export function SpecimenView({ caseId: propCaseId }: { caseId?: string }) {
   }
 
   const collect = async () => {
-    if (!targetCaseId) return;
+    if (!canEdit || !targetCaseId) return;
     if (!label) {
       showToast("Enter specimen label", "error");
       return;
@@ -100,6 +103,7 @@ export function SpecimenView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   const handleDispatch = async (specimenId: string) => {
+    if (!canEdit) return;
     try {
       await otSchedulingService.dispatchSpecimen(specimenId);
 
@@ -120,24 +124,26 @@ export function SpecimenView({ caseId: propCaseId }: { caseId?: string }) {
   };
 
   return (
-    <OtSectionLayout title="Specimen Collection & Dispatch" caseData={caseData}>
-      <div className="mb-4 flex flex-wrap gap-2">
-        <input
-          className={oc.input}
-          placeholder="Specimen label…"
-          value={label}
-          onChange={(e) => setLabel(e.target.value)}
-        />
-        <input
-          className={oc.input}
-          placeholder="Container"
-          value={container}
-          onChange={(e) => setContainer(e.target.value)}
-        />
-        <button type="button" onClick={collect} className={oc.btnPrimary}>
-          Collect
-        </button>
-      </div>
+    <OtSectionLayout title="Specimen Collection & Dispatch" caseData={caseData} isReadOnly={!canEdit} ownerRole={ownerRole}>
+      {canEdit && (
+        <div className="mb-4 flex flex-wrap gap-2">
+          <input
+            className={oc.input}
+            placeholder="Specimen label…"
+            value={label}
+            onChange={(e) => setLabel(e.target.value)}
+          />
+          <input
+            className={oc.input}
+            placeholder="Container"
+            value={container}
+            onChange={(e) => setContainer(e.target.value)}
+          />
+          <button type="button" onClick={collect} className={oc.btnPrimary}>
+            Collect
+          </button>
+        </div>
+      )}
       <div className="space-y-2">
         {specimens.map((s, idx) => (
           <div key={s._id || s.specimenId || idx} className={oc.panel}>
@@ -148,7 +154,7 @@ export function SpecimenView({ caseId: propCaseId }: { caseId?: string }) {
                   {s.containerType} · <span className={s.status === "Dispatched" ? "font-bold text-green-600" : "text-amber-600"}>{s.status}</span>
                 </p>
               </div>
-              {s.status === "Collected" && (
+              {canEdit && s.status === "Collected" && (
                 <button
                   type="button"
                   onClick={() => handleDispatch(s._id || s.specimenId)}

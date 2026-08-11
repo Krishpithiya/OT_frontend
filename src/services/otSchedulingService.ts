@@ -166,12 +166,7 @@ export const otSchedulingService = {
   },
 
   // POST save consent for a case
-  saveConsent: async (caseId: string, consentData: {
-    consentType: string;
-    signedBy: string;
-    witnessName: string;
-    documentUrl?: string | null;
-  }) => {
+  saveConsent: async (caseId: string, consentData: any) => {
     const res = await api.post<ApiResponse<any>>("/v0/OT/consent", {
       caseId,
       ...consentData,
@@ -185,21 +180,23 @@ export const otSchedulingService = {
   },
 
   // POST create transport request
-  createTransport: async (caseId: string, fromLocation: string, toLocation: string, requestedBy: string) => {
+  createTransport: async (caseId: string, fromLocation: string, toLocation: string, requestedBy: string, extraData?: any) => {
     const res = await api.post<ApiResponse<any>>("/v0/OT/transport", {
       caseId,
       fromLocation,
       toLocation,
       requestedBy,
+      ...extraData,
     });
     return res.data.data;
   },
 
   // PATCH update transport status
-  updateTransportStatus: async (transportId: string, status: string, delayReason?: string) => {
+  updateTransportStatus: async (transportId: string, status?: string, delayReason?: string, extraData?: any) => {
     const res = await api.patch<ApiResponse<any>>(`/v0/OT/transport/${transportId}`, {
       status,
       delayReason,
+      ...extraData,
     });
     return res.data.data;
   },
