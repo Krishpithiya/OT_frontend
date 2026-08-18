@@ -3,13 +3,20 @@
 import { useState, useEffect, useCallback } from "react";
 import { RefreshCw, Loader2 } from "lucide-react";
 import { otSchedulingService } from "@/services/otSchedulingService";
+import { useOtStore } from "@/store/otStore";
 import { OtStatusBadge } from "../shared/OtStatusBadge";
 import { oc } from "../otStyles";
 
-function tomorrowStr() {
-  const d = new Date();
+function getNextDateStr(baseDateStr: string) {
+  if (!baseDateStr) return new Date().toISOString().slice(0, 10);
+  const parts = baseDateStr.split("-").map(Number);
+  if (parts.length !== 3 || parts.some(isNaN)) return new Date().toISOString().slice(0, 10);
+  const d = new Date(parts[0], parts[1] - 1, parts[2]);
   d.setDate(d.getDate() + 1);
-  return d.toISOString().slice(0, 10);
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
 }
 
 const ROOM_STATUS_CLASS: Record<string, string> = {
@@ -20,14 +27,15 @@ const ROOM_STATUS_CLASS: Record<string, string> = {
 };
 
 export function ScheduleBoardView() {
+  const dateFilter = useOtStore((s) => s.dateFilter);
   const [tab, setTab] = useState<"today" | "tomorrow">("today");
   const [rooms, setRooms] = useState<any[]>([]);
   const [cases, setCases] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const [lastUpdated, setLastUpdated] = useState(() => new Date());
 
-  const today = new Date().toISOString().slice(0, 10);
-  const date = tab === "today" ? today : tomorrowStr();
+  const selectedDate = dateFilter || new Date().toISOString().slice(0, 10);
+  const date = tab === "today" ? selectedDate : getNextDateStr(selectedDate);
 
   const fetchData = useCallback(async () => {
     try {
@@ -118,8 +126,8 @@ export function ScheduleBoardView() {
       {/* Main Schedule Table Panel */}
       <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
         <div className="mb-4 flex gap-2 border-b border-slate-100 pb-3">
-          <button type="button" onClick={() => setTab("today")} className={tab === "today" ? oc.tabActive : oc.tabInactive}>TODAY</button>
-          <button type="button" onClick={() => setTab("tomorrow")} className={tab === "tomorrow" ? oc.tabActive : oc.tabInactive}>TOMORROW</button>
+          <button type="button" onClick={() => setTab("today")} className={tab === "today" ? oc.tabActive : oc.tabInactive}>SELECTED DATE</button>
+          <button type="button" onClick={() => setTab("tomorrow")} className={tab === "tomorrow" ? oc.tabActive : oc.tabInactive}>NEXT DAY</button>
         </div>
 
         {loading && cases.length === 0 ? (

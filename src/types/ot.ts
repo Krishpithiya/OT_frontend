@@ -280,10 +280,22 @@ export interface ChecklistItem {
   responsibleRole?: string;
 }
 
+export interface HandoverNurseDetails {
+  name: string;
+  signature: string;
+  handoverTime: string;
+}
+
+export interface HandoverSignOff {
+  wardNurse: HandoverNurseDetails;
+  otNurse: HandoverNurseDetails;
+}
+
 export interface OtPreOpChecklist {
   checklistId: string;
   caseId: string;
   sections: { title: string; items: ChecklistItem[] }[];
+  handover?: HandoverSignOff;
   completedBy: string | null;
   completedAt: string | null;
   blocked: boolean;

@@ -31,6 +31,8 @@ export function SchedulingView() {
   const dateFilter = useOtStore((s) => s.dateFilter);
   const setDateFilter = useOtStore((s) => s.setDateFilter);
   const showToast = useOtStore((s) => s.showToast);
+  const role = useOtStore((s) => s.role);
+  const canEdit = role === "OT Coordinator" || role === "OT Manager" || role === "Admin";
 
   const [view, setView] = useState<ViewMode>("day");
   const [rooms, setRooms] = useState<any[]>([]);
@@ -70,6 +72,7 @@ export function SchedulingView() {
   };
 
   const handleCellClick = (slot: string, roomId: string) => {
+    if (!canEdit) return;
     setSelectedSlot(slot);
     setSelectedRoomId(roomId);
     setDrawerOpen(true);
@@ -104,6 +107,12 @@ export function SchedulingView() {
           </>
         }
       />
+
+      {!canEdit && (
+        <div className="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs font-semibold text-amber-800">
+          🔒 Read-Only Mode (Editable by <strong>OT Coordinator</strong>)
+        </div>
+      )}
 
       <p className="mb-4 text-sm text-[var(--rcv-text-muted)]">
         Date: <strong>{dateFilter}</strong> · {cases.length} case{cases.length !== 1 ? "s" : ""} · {rooms.length} room{rooms.length !== 1 ? "s" : ""}

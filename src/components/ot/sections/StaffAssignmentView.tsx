@@ -13,6 +13,8 @@ const ASSIGNABLE_ROLES = ["Surgeon", "Anaesthetist", "OT Nurse", "Scrub Nurse", 
 export function StaffAssignmentView() {
   const dateFilter = useOtStore((s) => s.dateFilter);
   const showToast = useOtStore((s) => s.showToast);
+  const role = useOtStore((s) => s.role);
+  const canEdit = role === "OT Coordinator" || role === "OT Nurse" || role === "OT Manager" || role === "Admin";
 
   const [assignments, setAssignments] = useState<any[]>([]);
   const [rooms, setRooms] = useState<any[]>([]);
@@ -94,12 +96,20 @@ export function StaffAssignmentView() {
         title="Staff / Team Assignment"
         subtitle={`Duty roster for ${dateFilter} — assign surgeons, anaesthetists, and nurses to OT rooms per shift`}
         actions={
-          <button type="button" onClick={() => setShowForm(!showForm)} className={`${oc.btnPrimary} inline-flex items-center gap-1.5`}>
-            <Plus className="h-4 w-4" />
-            Assign Staff
-          </button>
+          canEdit ? (
+            <button type="button" onClick={() => setShowForm(!showForm)} className={`${oc.btnPrimary} inline-flex items-center gap-1.5`}>
+              <Plus className="h-4 w-4" />
+              Assign Staff
+            </button>
+          ) : undefined
         }
       />
+
+      {!canEdit && (
+        <div className="mt-3 rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs font-semibold text-amber-800">
+          🔒 Read-Only Mode (Editable by <strong>OT Coordinator or OT Nurse</strong>)
+        </div>
+      )}
 
       {/* Assignment Form */}
       {showForm && (

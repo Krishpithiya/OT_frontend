@@ -251,6 +251,35 @@ export const otSchedulingService = {
     return res.data.data;
   },
 
+  // GET Cloudinary direct upload signature
+  getCloudinarySignature: async () => {
+    const res = await api.get<ApiResponse<any>>("/v0/OT/scheduling/cloudinary-signature");
+    return res.data.data;
+  },
+
+  // GET intra-op media for a case
+  getIntraOpMedia: async (caseId: string) => {
+    try {
+      const res = await api.get<ApiResponse<any[]>>(`/v0/OT/scheduling/cases/${caseId}/media`);
+      return res.data.data || [];
+    } catch (err) {
+      console.warn("Backend getIntraOpMedia network error:", err);
+      return [];
+    }
+  },
+
+  // POST add new intra-op media to a case
+  addIntraOpMedia: async (caseId: string, mediaData: { publicId: string; url: string; thumbnailUrl?: string; mediaType?: string; caption?: string; category?: string; uploadedBy?: string }) => {
+    const res = await api.post<ApiResponse<any[]>>(`/v0/OT/scheduling/cases/${caseId}/media`, mediaData);
+    return res.data.data;
+  },
+
+  // DELETE intra-op media item
+  deleteIntraOpMedia: async (caseId: string, mediaId: string) => {
+    const res = await api.delete<ApiResponse<any[]>>(`/v0/OT/scheduling/cases/${caseId}/media/${mediaId}`);
+    return res.data.data;
+  },
+
   // GET staff (surgeons, anaesthetists, nurses)
   getStaff: async () => {
     const res = await api.get<ApiResponse<any[]>>("/v0/OT/scheduling/staff");
@@ -517,7 +546,7 @@ export const otSchedulingService = {
     return res.data.data;
   },
 
-  savePreOpChecklist: async (data: { caseId: string; sections: any[]; completedBy?: string }) => {
+  savePreOpChecklist: async (data: { caseId: string; sections: any[]; completedBy?: string; handover?: any }) => {
     const res = await api.post<ApiResponse<any>>("/v0/OT/pre-op-checklist", data);
     return res.data.data;
   },

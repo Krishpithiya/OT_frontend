@@ -17,7 +17,7 @@ export function ChecklistSection({
       <div className="space-y-3">
         {items.map((item) => (
           <div key={item.id} className="rounded-lg border border-[var(--rcv-border)] bg-[var(--rcv-surface)] p-3">
-            <p className="text-sm text-[var(--rcv-text)]">{item.label}</p>
+            <p className="text-sm font-medium text-[var(--rcv-text)]">{item.label || (item as any).text}</p>
             <div className="mt-2 flex flex-wrap gap-2">
               {(["Yes", "No", "NA"] as const).map((ans) => (
                 <button

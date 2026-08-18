@@ -52,9 +52,6 @@ export function OtTopBar() {
 
   const handleRoleChange = (newRole: OtRole) => {
     setRole(newRole);
-    if (newRole === "Surgeon" || newRole === "Assistant Surgeon" || newRole === "Anaesthetist" || newRole === "Anaesthesia Technician") {
-      router.push("/ot/cases");
-    }
   };
 
   return (

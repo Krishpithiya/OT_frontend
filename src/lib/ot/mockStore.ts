@@ -643,21 +643,75 @@ export function captureChargesForCase(caseId: string) {
 export function ensurePreOpChecklist(caseId: string): OtPreOpChecklist {
   let cl = getPreOpChecklist(caseId);
   if (cl) return cl;
-  const labels = [
-    ["Patient identity verified with 2 identifiers", "Consent form signed", "Consent witnessed and dated", "Patient understands procedure", "Blood group and cross-match done", "Allergy status verified and wristband attached"],
-    ["PAC done by anaesthetist", "PAC clearance date recorded", "ASA Grade recorded", "Airway assessment documented"],
-    ["NPO since documented", "Anticoagulants held", "Insulin protocol followed", "Morning medications reviewed"],
-    ["Site marked", "Laterality confirmed", "Hair removal done", "Skin prep completed"],
-    ["Imaging available", "Cross-match complete", "Blood products reserved"],
-    ["Special equipment ready", "Implant/prosthesis ready", "CSSD trays available"],
-    ["Checklist completed by nurse", "Entry to OT authorized"],
+  const defaultSections = [
+    {
+      title: "1. Patient Identification & Verification",
+      items: [
+        { id: "p1_id_check", label: "Identity Check: Patient name, UHID/MRN, and DOB cross-checked against ID wristband and OT schedule", answer: null, remarks: "" },
+        { id: "p1_allergy_band", label: "Allergy Band: Red allergy band present and cross-verified (e.g., latex, antibiotics, iodine)", answer: null, remarks: "" },
+        { id: "p1_site_marking", label: "Surgical Site Marking: Site marked with indelible marker by operating surgeon and verified with patient", answer: null, remarks: "" },
+      ],
+    },
+    {
+      title: "2. Clinical Readiness & Fasting Status",
+      items: [
+        { id: "p2_npo_status", label: "NPO (Fasting) Status: Confirmed duration of fasting for solids (minimum 6–8 hours) and clear liquids (minimum 2 hours)", answer: null, remarks: "" },
+        { id: "p2_vitals", label: "Baseline Vital Signs Recorded: BP, Heart Rate, Respiratory Rate, SpO2, and Temperature documented", answer: null, remarks: "" },
+        { id: "p2_blood_glucose", label: "Blood Glucose Level: Documented for diabetic patients (along with insulin holding/administration status)", answer: null, remarks: "" },
+        { id: "p2_pre_meds", label: "Pre-medications Administered: Prophylactic antibiotics, anti-hypertensives, or aspiration prophylaxis given as charted with exact timestamps", answer: null, remarks: "" },
+        { id: "p2_bladder_bowel", label: "Bladder/Bowel Prep: Voiding confirmed or Foley catheter placed (if ordered); bowel preparation completed if indicated", answer: null, remarks: "" },
+      ],
+    },
+    {
+      title: "3. Physical & Skin Preparation",
+      items: [
+        { id: "p3_attire", label: "Surgical Attire: Patient in clean hospital OT gown with hair cap applied", answer: null, remarks: "" },
+        { id: "p3_skin_prep", label: "Skin Integrity & Prep: Surgical site shaved/clipped with electric clippers (no razors) and prepped as protocol dictates", answer: null, remarks: "" },
+        { id: "p3_dentures", label: "Removal of Foreign Objects: Dentures, loose teeth, or oral prostheses removed", answer: null, remarks: "" },
+        { id: "p3_eyewear", label: "Removal of Foreign Objects: Eyeglasses, contact lenses, and hearing aids removed and labeled for safe storage", answer: null, remarks: "" },
+        { id: "p3_jewelry", label: "Removal of Foreign Objects: Jewelry, rings, hairpins, and body piercings removed (or taped if non-removable)", answer: null, remarks: "" },
+        { id: "p3_makeup", label: "Removal of Foreign Objects: Nail polish, acrylic nails, and makeup removed (to ensure accurate pulse oximetry and capillary refill assessment)", answer: null, remarks: "" },
+      ],
+    },
+    {
+      title: "4. Lines, Tubes & Vascular Access",
+      items: [
+        { id: "p4_iv_access", label: "IV Access: Functioning wide-bore IV cannula (e.g., 18G/20G) secured; site clear of phlebitis or infiltration", answer: null, remarks: "" },
+        { id: "p4_iv_fluids", label: "IV Fluids: Correct maintenance IV fluid running at prescribed rate", answer: null, remarks: "" },
+        { id: "p4_drains_lines", label: "Drains & Lines: Central venous line, arterial line, NG tube, or urinary catheter secured and drainage outputs measured/recorded", answer: null, remarks: "" },
+      ],
+    },
+    {
+      title: "5. Chart & Diagnostic Clearance",
+      items: [
+        { id: "p5_consent", label: "Signed Consent Forms: Surgical, anesthesia, and high-risk consents verified in chart", answer: null, remarks: "" },
+        { id: "p5_pac_clearance", label: "PAC (Pre-Anesthesia Clearance): Anesthesia fitness note completed and signed in medical record", answer: null, remarks: "" },
+        { id: "p5_blood_availability", label: "Blood Availability: Cross-matched blood/blood products arranged with blood bank reservation slip attached", answer: null, remarks: "" },
+        { id: "p5_ecg_cxr", label: "Diagnostic Reports Available: Pre-op ECG and Chest X-ray", answer: null, remarks: "" },
+        { id: "p5_labs", label: "Diagnostic Reports Available: Complete blood count (CBC), coagulation profile (PT/INR, APTT), renal & liver panels", answer: null, remarks: "" },
+        { id: "p5_imaging", label: "Diagnostic Reports Available: Imaging films/digital PACS access confirmed (CT, MRI, X-rays)", answer: null, remarks: "" },
+        { id: "p5_special_equip", label: "Special Equipment / Implants: Specific implants, prostheses, or specialized instrumentation verified as physically available and sterile", answer: null, remarks: "" },
+      ],
+    },
+    {
+      title: "6. Ward-to-OT Handover Sign-Off",
+      items: [
+        { id: "p6_handover_verified", label: "Ward-to-OT Handover: Patient documentation, belongings, and clinical status verified together by Ward Nurse & OT Receiving Nurse", answer: null, remarks: "" },
+      ],
+    },
   ];
-  const titles = ["Patient Identity & Consent", "Pre-Anaesthetic Clearance (PAC)", "NPO & Medications", "Site & Skin Prep", "Investigations & Blood", "Equipment & Implants", "Nursing Sign-off"];
-  const sections = titles.map((title, si) => ({
-    title,
-    items: labels[si].map((label, i) => ({ id: `${si}-${i}`, label, answer: null as ChecklistItem["answer"], remarks: "" })),
-  }));
-  const newCl: OtPreOpChecklist = { checklistId: `PREOP-NEW`, caseId, sections, completedBy: null, completedAt: null, blocked: false };
+  const newCl: OtPreOpChecklist = {
+    checklistId: `PREOP-${caseId}`,
+    caseId,
+    sections: defaultSections,
+    handover: {
+      wardNurse: { name: "Ward Nurse Priya Sharma", signature: "Verified", handoverTime: "08:15" },
+      otNurse: { name: "OT Nurse Sunita Reddy", signature: "Verified", handoverTime: "08:25" },
+    },
+    completedBy: "OT Nurse Sunita Reddy",
+    completedAt: new Date().toISOString(),
+    blocked: false,
+  };
   mutate((s) => { s.preOpChecklists.push(newCl); });
   return newCl;
 }
